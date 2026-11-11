@@ -7,6 +7,12 @@
 
 > 本报告只覆盖心率工程原型。跌倒版保持原 A-REVIEW 文件，不因本轮结果获得任何放行结论。工程原型不代表采购冻结、投板、打样、实测、EMC、法规或量产验证已经完成。
 
+## 0. TASK2 独立用户键整改的当前状态
+
+本任务新增 SW3=SKRTLAE010、R14=10 kΩ、R15=1 kΩ、C10=100 nF 和 `USER_BTN_GPIO4`/`USER_BTN_SW`，移除心率根页 SW1/SW2，保留原自动下载与 J2 拆壳维护网络。新测试已先因缺少 SW3/USER_BTN 网络失败，再由真实生成器、KiCad 网表使其通过；KiCad 10.0.7 ERC 为 0 违规，PDF/SVG 与结构检查已重新执行。
+
+**下文第 1–6 节的 26 项原理图测试、PCB 测试数量、DRC/parity 和板图均为 TASK2 前的既有基线记录，不是本次变更后的 PCB 验证结果。** 当前旧 `.kicad_pcb` 未加入 SW3/R14/R15/C10，本任务未修改 PCB、未运行 PCB DRC，也不得称其为已与当前原理图同步；PCB 同步和复测留待 Task4。当前完整原理图测试与已知 PCB 中间状态另记于 `hardware/.superpowers/sdd/drax-storm-impulse/task-2-report.md`。
+
 ## 1. 自动测试与失败检查
 
 实际执行：

@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "D:\\Dev\\Projects\\elderly-care-monitoring\\hardware\\radar-schematics\\heart-monitor\\ai-xiangshou-heart.kicad_sch")
-		(date "2026-11-11T12:54:03")
+		(date "2026-11-11T22:04:43")
 		(tool "Eeschema 10.0.7")
 		(sheet
 			(number "1")
@@ -556,6 +556,58 @@
 				(tstamps "/")
 			)
 			(tstamps "4bad0fab-c806-5fe2-8056-d64b2ace8d5a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C10")
+			(value "100nF/25V X7R")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://www.murata.com/en-us/products/productdetail?partno=GRM188R71E104KA01%23")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "GRM188R71E104KA01D")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.murata.com/en-us/products/productdetail?partno=GRM188R71E104KA01%23")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "GRM188R71E104KA01D")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c2c583ca-c537-57c5-bc22-e053961ad237")
 			(units
 				(unit
 					(name "A")
@@ -1798,29 +1850,29 @@
 			)
 		)
 		(comp
-			(ref "SW1")
-			(value "TL3301NF160QG")
-			(footprint "Button_Switch_SMD:SW_Push_1P1T_NO_E-Switch_TL3301NxxxxxG")
-			(datasheet "https://www.e-switch.com/wp-content/uploads/2024/03/TL3301.pdf")
+			(ref "R14")
+			(value "10k 1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
 			(description "AI相守设计评审稿；未获生产放行")
 			(fields
 				(field
-					(name "MPN") "TL3301NF160QG")
+					(name "MPN") "RC0603FR-0710KL")
 				(field
-					(name "Footprint") "Button_Switch_SMD:SW_Push_1P1T_NO_E-Switch_TL3301NxxxxxG")
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.e-switch.com/wp-content/uploads/2024/03/TL3301.pdf")
+					(name "Datasheet") "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
 				(field
 					(name "Description") "AI相守设计评审稿；未获生产放行")
 			)
 			(libsource
 				(lib "aixs")
-				(part "SW")
+				(part "R")
 				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
 			)
 			(property
 				(name "MPN")
-				(value "TL3301NF160QG")
+				(value "RC0603FR-0710KL")
 			)
 			(property
 				(name "Sheetname")
@@ -1834,7 +1886,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "33223be0-6f2d-557f-82d5-2bb68851595e")
+			(tstamps "11bea1b5-1c95-5111-93b8-6783571a9c21")
 			(units
 				(unit
 					(name "A")
@@ -1850,29 +1902,29 @@
 			)
 		)
 		(comp
-			(ref "SW2")
-			(value "TL3301NF160QG")
-			(footprint "Button_Switch_SMD:SW_Push_1P1T_NO_E-Switch_TL3301NxxxxxG")
-			(datasheet "https://www.e-switch.com/wp-content/uploads/2024/03/TL3301.pdf")
+			(ref "R15")
+			(value "1k 1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-071KL")
 			(description "AI相守设计评审稿；未获生产放行")
 			(fields
 				(field
-					(name "MPN") "TL3301NF160QG")
+					(name "MPN") "RC0603FR-071KL")
 				(field
-					(name "Footprint") "Button_Switch_SMD:SW_Push_1P1T_NO_E-Switch_TL3301NxxxxxG")
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
-					(name "Datasheet") "https://www.e-switch.com/wp-content/uploads/2024/03/TL3301.pdf")
+					(name "Datasheet") "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-071KL")
 				(field
 					(name "Description") "AI相守设计评审稿；未获生产放行")
 			)
 			(libsource
 				(lib "aixs")
-				(part "SW")
+				(part "R")
 				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
 			)
 			(property
 				(name "MPN")
-				(value "TL3301NF160QG")
+				(value "RC0603FR-071KL")
 			)
 			(property
 				(name "Sheetname")
@@ -1886,7 +1938,59 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "1fade40f-861a-5224-a07e-14a25d4401c0")
+			(tstamps "f16260a2-a262-5a1b-ab63-5b7acb2cc4a4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW3")
+			(value "SKRTLAE010")
+			(footprint "Button_Switch_SMD:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010")
+			(datasheet "https://tech.alpsalpine.com/cms.media/product_spec_skrtlae010_en_1db35b7ed3.pdf")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "SKRTLAE010")
+				(field
+					(name "Footprint") "Button_Switch_SMD:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010")
+				(field
+					(name "Datasheet") "https://tech.alpsalpine.com/cms.media/product_spec_skrtlae010_en_1db35b7ed3.pdf")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "SW")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "SKRTLAE010")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "289d89df-b003-5760-a829-e8f2eb8bbf94")
 			(units
 				(unit
 					(name "A")
@@ -4357,6 +4461,12 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "R14")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
 				(ref "R6")
 				(pin "1")
 				(pinfunction "1_1")
@@ -4502,12 +4612,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "SW2")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-			(node
 				(ref "U5")
 				(pin "3")
 				(pinfunction "EN_3")
@@ -4583,6 +4687,12 @@
 			(class "Default")
 			(node
 				(ref "C1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C10")
 				(pin "2")
 				(pinfunction "2_2")
 				(pintype "passive")
@@ -4768,13 +4878,7 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "SW1")
-				(pin "2")
-				(pinfunction "2_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "SW2")
+				(ref "SW3")
 				(pin "2")
 				(pinfunction "2_2")
 				(pintype "passive")
@@ -4896,12 +5000,6 @@
 				(ref "R7")
 				(pin "2")
 				(pinfunction "2_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "SW1")
-				(pin "1")
-				(pinfunction "1_1")
 				(pintype "passive")
 			)
 			(node
@@ -5345,6 +5443,52 @@
 		)
 		(net
 			(code "31")
+			(name "USER_BTN_GPIO4")
+			(class "Default")
+			(node
+				(ref "C10")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R14")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R15")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "4")
+				(pinfunction "IO4_4")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "32")
+			(name "USER_BTN_SW")
+			(class "Default")
+			(node
+				(ref "R15")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "33")
 			(name "VBUS_RAW")
 			(class "Default")
 			(node
@@ -5384,7 +5528,7 @@
 			)
 		)
 		(net
-			(code "32")
+			(code "34")
 			(name "unconnected-(D3-DOUT-Pad1)")
 			(class "Default")
 			(node
@@ -5395,7 +5539,7 @@
 			)
 		)
 		(net
-			(code "33")
+			(code "35")
 			(name "unconnected-(J1-SBU1-PadA8)")
 			(class "Default")
 			(node
@@ -5406,7 +5550,7 @@
 			)
 		)
 		(net
-			(code "34")
+			(code "36")
 			(name "unconnected-(J1-SBU2-PadB8)")
 			(class "Default")
 			(node
@@ -5417,7 +5561,7 @@
 			)
 		)
 		(net
-			(code "35")
+			(code "37")
 			(name "unconnected-(M1-AIO1-Pad5)")
 			(class "Default")
 			(node
@@ -5428,7 +5572,7 @@
 			)
 		)
 		(net
-			(code "36")
+			(code "38")
 			(name "unconnected-(M1-SCL0-Pad6)")
 			(class "Default")
 			(node
@@ -5439,7 +5583,7 @@
 			)
 		)
 		(net
-			(code "37")
+			(code "39")
 			(name "unconnected-(M1-TX2-Pad4)")
 			(class "Default")
 			(node
@@ -5450,7 +5594,7 @@
 			)
 		)
 		(net
-			(code "38")
+			(code "40")
 			(name "unconnected-(U1-PG-Pad4)")
 			(class "Default")
 			(node
@@ -5461,7 +5605,7 @@
 			)
 		)
 		(net
-			(code "39")
+			(code "41")
 			(name "unconnected-(U2-PG-Pad4)")
 			(class "Default")
 			(node
@@ -5472,7 +5616,7 @@
 			)
 		)
 		(net
-			(code "40")
+			(code "42")
 			(name "unconnected-(U3-NC-Pad7)")
 			(class "Default")
 			(node
@@ -5483,7 +5627,7 @@
 			)
 		)
 		(net
-			(code "41")
+			(code "43")
 			(name "unconnected-(U3-NC-Pad8)")
 			(class "Default")
 			(node
@@ -5494,7 +5638,7 @@
 			)
 		)
 		(net
-			(code "42")
+			(code "44")
 			(name "unconnected-(U3-~{CTS}-Pad9)")
 			(class "Default")
 			(node
@@ -5505,7 +5649,7 @@
 			)
 		)
 		(net
-			(code "43")
+			(code "45")
 			(name "unconnected-(U3-~{DCD}-Pad12)")
 			(class "Default")
 			(node
@@ -5516,7 +5660,7 @@
 			)
 		)
 		(net
-			(code "44")
+			(code "46")
 			(name "unconnected-(U3-~{DSR}-Pad10)")
 			(class "Default")
 			(node
@@ -5527,7 +5671,7 @@
 			)
 		)
 		(net
-			(code "45")
+			(code "47")
 			(name "unconnected-(U3-~{RI}-Pad11)")
 			(class "Default")
 			(node
@@ -5538,7 +5682,7 @@
 			)
 		)
 		(net
-			(code "46")
+			(code "48")
 			(name "unconnected-(U5-IO1-Pad39)")
 			(class "Default")
 			(node
@@ -5549,7 +5693,7 @@
 			)
 		)
 		(net
-			(code "47")
+			(code "49")
 			(name "unconnected-(U5-IO2-Pad38)")
 			(class "Default")
 			(node
@@ -5560,7 +5704,7 @@
 			)
 		)
 		(net
-			(code "48")
+			(code "50")
 			(name "unconnected-(U5-IO3-Pad15)")
 			(class "Default")
 			(node
@@ -5571,18 +5715,7 @@
 			)
 		)
 		(net
-			(code "49")
-			(name "unconnected-(U5-IO4-Pad4)")
-			(class "Default")
-			(node
-				(ref "U5")
-				(pin "4")
-				(pinfunction "IO4_4")
-				(pintype "bidirectional+no_connect")
-			)
-		)
-		(net
-			(code "50")
+			(code "51")
 			(name "unconnected-(U5-IO5-Pad5)")
 			(class "Default")
 			(node
@@ -5593,7 +5726,7 @@
 			)
 		)
 		(net
-			(code "51")
+			(code "52")
 			(name "unconnected-(U5-IO6-Pad6)")
 			(class "Default")
 			(node
@@ -5604,7 +5737,7 @@
 			)
 		)
 		(net
-			(code "52")
+			(code "53")
 			(name "unconnected-(U5-IO7-Pad7)")
 			(class "Default")
 			(node
@@ -5615,7 +5748,7 @@
 			)
 		)
 		(net
-			(code "53")
+			(code "54")
 			(name "unconnected-(U5-IO8-Pad12)")
 			(class "Default")
 			(node
@@ -5626,7 +5759,7 @@
 			)
 		)
 		(net
-			(code "54")
+			(code "55")
 			(name "unconnected-(U5-IO9-Pad17)")
 			(class "Default")
 			(node
@@ -5637,7 +5770,7 @@
 			)
 		)
 		(net
-			(code "55")
+			(code "56")
 			(name "unconnected-(U5-IO10-Pad18)")
 			(class "Default")
 			(node
@@ -5648,7 +5781,7 @@
 			)
 		)
 		(net
-			(code "56")
+			(code "57")
 			(name "unconnected-(U5-IO11-Pad19)")
 			(class "Default")
 			(node
@@ -5659,7 +5792,7 @@
 			)
 		)
 		(net
-			(code "57")
+			(code "58")
 			(name "unconnected-(U5-IO12-Pad20)")
 			(class "Default")
 			(node
@@ -5670,7 +5803,7 @@
 			)
 		)
 		(net
-			(code "58")
+			(code "59")
 			(name "unconnected-(U5-IO13-Pad21)")
 			(class "Default")
 			(node
@@ -5681,7 +5814,7 @@
 			)
 		)
 		(net
-			(code "59")
+			(code "60")
 			(name "unconnected-(U5-IO14-Pad22)")
 			(class "Default")
 			(node
@@ -5692,7 +5825,7 @@
 			)
 		)
 		(net
-			(code "60")
+			(code "61")
 			(name "unconnected-(U5-IO15-Pad8)")
 			(class "Default")
 			(node
@@ -5703,7 +5836,7 @@
 			)
 		)
 		(net
-			(code "61")
+			(code "62")
 			(name "unconnected-(U5-IO16-Pad9)")
 			(class "Default")
 			(node
@@ -5714,7 +5847,7 @@
 			)
 		)
 		(net
-			(code "62")
+			(code "63")
 			(name "unconnected-(U5-IO21-Pad23)")
 			(class "Default")
 			(node
@@ -5725,7 +5858,7 @@
 			)
 		)
 		(net
-			(code "63")
+			(code "64")
 			(name "unconnected-(U5-IO35-Pad28)")
 			(class "Default")
 			(node
@@ -5736,7 +5869,7 @@
 			)
 		)
 		(net
-			(code "64")
+			(code "65")
 			(name "unconnected-(U5-IO36-Pad29)")
 			(class "Default")
 			(node
@@ -5747,7 +5880,7 @@
 			)
 		)
 		(net
-			(code "65")
+			(code "66")
 			(name "unconnected-(U5-IO37-Pad30)")
 			(class "Default")
 			(node
@@ -5758,7 +5891,7 @@
 			)
 		)
 		(net
-			(code "66")
+			(code "67")
 			(name "unconnected-(U5-IO38-Pad31)")
 			(class "Default")
 			(node
@@ -5769,7 +5902,7 @@
 			)
 		)
 		(net
-			(code "67")
+			(code "68")
 			(name "unconnected-(U5-IO39-Pad32)")
 			(class "Default")
 			(node
@@ -5780,7 +5913,7 @@
 			)
 		)
 		(net
-			(code "68")
+			(code "69")
 			(name "unconnected-(U5-IO40-Pad33)")
 			(class "Default")
 			(node
@@ -5791,7 +5924,7 @@
 			)
 		)
 		(net
-			(code "69")
+			(code "70")
 			(name "unconnected-(U5-IO41-Pad34)")
 			(class "Default")
 			(node
@@ -5802,7 +5935,7 @@
 			)
 		)
 		(net
-			(code "70")
+			(code "71")
 			(name "unconnected-(U5-IO42-Pad35)")
 			(class "Default")
 			(node
@@ -5813,7 +5946,7 @@
 			)
 		)
 		(net
-			(code "71")
+			(code "72")
 			(name "unconnected-(U5-IO45-Pad26)")
 			(class "Default")
 			(node
@@ -5824,7 +5957,7 @@
 			)
 		)
 		(net
-			(code "72")
+			(code "73")
 			(name "unconnected-(U5-IO46-Pad16)")
 			(class "Default")
 			(node
@@ -5835,7 +5968,7 @@
 			)
 		)
 		(net
-			(code "73")
+			(code "74")
 			(name "unconnected-(U5-IO47-Pad24)")
 			(class "Default")
 			(node
@@ -5846,7 +5979,7 @@
 			)
 		)
 		(net
-			(code "74")
+			(code "75")
 			(name "unconnected-(U5-USB_D+-Pad14)")
 			(class "Default")
 			(node
@@ -5857,7 +5990,7 @@
 			)
 		)
 		(net
-			(code "75")
+			(code "76")
 			(name "unconnected-(U5-USB_D--Pad13)")
 			(class "Default")
 			(node

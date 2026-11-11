@@ -228,6 +228,54 @@
       "file": "yageo-rt0603brb07100kl.pdf",
       "supports": "100kΩ、0.1%、±10ppm/°C、0603、0.1W、75V",
       "limitations": "按25°C至85°C相反温漂方向与VFB联合计算，不替代实测"
+    },
+    {
+      "id": "alps-skrtlae010-product-page",
+      "publisher": "Alps Alpine Co., Ltd.",
+      "model": "SKRTLAE010 / SKRT Series",
+      "version": "在线产品页 / 2026-11-11获取",
+      "url": "https://tech.alpsalpine.com/e/products/detail/SKRTLAE010/",
+      "retrieved": "2026-11-11",
+      "sha256": "605c330e0cfa831c4326ecb5a87b98e624a878e7532454abd7a9dcfb969c4b81",
+      "file": "alps-skrtlae010-product.html",
+      "supports": "Surface mount、Side push、1.6N、0.2mm行程、3.3mm产品高度、4.5×3.4×3.3mm及100000 cycles标称寿命",
+      "limitations": "原厂明确该目录仅供概要参考，供货须取得正式规格并按量产条件验证；不证明外壳按压柱、预压、有效行程、装配公差或机械匹配通过"
+    },
+    {
+      "id": "alps-skrtlae010-product-spec",
+      "publisher": "Alps Alpine（文档署名 ALPS ELECTRIC CO., LTD.）",
+      "model": "SKRTLAE010",
+      "version": "KRT-701 / 201707（For reference）",
+      "url": "https://tech.alpsalpine.com/cms.media/product_spec_skrtlae010_en_1db35b7ed3.pdf",
+      "retrieved": "2026-11-11",
+      "sha256": "e7f14671f396defdddc3aab5774da62f07b2fa6c585f3c7fc18bddaa005ff20e",
+      "file": "alps-skrtlae010-product-spec.pdf",
+      "supports": "1P1T、12VDC/50mA最大额定、1.6±0.5N、0.2 +0.2/-0.1mm行程、ON/OFF bounce均最大10ms及回流焊注意事项",
+      "limitations": "文档标记For reference；外形/触点细节仍引用装配图，不替代正式供货规格、采购实物、封装审查、样机或外壳机械验证"
+    },
+    {
+      "id": "yageo-user-button-1k-spec",
+      "publisher": "YAGEO",
+      "model": "RC0603FR-071KL",
+      "version": "精确料号规格页 / Generated 11/10/2026（原文）",
+      "url": "https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-071KL",
+      "retrieved": "2026-11-11",
+      "sha256": "abd93d88ab5ae6f61f9e2c92c803fefcef093cf888de64f2d3a9e8f42bc1f94c",
+      "file": "yageo-rc0603fr-071kl.pdf",
+      "supports": "RC系列厚膜、1kΩ、±1%、0603/1608、0.1W(70°C)、±100ppm/°C及外形尺寸",
+      "limitations": "证明候选器件参数而非由命名反推；不证明实际采购、库存、批次、供货锁定或本板实测"
+    },
+    {
+      "id": "yageo-user-button-1k-search",
+      "publisher": "YAGEO",
+      "model": "RC0603FR-071KL",
+      "version": "在线精确料号搜索 / 2026-11-11获取",
+      "url": "https://www.yageo.com/en/ProductSearch/PartNumberSearch?part_number=RC0603FR-071KL",
+      "retrieved": "2026-11-11",
+      "sha256": "5fe2e346d068d2b38d4346292103f3647eeeb1ee371012b7a89572ca8a567f13",
+      "file": "yageo-rc0603fr-071kl-search.html",
+      "supports": "Total records 1；RC、0603(1608)、Resistance=1000Ω、±1%、0.1W与纸带7英寸卷盘",
+      "limitations": "在线搜索结果与页面Stock字样不是本次采购库存凭证；TCR栏仅写Based on Spec，额外参数以精确规格页为准"
     }
   ],
   "power_budget": {

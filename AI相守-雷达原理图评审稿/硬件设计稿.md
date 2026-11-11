@@ -10,7 +10,7 @@
 ## 1. 产品边界与目标
 
 - 目标/候选外购完整 **HLK-LD6002** 体征雷达模组，自研 ESP32-S3 主控底板；实际采购完整型号、硬件/固件版本尚未取得订单与实物证据闭环，不得仅凭同名资料认定。
-- 自研范围：USB-C 5 V 输入与保护、主控和雷达两路独立稳压、CH340C 烧录/日志、自动/手动下载复位、GPIO48 状态灯、测试点、外购模组连接边界。
+- 自研范围：USB-C 5 V 输入与保护、主控和雷达两路独立稳压、CH340C 烧录/日志、自动下载与拆壳维护、GPIO4 独立用户键、GPIO48 状态灯、测试点、外购模组连接边界。
 - 不设计雷达内部 60 GHz 射频、PCB 微带天线、信号处理或算法；不包含 SOS 音频、电池或跌倒雷达差异电路。
 - M1 的工程原型接口按官方产品图、V1.1 与 STEP 采用 2.00 mm 1×08 插座和真实 1–8 脚号；实际采购件、插座高度、固定孔与天线结构仍须按实物冻结。
 
@@ -108,6 +108,7 @@ LD6002 模组端另放 C101 = 100 nF 与 C102 = 22 µF。U2 输出端和模组�
 | 3.3 V / GND | 2 / 1、40、41 | `3V3_MCU` / `GND` |
 | EN | 3 | `ESP_EN` |
 | GPIO0 / BOOT | 27 | `GPIO0` |
+| 独立用户键 | 4 | `USER_BTN_GPIO4`，经 R15 至 SW3 |
 | UART0 RX / TX | 36 / 37 | GPIO44 / GPIO43 |
 | 雷达 UART TX / RX | 10 / 11 | GPIO17 / GPIO18 |
 | RGB DIN | 25 | `GPIO48_RGB` |
@@ -124,15 +125,15 @@ LD6002 模组端另放 C101 = 100 nF 与 C102 = 22 µF。U2 输出端和模组�
 - NC=7/8 保持不连接；未用 CTS/DSR/RI/DCD 标记 no-connect。
 - 该 USB-C/CH340C 口只承担固件烧录和 UART0 日志，不是雷达 CP2102 调试数据口。
 
-### 4.3 自动下载与手动兜底
+### 4.3 自动下载与拆壳维护
 
 按 Espressif ESP32-S3-DevKitC-1 官方原理图展开，不使用功能黑盒：
 
 - DTR_N → R10 = 10 kΩ → Q1 B；Q1 E 接 RTS_N；Q1 C → R8 = 0 Ω → ESP_EN。
 - RTS_N → R12 = 10 kΩ → Q2 B；Q2 E 接 DTR_N；Q2 C → R13 = 0 Ω → GPIO0。
 - Q1/Q2 冻结为 L8050QLT1G / SOT-23，使用真实 B=1、E=2、C=3 符号与封装；R8/R9/R13 = 0 Ω（RC0603FR-070RL），R10/R12 = 10 kΩ（RC0603FR-0710KL）。
-- EN：R6 = 10 kΩ 上拉、C6 = GRM188R71C105KA12D（1 µF/16 V X7R/0603）对地、RESET 按键可拉低。
-- GPIO0：R7 = 10 kΩ 上拉、BOOT 按键可拉低；SW1/SW2 均为 TL3301NF160QG，使用配套 KiCad 封装。
+- EN：保留 R6 = 10 kΩ 上拉、C6 = GRM188R71C105KA12D（1 µF/16 V X7R/0603）对地以及 U5-3、R8、J2-7 的 `ESP_EN` 网络。
+- GPIO0：保留 R7 = 10 kΩ 上拉以及 U5-27、R13、J2-8 的 `GPIO0` 网络。心率根页不再放置 SW1/SW2，BOOT/RESET 不再兼任日常用户按键。
 
 | DTR# | RTS# | EN | GPIO0 |
 |---|---|---|---|
@@ -141,7 +142,14 @@ LD6002 模组端另放 C101 = 100 nF 与 C102 = 22 µF。U2 输出端和模组�
 | 1 | 0 | 0 | 1 |
 | 0 | 1 | 1 | 0 |
 
-两路同时有效不会持续复位。仍须在样机上验证实际 CH340C 驱动、esptool 时序和手动兜底。
+两路同时有效不会持续复位。拆壳维护时以 J2-4 为公共 GND：J2-8↔J2-4=BOOT，J2-7↔J2-4=RESET；只使用绝缘跳线或治具短接。实际排针贴装、拆壳操作空间、外壳可达性与产线夹具仍未验证，不能写成机械匹配通过。仍须在样机上验证实际 CH340C 驱动、esptool 时序和维护短接。
+
+### 4.4 独立用户键 GPIO4
+
+- SW3 采用 Alps Alpine **SKRTLAE010** 侧按开关，封装固定为 `Button_Switch_SMD:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010`。标准封装含重复 Pin1/Pin2、两个 MP 安装焊盘及两个无编号 NPTH；原理图只连接 Pin1/Pin2，MP/NPTH 不凭空接地。
+- `3V3_MCU → R14=10 kΩ（RC0603FR-0710KL）→ USER_BTN_GPIO4`；该节点连接 U5 Pad4/GPIO4、C10=100 nF（GRM188R71E104KA01D）到 GND，并经 R15=1 kΩ（RC0603FR-071KL）到 `USER_BTN_SW`/SW3-1；SW3-2 接 GND。
+- 释放时 GPIO4 约为 3.3 V；按下稳态约 `3.3×1/(10+1)=0.30 V`，低于 `0.25×VDD≈0.825 V`。释放充电时间常数约 `R14×C10=1 ms`；Alps 资料给出 ON/OFF bounce 均最大 10 ms，固件侧 30 ms 稳定电平消抖由独立固件任务实现与验证，本轮不修改固件。
+- 官方资料只证明器件标称规格与封装选择，不证明按压柱、预压、有效行程、装配公差或外壳机械匹配；这些继续归 TBD-016，未关闭。
 
 ## 5. USB-C、保护与状态灯
 
@@ -164,13 +172,14 @@ LD6002 模组端另放 C101 = 100 nF 与 C102 = 22 µF。U2 输出端和模组�
 2. 工程原型按四层、1.6 mm、1 oz 铜厚设计。USB 位于底部，LD6002 位于上半部并朝向正面透射面板，ESP32 天线朝右侧板边；模组投影区设置全层铜/走线禁区，是否需 FR4 镂空待实物与结构复核。
 3. U1/U2 同时峰值、热、启动、短路、有效电容和纹波的设计预算已完成并记录于第 3.3 节及 `sources.json/power_budget`；这些只关闭设计计算，不替代模组脚纹波、热、短路和自动下载的 PCB/样机验证。
 4. F1/D1/RGB、自动下载器件、全部无源件以及 M1/J2/TP 原型接口均有真实封装；ESP32 与 LD6002 的实际采购版本、插座高度、固定和结构仍不得以候选值替代。
-5. 原型 PCB 已执行填铜、DRC、布局和网表复核：0 Errors、0 未连接、0 parity 问题；仅保留 U5 的一条库副本警告，详见 `verification-report.md`。TBD-001/012/016/017 未关闭以及 TBD-014 联调未完成时，不得将工程原型作为投板、采购冻结或生产放行依据。
+5. 既有原型 PCB 的填铜、DRC、布局和网表复核记录见 `verification-report.md`，但那是本次独立按键整改前的旧基线。本任务只更新原理图与原理图评审包，旧 `.kicad_pcb` 尚未加入 SW3/R14/R15/C10，PCB 同步、DRC 与 parity 留待 Task4；不得把旧 PCB 误称为已与当前原理图同步。TBD-001/012/016/017 未关闭以及 TBD-014 联调未完成时，不得将工程原型作为投板、采购冻结或生产放行依据。
 
 ## 8. 资料依据
 
 - 项目固件：`firmware/nianan-s3-tcp/README.md`、`platformio.ini`。
 - 海凌科 HLK-LD6002 产品页：https://www.hlktech.com/Goods-337.html 。
 - 海凌科 HLK-LD6002 V1.1（2024-12）与 V1.0（2023-09）规格书原文、产品页快照、SHA-256 和适用边界：`evidence/heart/sources.json` 及同目录文件；原始 URL 逐项记录在清单中。
+- Alps Alpine SKRTLAE010 产品页与 KRT-701（201707）规格书、Yageo RC0603FR-071KL 精确料号规格页/搜索页：同见 `evidence/heart/sources.json`，含原始文件、SHA-256 与机械/供货限制。
 - Espressif ESP32-S3 原理图检查：https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/schematic-checklist.html 。
 - Espressif 自动下载：https://docs.espressif.com/projects/esptool/en/latest/esp32s3/advanced-topics/boot-mode-selection.html 。
 - ESP32-S3-DevKitC-1 官方原理图：https://dl.espressif.com/dl/schematics/SCH_ESP32-S3-DevKitC-1_V1.1_20221130.pdf 。

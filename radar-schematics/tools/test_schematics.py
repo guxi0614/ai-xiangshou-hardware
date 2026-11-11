@@ -106,7 +106,7 @@ class SchematicDeliverableTests(unittest.TestCase):
             text,
             re.DOTALL,
         )
-        if match is None:
+        if match is None or match.group(1) is None:
             return set()
         return set(re.findall(r'\(ref "([^"]+)"\)\s+\(pin "([^"]+)"\)', match.group(1)))
 
@@ -153,6 +153,55 @@ class SchematicDeliverableTests(unittest.TestCase):
         for net_name, required_nodes in expectations.items():
             with self.subTest(net=net_name):
                 self.assertTrue(required_nodes.issubset(self.net_nodes(text, net_name)))
+
+    def test_heart_user_button_gpio4_and_maintenance_access(self):
+        schematic = (HEART / "ai-xiangshou-heart.kicad_sch").read_text(encoding="utf-8")
+        netlist = (ROOT / "review" / "netlist" / "ai-xiangshou-heart.net").read_text(encoding="utf-8")
+        for reference in ("SW3", "R14", "C10", "R15"):
+            with self.subTest(required_component=reference):
+                self.assertIsNotNone(self.component(schematic, reference)[0])
+        expected_nets = {
+            "USER_BTN_GPIO4": {("U5", "4"), ("R14", "2"), ("C10", "1"), ("R15", "1")},
+            "USER_BTN_SW": {("R15", "2"), ("SW3", "1")},
+            "GPIO0": {("U5", "27"), ("R7", "2"), ("R13", "2"), ("J2", "8")},
+            "ESP_EN": {("U5", "3"), ("R6", "2"), ("C6", "1"), ("R8", "2"), ("J2", "7")},
+            "DTR_N": {("R10", "1"), ("Q2", "2")},
+            "DTR_BASE": {("R10", "2"), ("Q1", "1")},
+            "RTS_N": {("R12", "1"), ("Q1", "2")},
+            "RTS_BASE": {("R12", "2"), ("Q2", "1")},
+            "ESP_EN_OD": {("Q1", "3"), ("R8", "1")},
+            "GPIO0_OD": {("Q2", "3"), ("R13", "1")},
+        }
+        for net_name, required_nodes in expected_nets.items():
+            with self.subTest(net=net_name):
+                self.assertTrue(required_nodes.issubset(self.net_nodes(netlist, net_name)))
+        self.assertIn(("R14", "1"), self.net_nodes(netlist, "3V3_MCU"))
+        self.assertIn(("C10", "2"), self.net_nodes(netlist, "GND"))
+        self.assertIn(("SW3", "2"), self.net_nodes(netlist, "GND"))
+        self.assertIn(("J2", "4"), self.net_nodes(netlist, "GND"))
+        self.assertNotIn("unconnected-(U5-IO4-Pad4)", netlist)
+        self.assertNotRegex(netlist, r'\(ref "U5"\)\s+\(pin "4"\)[^\n]*\(pintype "[^"]*no_connect')
+
+        expected_parts = {
+            "R14": ("10k 1%", "RC0603FR-0710KL", "Resistor_SMD:R_0603_1608Metric"),
+            "C10": ("100nF/25V X7R", "GRM188R71E104KA01D", "Capacitor_SMD:C_0603_1608Metric"),
+            "R15": ("1k 1%", "RC0603FR-071KL", "Resistor_SMD:R_0603_1608Metric"),
+            "SW3": ("SKRTLAE010", "SKRTLAE010", "Button_Switch_SMD:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010"),
+        }
+        for reference, (value, mpn, footprint) in expected_parts.items():
+            with self.subTest(reference=reference):
+                _, block = self.component(schematic, reference)
+                self.assertEqual(value, self.property_value(block, "Value"))
+                self.assertEqual(mpn, self.property_value(block, "MPN"))
+                self.assertEqual(footprint, self.property_value(block, "Footprint"))
+                self.assertTrue(self.property_value(block, "Datasheet").startswith("https://"))
+        for net_name in ("GPIO0", "ESP_EN"):
+            self.assertFalse({("SW3", "1"), ("SW3", "2")}.intersection(self.net_nodes(netlist, net_name)))
+        for reference in ("SW1", "SW2"):
+            self.assertIsNone(self.component(schematic, reference)[0])
+            self.assertNotIn(f'(ref "{reference}")', netlist)
+        for token in ("J2-8↔J2-4=BOOT", "J2-7↔J2-4=RESET", "J2-4=公共GND", "拆壳"):
+            self.assertIn(token, schematic)
 
     def test_tps62130_power_reference_circuits(self):
         text = (ROOT / "review" / "netlist" / "ai-xiangshou-heart.net").read_text(encoding="utf-8")
@@ -345,7 +394,8 @@ class SchematicDeliverableTests(unittest.TestCase):
             "R8": "RC0603FR-070RL", "R9": "RC0603FR-070RL",
             "R10": "RC0603FR-0710KL", "R12": "RC0603FR-0710KL",
             "R13": "RC0603FR-070RL", "C5": "GRM188R71E104KA01D",
-            "C6": "GRM188R71C105KA12D",
+            "C6": "GRM188R71C105KA12D", "R14": "RC0603FR-0710KL",
+            "C10": "GRM188R71E104KA01D", "R15": "RC0603FR-071KL",
         }
         for reference, mpn in expected.items():
             with self.subTest(reference=reference):
@@ -358,11 +408,15 @@ class SchematicDeliverableTests(unittest.TestCase):
                 _, block = self.component(text, reference)
                 self.assertEqual("L8050QLT1G", self.property_value(block, "MPN"))
                 self.assertEqual("Package_TO_SOT_SMD:SOT-23", self.property_value(block, "Footprint"))
+        _, sw3 = self.component(text, "SW3")
+        self.assertEqual("SKRTLAE010", self.property_value(sw3, "MPN"))
+        self.assertEqual(
+            "Button_Switch_SMD:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010",
+            self.property_value(sw3, "Footprint"),
+        )
         for reference in ("SW1", "SW2"):
-            with self.subTest(reference=reference):
-                _, block = self.component(text, reference)
-                self.assertEqual("TL3301NF160QG", self.property_value(block, "MPN"))
-                self.assertEqual("Button_Switch_SMD:SW_Push_1P1T_NO_E-Switch_TL3301NxxxxxG", self.property_value(block, "Footprint"))
+            with self.subTest(removed=reference):
+                self.assertIsNone(self.component(text, reference)[0])
         pending = (ROOT / "tbd-register.md").read_text(encoding="utf-8")
         self.assertRegex(pending, r'\| TBD-009 \| 阻塞 \| 已关闭 \|')
         self.assertRegex(pending, r'\| TBD-013 \| 阻塞 \| 已关闭 \|')
