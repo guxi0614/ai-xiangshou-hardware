@@ -203,6 +203,55 @@ class SchematicDeliverableTests(unittest.TestCase):
         for token in ("J2-8↔J2-4=BOOT", "J2-7↔J2-4=RESET", "J2-4=公共GND", "拆壳"):
             self.assertIn(token, schematic)
 
+    def test_heart_sw3_footprint_pad_counts_match_documents(self):
+        footprint_path = Path(
+            "D:/Dev/Tools/KiCad/10.0/share/kicad/footprints/Button_Switch_SMD.pretty/"
+            "SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010.kicad_mod"
+        )
+        footprint = footprint_path.read_text(encoding="utf-8")
+        pads = re.findall(r'^\s*\(pad\s+"([^"]*)"\s+(\S+)', footprint, re.MULTILINE)
+        actual = {
+            name: sum(number == name for number, _ in pads)
+            for name in ("1", "2", "MP")
+        }
+        actual["NPTH"] = sum(not number and kind == "np_thru_hole" for number, kind in pads)
+        self.assertEqual({"1": 2, "2": 1, "MP": 2, "NPTH": 2}, actual)
+
+        report = ROOT.parent / ".superpowers" / "sdd" / "drax-storm-impulse" / "task-2-report.md"
+        documents = {
+            "hardware-design.md": (ROOT / "hardware-design.md").read_text(encoding="utf-8"),
+            "task-2-report.md": report.read_text(encoding="utf-8"),
+        }
+        for name, text in documents.items():
+            with self.subTest(document=name):
+                self.assertIn("Pin1×2、Pin2×1、MP×2、NPTH×2", text)
+                self.assertNotIn("Pin1/Pin2 各有重复焊盘", text)
+                self.assertNotIn("重复 Pin1/Pin2", text)
+
+    def test_heart_yageo_search_html_is_only_client_shell_evidence(self):
+        directory = ROOT / "evidence" / "heart"
+        data = json.loads((directory / "sources.json").read_text(encoding="utf-8"))
+        documents = {item["id"]: item for item in data["documents"]}
+        search = documents["yageo-user-button-1k-search"]
+        html = (directory / search["file"]).read_text(encoding="utf-8")
+        for token in ("Total records", "Resistance", "1,000", "0.1W", "0.1 W"):
+            with self.subTest(absent_from_raw_html=token):
+                self.assertNotIn(token, html)
+        visible = re.sub(r"<(script|style)\b.*?</\1>", "", html, flags=re.IGNORECASE | re.DOTALL)
+        visible = re.sub(r"<[^>]+>", "\n", visible)
+        self.assertNotIn(search["model"], visible)
+
+        for token in ("Total records", "Resistance=", "0603(1608)", "±1%", "0.1W", "纸带"):
+            with self.subTest(unsupported_manifest_claim=token):
+                self.assertNotIn(token, search["supports"])
+        self.assertIn("客户端渲染页面外壳", search["supports"])
+        self.assertEqual("yageo-user-button-1k-spec", search.get("parameter_evidence"))
+        self.assertIn("不作为R15参数依据", search["limitations"])
+        spec = documents["yageo-user-button-1k-spec"]
+        self.assertEqual("yageo-rc0603fr-071kl.pdf", spec["file"])
+        for token in ("1kΩ", "±1%", "0603/1608", "0.1W"):
+            self.assertIn(token, spec["supports"])
+
     def test_tps62130_power_reference_circuits(self):
         text = (ROOT / "review" / "netlist" / "ai-xiangshou-heart.net").read_text(encoding="utf-8")
         for ref, sw_net, fb_net, output_net, inductor, r_top, r_bottom in (

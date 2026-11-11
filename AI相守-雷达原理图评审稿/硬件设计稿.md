@@ -146,7 +146,7 @@ LD6002 模组端另放 C101 = 100 nF 与 C102 = 22 µF。U2 输出端和模组�
 
 ### 4.4 独立用户键 GPIO4
 
-- SW3 采用 Alps Alpine **SKRTLAE010** 侧按开关，封装固定为 `Button_Switch_SMD:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010`。标准封装含重复 Pin1/Pin2、两个 MP 安装焊盘及两个无编号 NPTH；原理图只连接 Pin1/Pin2，MP/NPTH 不凭空接地。
+- SW3 采用 Alps Alpine **SKRTLAE010** 侧按开关，封装固定为 `Button_Switch_SMD:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010`。标准封装实际为 Pin1×2、Pin2×1、MP×2、NPTH×2；原理图只连接 Pin1/Pin2，MP/NPTH 不凭空接地。
 - `3V3_MCU → R14=10 kΩ（RC0603FR-0710KL）→ USER_BTN_GPIO4`；该节点连接 U5 Pad4/GPIO4、C10=100 nF（GRM188R71E104KA01D）到 GND，并经 R15=1 kΩ（RC0603FR-071KL）到 `USER_BTN_SW`/SW3-1；SW3-2 接 GND。
 - 释放时 GPIO4 约为 3.3 V；按下稳态约 `3.3×1/(10+1)=0.30 V`，低于 `0.25×VDD≈0.825 V`。释放充电时间常数约 `R14×C10=1 ms`；Alps 资料给出 ON/OFF bounce 均最大 10 ms，固件侧 30 ms 稳定电平消抖由独立固件任务实现与验证，本轮不修改固件。
 - 官方资料只证明器件标称规格与封装选择，不证明按压柱、预压、有效行程、装配公差或外壳机械匹配；这些继续归 TBD-016，未关闭。

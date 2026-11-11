@@ -269,13 +269,14 @@
       "id": "yageo-user-button-1k-search",
       "publisher": "YAGEO",
       "model": "RC0603FR-071KL",
-      "version": "在线精确料号搜索 / 2026-11-11获取",
+      "version": "在线搜索页客户端外壳 / 2026-11-11获取",
       "url": "https://www.yageo.com/en/ProductSearch/PartNumberSearch?part_number=RC0603FR-071KL",
       "retrieved": "2026-11-11",
       "sha256": "5fe2e346d068d2b38d4346292103f3647eeeb1ee371012b7a89572ca8a567f13",
       "file": "yageo-rc0603fr-071kl-search.html",
-      "supports": "Total records 1；RC、0603(1608)、Resistance=1000Ω、±1%、0.1W与纸带7英寸卷盘",
-      "limitations": "在线搜索结果与页面Stock字样不是本次采购库存凭证；TCR栏仅写Based on Spec，额外参数以精确规格页为准"
+      "supports": "仅证明Yageo官方产品搜索入口及客户端渲染页面外壳；原始HTML可见文本不含精确料号结果行或参数表",
+      "limitations": "原始HTML仅为客户端渲染外壳，不作为R15参数依据；Total records、阻值、封装、精度、功率与包装均无该HTML原始证据；R15参数依据仅为独立PDF yageo-user-button-1k-spec；Stock字样不作为采购库存凭证",
+      "parameter_evidence": "yageo-user-button-1k-spec"
     }
   ],
   "power_budget": {
