@@ -1,0 +1,2952 @@
+(export
+	(version "E")
+	(design
+		(source "D:\\Dev\\Projects\\elderly-care-monitoring\\hardware\\radar-schematics\\fall-monitor\\ai-xiangshou-fall.kicad_sch")
+		(date "2026-11-10T14:26:21")
+		(tool "Eeschema 10.0.7")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "AI Xiangshou Fall Monitor - COMMON")
+				(company)
+				(rev "A-REVIEW")
+				(date "2026-11-10")
+				(source "ai-xiangshou-fall.kicad_sch")
+				(comment
+					(number "1")
+					(value "AI Xiangshou - schematic design review only")
+				)
+				(comment
+					(number "2")
+					(value "No PCB / no production release / TBD items must be closed")
+				)
+				(comment
+					(number "3")
+					(value "Native KiCad draft generated for engineering review")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "2")
+			(name "/FALL RADAR VARIANT/")
+			(tstamps "/164ea1a6-035d-5e68-a549-e5c582b93d17/")
+			(title_block
+				(title "AI Xiangshou Fall Monitor - RADAR VARIANT")
+				(company)
+				(rev "A-REVIEW")
+				(date "2026-11-10")
+				(source "fall-radar.kicad_sch")
+				(comment
+					(number "1")
+					(value "AI Xiangshou - schematic design review only")
+				)
+				(comment
+					(number "2")
+					(value "No PCB / no production release / TBD items must be closed")
+				)
+				(comment
+					(number "3")
+					(value "Native KiCad draft generated for engineering review")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "+5V BULK TBD")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-fall")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-fall.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "dd4a9dd1-c14f-5e80-aeaf-4b58e7970cdc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "3V3_MCU BULK TBD")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-fall")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-fall.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "18d230b4-d34a-5197-926f-19fca714c0c1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C3")
+			(value "100nF")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-fall")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-fall.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "22e3e418-2247-53b0-8345-60b7fd8add7d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C4")
+			(value "RADAR BULK TBD")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-fall")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-fall.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8ac21e24-9ba9-568f-98a5-35406281964d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C5")
+			(value "100nF")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-fall")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-fall.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d981420f-e019-50d9-9da7-fb7b8f70400a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C6")
+			(value "100nF")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-fall")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-fall.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5c1c4bc7-2bcc-5626-94bf-4efbaabeeee5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C7")
+			(value "1uF EN")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-fall")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-fall.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "365664e8-0586-53b1-b82b-a617162ff9c1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C8")
+			(value "100nF")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-fall")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-fall.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "82a07b94-693d-58a2-a1fe-366c0b9a9d97")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "VBUS TVS TBD")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "TVS")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-fall")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-fall.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d907aac6-ff12-5b72-8d84-46e46406f8c2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A")
+						)
+						(pin
+							(num "K")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D2")
+			(value "USB2.0 ESD TBD")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "USB_ESD")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-fall")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-fall.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a96790e7-232d-5be3-bbb1-a3646063dde6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "DM")
+						)
+						(pin
+							(num "DP")
+						)
+						(pin
+							(num "GND")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D3")
+			(value "GPIO48 RGB; 3V3 VIH CHECK TBD")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "WS2812")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-fall")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-fall.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1be1bdb0-a921-509b-8964-98489acb629b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "VDD")
+						)
+						(pin
+							(num "DIN")
+						)
+						(pin
+							(num "GND")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F1")
+			(value "OVERCURRENT LIMIT TBD")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "INPUT_PROTECT")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-fall")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-fall.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "cf8904d0-b1d2-536f-9906-455332eff5a7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "IN")
+						)
+						(pin
+							(num "OUT")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "USB-C 5V + UART")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "USB_C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-fall")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-fall.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "76788209-db0e-5f1e-b435-7e403c9aeb8b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "SHLD")
+						)
+						(pin
+							(num "GND")
+						)
+						(pin
+							(num "DM")
+						)
+						(pin
+							(num "DP")
+						)
+						(pin
+							(num "CC2")
+						)
+						(pin
+							(num "CC1")
+						)
+						(pin
+							(num "VBUS")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "TEST POINTS")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "DEBUG")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-fall")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-fall.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "986c22d5-1c40-5dbe-b2bb-b41cda872482")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "BOOT")
+						)
+						(pin
+							(num "EN")
+						)
+						(pin
+							(num "RX")
+						)
+						(pin
+							(num "TX")
+						)
+						(pin
+							(num "GND")
+						)
+						(pin
+							(num "RVCC")
+						)
+						(pin
+							(num "3V3")
+						)
+						(pin
+							(num "5V")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "5.1k CC Rd")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "R")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-fall")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-fall.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0f570c01-a8c4-5476-bb3b-56a3342b4e25")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "5.1k CC Rd")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "R")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-fall")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-fall.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "59c357ba-bdad-5e4b-b154-18d21466a3f4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "10k EN pull-up")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "R")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-fall")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-fall.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ef47e938-0055-502c-81b0-dbc07a461fe2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "10k GPIO0 pull-up")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "R")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-fall")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-fall.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d55e9cde-9299-509d-b281-086b38975eb6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW1")
+			(value "BOOT")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "SW")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-fall")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-fall.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "63f744a0-628e-5849-972c-8f0ece69d8f9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW2")
+			(value "RESET")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "SW")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-fall")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-fall.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5138b81e-5aa4-5b3f-9f36-77ed23490ae2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "5V to 3V3_MCU; 2A TRANSIENT; TBD")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "DCDC")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-fall")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-fall.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9bd0dfef-03c4-55ff-8da8-819a234b0ed7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "GND")
+						)
+						(pin
+							(num "IN")
+						)
+						(pin
+							(num "PGND")
+						)
+						(pin
+							(num "OUT")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "5V to RADAR_VCC; >=1A; TBD")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "DCDC")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-fall")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-fall.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "905ac359-a163-5492-8650-844ccbf14ad8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "GND")
+						)
+						(pin
+							(num "IN")
+						)
+						(pin
+							(num "PGND")
+						)
+						(pin
+							(num "OUT")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U3")
+			(value "CH340C; VCC=V3=3V3_MCU")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "CH340C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-fall")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-fall.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8d3452de-44b1-5b21-95d1-e8b711ad3926")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "UDM")
+						)
+						(pin
+							(num "UDP")
+						)
+						(pin
+							(num "GND")
+						)
+						(pin
+							(num "V3")
+						)
+						(pin
+							(num "VCC")
+						)
+						(pin
+							(num "RTS")
+						)
+						(pin
+							(num "DTR")
+						)
+						(pin
+							(num "RXD")
+						)
+						(pin
+							(num "TXD")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U4")
+			(value "ESPRESSIF 2-TRANSISTOR REF; TBD")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "ESP_AUTO")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-fall")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-fall.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6125467a-db71-58ef-a511-dc4a7e6068a9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "GND")
+						)
+						(pin
+							(num "RTS")
+						)
+						(pin
+							(num "DTR")
+						)
+						(pin
+							(num "BOOT")
+						)
+						(pin
+							(num "EN")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U5")
+			(value "ESP32-S3-WROOM; EXACT VARIANT TBD")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "ESP32_S3")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-fall")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-fall.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3fb3aa92-5590-5194-9f94-2b460827ec39")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "IO43")
+						)
+						(pin
+							(num "IO44")
+						)
+						(pin
+							(num "IO0")
+						)
+						(pin
+							(num "EN")
+						)
+						(pin
+							(num "GND")
+						)
+						(pin
+							(num "3V3")
+						)
+						(pin
+							(num "IO48")
+						)
+						(pin
+							(num "IO18")
+						)
+						(pin
+							(num "IO17")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C101")
+			(value "DECOUPLING TBD")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "FALL RADAR VARIANT")
+			)
+			(property
+				(name "Sheetfile")
+				(value "fall-radar.kicad_sch")
+			)
+			(sheetpath
+				(names "/FALL RADAR VARIANT/")
+				(tstamps "/164ea1a6-035d-5e68-a549-e5c582b93d17/")
+			)
+			(tstamps "542a27ed-5d20-5c3e-85f5-d9386a83969d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "M1")
+			(value "PURCHASED FALL RADAR MODULE; MODEL TBD")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "FALL_RADAR")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "FALL RADAR VARIANT")
+			)
+			(property
+				(name "Sheetfile")
+				(value "fall-radar.kicad_sch")
+			)
+			(sheetpath
+				(names "/FALL RADAR VARIANT/")
+				(tstamps "/164ea1a6-035d-5e68-a549-e5c582b93d17/")
+			)
+			(tstamps "f3315d14-26b1-534c-a27f-da2490091994")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "BOOT1")
+						)
+						(pin
+							(num "GND")
+						)
+						(pin
+							(num "VCC")
+						)
+						(pin
+							(num "RX0")
+						)
+						(pin
+							(num "TX0")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R101")
+			(value "0R FIT: P19/BOOT1 TO GND")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "R")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "FALL RADAR VARIANT")
+			)
+			(property
+				(name "Sheetfile")
+				(value "fall-radar.kicad_sch")
+			)
+			(sheetpath
+				(names "/FALL RADAR VARIANT/")
+				(tstamps "/164ea1a6-035d-5e68-a549-e5c582b93d17/")
+			)
+			(tstamps "061a4cbd-29e9-5d38-a5da-d51c5b27354a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP101")
+			(value "RADAR TX")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "TP")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "FALL RADAR VARIANT")
+			)
+			(property
+				(name "Sheetfile")
+				(value "fall-radar.kicad_sch")
+			)
+			(sheetpath
+				(names "/FALL RADAR VARIANT/")
+				(tstamps "/164ea1a6-035d-5e68-a549-e5c582b93d17/")
+			)
+			(tstamps "ba2ccc50-24f4-5739-9432-7f1cf90a3d7f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP102")
+			(value "RADAR RX")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "TP")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "FALL RADAR VARIANT")
+			)
+			(property
+				(name "Sheetfile")
+				(value "fall-radar.kicad_sch")
+			)
+			(sheetpath
+				(names "/FALL RADAR VARIANT/")
+				(tstamps "/164ea1a6-035d-5e68-a549-e5c582b93d17/")
+			)
+			(tstamps "66370ea4-ba19-5cbb-a537-c46d5e652e17")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP103")
+			(value "VCC TBD")
+			(datasheet "TBD")
+			(description "Design review draft; not production released")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "Design review draft; not production released")
+			)
+			(libsource
+				(lib "aixs")
+				(part "TP")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "Sheetname")
+				(value "FALL RADAR VARIANT")
+			)
+			(property
+				(name "Sheetfile")
+				(value "fall-radar.kicad_sch")
+			)
+			(sheetpath
+				(names "/FALL RADAR VARIANT/")
+				(tstamps "/164ea1a6-035d-5e68-a549-e5c582b93d17/")
+			)
+			(tstamps "fe36e6ac-6bf1-5ccf-a033-29d638ecf804")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "aixs")
+			(part "C")
+			(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			(docs "TBD")
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "aixs")
+			(part "CH340C")
+			(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			(docs "TBD")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "CH340C (3.3 V)")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(pins
+				(pin
+					(num "DTR")
+					(name "DTR#")
+					(type "passive")
+				)
+				(pin
+					(num "GND")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "RTS")
+					(name "RTS#")
+					(type "passive")
+				)
+				(pin
+					(num "RXD")
+					(name "RXD")
+					(type "passive")
+				)
+				(pin
+					(num "TXD")
+					(name "TXD")
+					(type "passive")
+				)
+				(pin
+					(num "UDM")
+					(name "UD-")
+					(type "passive")
+				)
+				(pin
+					(num "UDP")
+					(name "UD+")
+					(type "passive")
+				)
+				(pin
+					(num "V3")
+					(name "V3")
+					(type "passive")
+				)
+				(pin
+					(num "VCC")
+					(name "VCC")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "aixs")
+			(part "DCDC")
+			(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			(docs "TBD")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "DCDC TBD")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(pins
+				(pin
+					(num "GND")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "IN")
+					(name "IN")
+					(type "passive")
+				)
+				(pin
+					(num "OUT")
+					(name "OUT")
+					(type "passive")
+				)
+				(pin
+					(num "PGND")
+					(name "PGND")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "aixs")
+			(part "DEBUG")
+			(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			(docs "TBD")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "TEST POINTS")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(pins
+				(pin
+					(num "3V3")
+					(name "3V3_MCU")
+					(type "passive")
+				)
+				(pin
+					(num "5V")
+					(name "+5V")
+					(type "passive")
+				)
+				(pin
+					(num "BOOT")
+					(name "GPIO0")
+					(type "passive")
+				)
+				(pin
+					(num "EN")
+					(name "EN")
+					(type "passive")
+				)
+				(pin
+					(num "GND")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "RVCC")
+					(name "RADAR_VCC")
+					(type "passive")
+				)
+				(pin
+					(num "RX")
+					(name "UART0_RX")
+					(type "passive")
+				)
+				(pin
+					(num "TX")
+					(name "UART0_TX")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "aixs")
+			(part "ESP32_S3")
+			(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			(docs "TBD")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "ESP32-S3-WROOM (VARIANT TBD)")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(pins
+				(pin
+					(num "3V3")
+					(name "3V3")
+					(type "passive")
+				)
+				(pin
+					(num "EN")
+					(name "EN")
+					(type "passive")
+				)
+				(pin
+					(num "GND")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "IO0")
+					(name "GPIO0")
+					(type "passive")
+				)
+				(pin
+					(num "IO17")
+					(name "GPIO17/RADAR_RX")
+					(type "passive")
+				)
+				(pin
+					(num "IO18")
+					(name "GPIO18/RADAR_TX")
+					(type "passive")
+				)
+				(pin
+					(num "IO43")
+					(name "GPIO43/U0TXD")
+					(type "passive")
+				)
+				(pin
+					(num "IO44")
+					(name "GPIO44/U0RXD")
+					(type "passive")
+				)
+				(pin
+					(num "IO48")
+					(name "GPIO48/RGB")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "aixs")
+			(part "ESP_AUTO")
+			(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			(docs "TBD")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "ESP AUTO DOWNLOAD")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(pins
+				(pin
+					(num "BOOT")
+					(name "IO0_OD")
+					(type "passive")
+				)
+				(pin
+					(num "DTR")
+					(name "DTR#")
+					(type "passive")
+				)
+				(pin
+					(num "EN")
+					(name "EN_OD")
+					(type "passive")
+				)
+				(pin
+					(num "GND")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "RTS")
+					(name "RTS#")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "aixs")
+			(part "FALL_RADAR")
+			(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			(docs "TBD")
+			(fields
+				(field
+					(name "Reference") "M")
+				(field
+					(name "Value") "LD6003C / FD200-V-AD MODEL TBD")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(pins
+				(pin
+					(num "BOOT1")
+					(name "P19_BOOT1")
+					(type "passive")
+				)
+				(pin
+					(num "GND")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "RX0")
+					(name "RX0")
+					(type "passive")
+				)
+				(pin
+					(num "TX0")
+					(name "TX0")
+					(type "passive")
+				)
+				(pin
+					(num "VCC")
+					(name "VCC_TBD")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "aixs")
+			(part "INPUT_PROTECT")
+			(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			(docs "TBD")
+			(fields
+				(field
+					(name "Reference") "F")
+				(field
+					(name "Value") "INPUT PROTECTION TBD")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(pins
+				(pin
+					(num "IN")
+					(name "IN")
+					(type "passive")
+				)
+				(pin
+					(num "OUT")
+					(name "OUT")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "aixs")
+			(part "R")
+			(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			(docs "TBD")
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "aixs")
+			(part "SW")
+			(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			(docs "TBD")
+			(fields
+				(field
+					(name "Reference") "SW")
+				(field
+					(name "Value") "SW")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "aixs")
+			(part "TP")
+			(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			(docs "TBD")
+			(fields
+				(field
+					(name "Reference") "TP")
+				(field
+					(name "Value") "TP")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "aixs")
+			(part "TVS")
+			(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			(docs "TBD")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "TVS TBD")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(pins
+				(pin
+					(num "A")
+					(name "A")
+					(type "passive")
+				)
+				(pin
+					(num "K")
+					(name "K")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "aixs")
+			(part "USB_C")
+			(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			(docs "TBD")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "USB-C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(pins
+				(pin
+					(num "CC1")
+					(name "CC1")
+					(type "passive")
+				)
+				(pin
+					(num "CC2")
+					(name "CC2")
+					(type "passive")
+				)
+				(pin
+					(num "DM")
+					(name "D-")
+					(type "passive")
+				)
+				(pin
+					(num "DP")
+					(name "D+")
+					(type "passive")
+				)
+				(pin
+					(num "GND")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "SHLD")
+					(name "SHIELD")
+					(type "passive")
+				)
+				(pin
+					(num "VBUS")
+					(name "VBUS")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "aixs")
+			(part "USB_ESD")
+			(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			(docs "TBD")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "USB ESD TBD")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(pins
+				(pin
+					(num "DM")
+					(name "D-")
+					(type "passive")
+				)
+				(pin
+					(num "DP")
+					(name "D+")
+					(type "passive")
+				)
+				(pin
+					(num "GND")
+					(name "GND")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "aixs")
+			(part "WS2812")
+			(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			(docs "TBD")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "WS2812-COMPATIBLE TBD")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(pins
+				(pin
+					(num "DIN")
+					(name "DIN")
+					(type "passive")
+				)
+				(pin
+					(num "GND")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "VDD")
+					(name "VDD")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "aixs")
+			(uri "${KIPRJMOD}/aixs.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "+5V")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "A")
+				(pinfunction "A_A")
+				(pintype "passive")
+			)
+			(node
+				(ref "F1")
+				(pin "OUT")
+				(pinfunction "OUT_OUT")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "5V")
+				(pinfunction "+5V_5V")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "IN")
+				(pinfunction "IN_IN")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "IN")
+				(pinfunction "IN_IN")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "3V3_MCU")
+			(class "Default")
+			(node
+				(ref "C2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C6")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C8")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D3")
+				(pin "VDD")
+				(pinfunction "VDD_VDD")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "3V3")
+				(pinfunction "3V3_MCU_3V3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "OUT")
+				(pinfunction "OUT_OUT")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "V3")
+				(pinfunction "V3_V3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "VCC")
+				(pinfunction "VCC_VCC")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "3V3")
+				(pinfunction "3V3_3V3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "CH340_TX_TO_ESP_RX")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "RX")
+				(pinfunction "UART0_RX_RX")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "TXD")
+				(pinfunction "TXD_TXD")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "IO44")
+				(pinfunction "GPIO44/U0RXD_IO44")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "DTR_N")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "DTR")
+				(pinfunction "DTR#_DTR")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "DTR")
+				(pinfunction "DTR#_DTR")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "ESP_EN")
+			(class "Default")
+			(node
+				(ref "C7")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "EN")
+				(pinfunction "EN_EN")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "EN")
+				(pinfunction "EN_OD_EN")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "EN")
+				(pinfunction "EN_EN")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "ESP_TX_TO_CH340_RX")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "TX")
+				(pinfunction "UART0_TX_TX")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "RXD")
+				(pinfunction "RXD_RXD")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "IO43")
+				(pinfunction "GPIO43/U0TXD_IO43")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "ESP_TX_TO_RADAR_RX")
+			(class "Default")
+			(node
+				(ref "M1")
+				(pin "RX0")
+				(pinfunction "RX0_RX0")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP102")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "IO17")
+				(pinfunction "GPIO17/RADAR_RX_IO17")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C101")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C6")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C8")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "K")
+				(pinfunction "K_K")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "GND")
+				(pinfunction "GND_GND")
+				(pintype "passive")
+			)
+			(node
+				(ref "D3")
+				(pin "GND")
+				(pinfunction "GND_GND")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "GND")
+				(pinfunction "GND_GND")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "SHLD")
+				(pinfunction "SHIELD_SHLD")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "GND")
+				(pinfunction "GND_GND")
+				(pintype "passive")
+			)
+			(node
+				(ref "M1")
+				(pin "GND")
+				(pinfunction "GND_GND")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R101")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "GND")
+				(pinfunction "GND_GND")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "PGND")
+				(pinfunction "PGND_PGND")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "GND")
+				(pinfunction "GND_GND")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "PGND")
+				(pinfunction "PGND_PGND")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "GND")
+				(pinfunction "GND_GND")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "GND")
+				(pinfunction "GND_GND")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "GND")
+				(pinfunction "GND_GND")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "GPIO0")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "BOOT")
+				(pinfunction "GPIO0_BOOT")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "BOOT")
+				(pinfunction "IO0_OD_BOOT")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "IO0")
+				(pinfunction "GPIO0_IO0")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "GPIO48_RGB")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "DIN")
+				(pinfunction "DIN_DIN")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "IO48")
+				(pinfunction "GPIO48/RGB_IO48")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "P19_BOOT1")
+			(class "Default")
+			(node
+				(ref "M1")
+				(pin "BOOT1")
+				(pinfunction "P19_BOOT1_BOOT1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R101")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
+			(name "RADAR_TX_TO_ESP_RX")
+			(class "Default")
+			(node
+				(ref "M1")
+				(pin "TX0")
+				(pinfunction "TX0_TX0")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP101")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "IO18")
+				(pinfunction "GPIO18/RADAR_TX_IO18")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "13")
+			(name "RADAR_VCC")
+			(class "Default")
+			(node
+				(ref "C101")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "RVCC")
+				(pinfunction "RADAR_VCC_RVCC")
+				(pintype "passive")
+			)
+			(node
+				(ref "M1")
+				(pin "VCC")
+				(pinfunction "VCC_TBD_VCC")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP103")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "OUT")
+				(pinfunction "OUT_OUT")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "RTS_N")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "RTS")
+				(pinfunction "RTS#_RTS")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "RTS")
+				(pinfunction "RTS#_RTS")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "15")
+			(name "USB_CC1")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "CC1")
+				(pinfunction "CC1_CC1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "16")
+			(name "USB_CC2")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "CC2")
+				(pinfunction "CC2_CC2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "17")
+			(name "USB_D+")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "DP")
+				(pinfunction "D+_DP")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "DP")
+				(pinfunction "D+_DP")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "UDP")
+				(pinfunction "UD+_UDP")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "USB_D-")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "DM")
+				(pinfunction "D-_DM")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "DM")
+				(pinfunction "D-_DM")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "UDM")
+				(pinfunction "UD-_UDM")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "VBUS_RAW")
+			(class "Default")
+			(node
+				(ref "F1")
+				(pin "IN")
+				(pinfunction "IN_IN")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "VBUS")
+				(pinfunction "VBUS_VBUS")
+				(pintype "passive")
+			)
+		)
+	)
+)

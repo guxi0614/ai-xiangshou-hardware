@@ -1,0 +1,21 @@
+证据类型：LCSC 产品页文本核对（非原始 PDF）
+来源：https://item.szlcsc.com/208161.html
+获取日期：2026-11-10
+制造商：Littelfuse
+型号：1206L350SLTHYR
+LCSC：C207042
+封装：1206
+
+页面列出参数：
+- 最大电压 6 V
+- 最大故障电流 50 A
+- 保持电流 3.5 A
+- 跳闸电流 7 A
+- 功耗 800 mW
+- 初始电阻最小 3 mΩ，跳断后最大 18 mΩ
+- 动作时间 5 s
+- 工作温度 -40 °C 至 +85 °C
+- 尺寸 3.2 mm × 1.6 mm × 0.75 mm
+
+限制：本文件只记录产品页可追溯参数。温度降额和时流曲线仍须以 Littelfuse Low Rho Series 原厂资料复核，不能用本页代替完整保护预算。
+原厂系列资料：https://www.littelfuse.com/assetdocs/resettable-ptcs-low-rho-smd-ptc-datasheet?assetguid=b786faf0-de16-4763-9d22-6b8080943caf

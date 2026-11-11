@@ -1,0 +1,12 @@
+*.kicad_prl
+*.lck
+*.kicad_pcb-bak
+*.bak
+*.tmp
+__pycache__/
+*.pyc
+.mcp-backups/
+**/.mcp-backups/
+*_drc_violations.json
+.DS_Store
+Thumbs.db

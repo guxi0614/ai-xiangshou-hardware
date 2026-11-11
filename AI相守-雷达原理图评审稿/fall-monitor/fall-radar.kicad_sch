@@ -1,0 +1,674 @@
+(kicad_sch
+  (version 20250114)
+  (generator "eeschema")
+  (generator_version "9.0")
+  (uuid "f5da3fb6-7983-55d4-9298-cfbae8246628")
+  (paper "A3")
+  (title_block (title "AI Xiangshou Fall Monitor - RADAR VARIANT") (date "2026-11-10") (rev "A-REVIEW")
+    (comment 1 "AI Xiangshou - schematic design review only")
+    (comment 2 "No PCB / no production release / TBD items must be closed")
+    (comment 3 "Native KiCad draft generated for engineering review")
+  )
+  (lib_symbols
+  (symbol "aixs:C"
+    (pin_names (offset 0.5))
+    (exclude_from_sim no) (in_bom yes) (on_board yes)
+    (property "Reference" "C" (at 0 -6.8100000000000005 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Value" "C" (at 0 6.8100000000000005 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Footprint" "" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Description" "AI Xiangshou review symbol; footprint and production pin mapping TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (symbol "C_0_1"
+      (polyline (pts (xy -3 -2.5) (xy 3 -2.5)) (stroke (width 0.254) (type default)) (fill (type none)))
+      (polyline (pts (xy -3 2.5) (xy 3 2.5)) (stroke (width 0.254) (type default)) (fill (type none)))
+    )
+    (symbol "C_1_1"
+      (pin passive line (at -5.08 -1.27 0) (length 2.54)
+        (name "1" (effects
+  (font (size 1.0 1.0))
+))
+        (number "1" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at -5.08 1.27 0) (length 2.54)
+        (name "2" (effects
+  (font (size 1.0 1.0))
+))
+        (number "2" (effects
+  (font (size 1.0 1.0))
+))
+      )
+    )
+    (embedded_fonts no)
+  )
+  (symbol "aixs:FALL_RADAR"
+    (pin_names (offset 0.5))
+    (exclude_from_sim no) (in_bom yes) (on_board yes)
+    (property "Reference" "M" (at 0 -23.32 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Value" "LD6003C / FD200-V-AD MODEL TBD" (at 0 23.32 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Footprint" "" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Description" "AI Xiangshou review symbol; footprint and production pin mapping TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (symbol "FALL_RADAR_0_1"
+      (rectangle (start -25.4 -20.32) (end 25.4 20.32) (stroke (width 0.254) (type default)) (fill (type none)))
+    )
+    (symbol "FALL_RADAR_1_1"
+      (pin passive line (at -25.4 -10.16 0) (length 2.54)
+        (name "VCC TBD" (effects
+  (font (size 1.0 1.0))
+))
+        (number "VCC" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at -25.4 0.0 0) (length 2.54)
+        (name "GND" (effects
+  (font (size 1.0 1.0))
+))
+        (number "GND" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at -25.4 10.16 0) (length 2.54)
+        (name "P19_BOOT1" (effects
+  (font (size 1.0 1.0))
+))
+        (number "BOOT1" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 25.4 -6.35 180) (length 2.54)
+        (name "TX0" (effects
+  (font (size 1.0 1.0))
+))
+        (number "TX0" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 25.4 6.35 180) (length 2.54)
+        (name "RX0" (effects
+  (font (size 1.0 1.0))
+))
+        (number "RX0" (effects
+  (font (size 1.0 1.0))
+))
+      )
+    )
+    (embedded_fonts no)
+  )
+  (symbol "aixs:R"
+    (pin_names (offset 0.5))
+    (exclude_from_sim no) (in_bom yes) (on_board yes)
+    (property "Reference" "R" (at 0 -5.54 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Value" "R" (at 0 5.54 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Footprint" "" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Description" "AI Xiangshou review symbol; footprint and production pin mapping TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (symbol "R_0_1"
+      (rectangle (start -6.35 -2.54) (end 6.35 2.54) (stroke (width 0.254) (type default)) (fill (type none)))
+    )
+    (symbol "R_1_1"
+      (pin passive line (at -6.35 -1.27 0) (length 2.54)
+        (name "1" (effects
+  (font (size 1.0 1.0))
+))
+        (number "1" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at -6.35 1.27 0) (length 2.54)
+        (name "2" (effects
+  (font (size 1.0 1.0))
+))
+        (number "2" (effects
+  (font (size 1.0 1.0))
+))
+      )
+    )
+    (embedded_fonts no)
+  )
+  (symbol "aixs:TP"
+    (pin_names (offset 0.5))
+    (exclude_from_sim no) (in_bom yes) (on_board yes)
+    (property "Reference" "TP" (at 0 -5.54 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Value" "TP" (at 0 5.54 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Footprint" "" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Description" "AI Xiangshou review symbol; footprint and production pin mapping TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (symbol "TP_0_1"
+      (circle (center 0 0) (radius 1.5) (stroke (width 0.254) (type default)) (fill (type none)))
+    )
+    (symbol "TP_1_1"
+      (pin passive line (at -2.54 0.0 0) (length 2.54)
+        (name "1" (effects
+  (font (size 1.0 1.0))
+))
+        (number "1" (effects
+  (font (size 1.0 1.0))
+))
+      )
+    )
+    (embedded_fonts no)
+  )
+  )
+  (symbol
+    (lib_id "aixs:FALL_RADAR")
+    (at 204.47 90.17 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "f3315d14-26b1-534c-a27f-da2490091994")
+    (property "Reference" "M1" (at 204.47 65.85 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "PURCHASED FALL RADAR MODULE; MODEL TBD" (at 204.47 114.49000000000001 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 204.47 90.17 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 204.47 90.17 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 204.47 90.17 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "VCC" (uuid "ffa979b3-afdb-5072-985c-8812943021f2"))
+    (pin "GND" (uuid "2d1432a9-9898-5be1-a3b6-7549fd71b224"))
+    (pin "BOOT1" (uuid "20565084-1bbd-50f3-aa6f-1ec26f3c51d8"))
+    (pin "TX0" (uuid "561ee994-ca35-5e31-8276-a88e5b7351ca"))
+    (pin "RX0" (uuid "c06d3ecc-e95a-5183-852f-a7d07ac88d38"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc/164ea1a6-035d-5e68-a549-e5c582b93d17"
+          (reference "M1") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "RADAR_VCC" (shape passive) (at 179.07 100.33 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "36151c2a-f851-5466-be45-b50d4894ecf4")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 179.07 100.33 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 179.07 90.17 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "5179ab70-70a8-57f2-b397-e3581461866e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 179.07 90.17 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "P19_BOOT1" (shape passive) (at 179.07 80.01 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "63a7ba77-66e9-566c-9c2b-bde8c6974787")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 179.07 80.01 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "RADAR_TX_TO_ESP_RX" (shape passive) (at 229.87 96.52 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "6ad31b18-8ba9-51d4-9db6-126b3fed5cdc")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 229.87 96.52 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "ESP_TX_TO_RADAR_RX" (shape passive) (at 229.87 83.82 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "c1c6ef4a-09e1-580b-b9cc-6417fd22241e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 229.87 83.82 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:R")
+    (at 137.16 80.01 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "061a4cbd-29e9-5d38-a5da-d51c5b27354a")
+    (property "Reference" "R101" (at 137.16 73.47 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "0R FIT: P19/BOOT1 TO GND" (at 137.16 86.55000000000001 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 137.16 80.01 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 137.16 80.01 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 137.16 80.01 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "1" (uuid "5e5ca55d-f133-53e8-9ef3-3ed32aa80144"))
+    (pin "2" (uuid "237cd31c-0e40-57b2-9fe4-a2f03fc265f4"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc/164ea1a6-035d-5e68-a549-e5c582b93d17"
+          (reference "R101") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "P19_BOOT1" (shape passive) (at 130.81 81.28 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "82984b03-421f-5fc8-ba8f-63067bcc0b67")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 130.81 81.28 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 130.81 78.74 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "27efc66c-e992-5a95-ad37-553d1b523452")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 130.81 78.74 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:C")
+    (at 137.16 111.76 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "542a27ed-5d20-5c3e-85f5-d9386a83969d")
+    (property "Reference" "C101" (at 137.16 103.95 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "DECOUPLING TBD" (at 137.16 119.57000000000001 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 137.16 111.76 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 137.16 111.76 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 137.16 111.76 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "1" (uuid "98a6e281-6cd2-59b5-b7ff-51485e518667"))
+    (pin "2" (uuid "e7ee1f87-4fe2-5a70-a031-2f5826c262de"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc/164ea1a6-035d-5e68-a549-e5c582b93d17"
+          (reference "C101") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "RADAR_VCC" (shape passive) (at 132.08 113.03 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "8729c9f7-c75b-582c-84e6-fcfd47bbfb0c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 132.08 113.03 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 132.08 110.49 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "46a31858-2c08-5c61-b15d-c9ce1c3aca2f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 132.08 110.49 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:TP")
+    (at 289.56 74.93 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "ba2ccc50-24f4-5739-9432-7f1cf90a3d7f")
+    (property "Reference" "TP101" (at 289.56 68.39 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "RADAR TX" (at 289.56 81.47000000000001 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 289.56 74.93 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 289.56 74.93 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 289.56 74.93 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "1" (uuid "cee7ee47-5b5a-5194-a9b5-527b1359513d"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc/164ea1a6-035d-5e68-a549-e5c582b93d17"
+          (reference "TP101") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "RADAR_TX_TO_ESP_RX" (shape passive) (at 287.02 74.93 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "e6a90cbe-d16c-5fa7-9578-3a8d6d110ba4")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 287.02 74.93 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:TP")
+    (at 289.56 110.49 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "66370ea4-ba19-5cbb-a537-c46d5e652e17")
+    (property "Reference" "TP102" (at 289.56 103.94999999999999 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "RADAR RX" (at 289.56 117.03 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 289.56 110.49 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 289.56 110.49 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 289.56 110.49 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "1" (uuid "8fe4c15a-bb20-59fb-a0ae-ba525ebea9c8"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc/164ea1a6-035d-5e68-a549-e5c582b93d17"
+          (reference "TP102") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "ESP_TX_TO_RADAR_RX" (shape passive) (at 287.02 110.49 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "3ba66f9e-3856-504b-9dbe-f84284e1be94")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 287.02 110.49 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:TP")
+    (at 137.16 139.7 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "fe36e6ac-6bf1-5ccf-a033-29d638ecf804")
+    (property "Reference" "TP103" (at 137.16 133.16 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "VCC TBD" (at 137.16 146.23999999999998 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 137.16 139.7 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 137.16 139.7 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 137.16 139.7 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "1" (uuid "2abb991b-4740-5b11-a835-012dfbd83a2b"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc/164ea1a6-035d-5e68-a549-e5c582b93d17"
+          (reference "TP103") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "RADAR_VCC" (shape passive) (at 134.62 139.7 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "0928d51b-56f3-5fbf-b95d-2c40f33b6b7f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 134.62 139.7 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (text "FALL DETECTION VARIANT - VERIFIED TEST WIRING + OPEN ITEMS" (at 30 22 0) (effects
+  (font (size 2.0 2.0))
+  (justify left top)
+) (uuid "2bd131f5-fa28-5005-bcde-4a4a82fb9d3d"))
+  (text "M1 identity: LD6003C / FD200-V-AD; exact module MODEL TBD. VCC TBD; current, ripple, connector pin numbers and footprint TBD." (at 30 35 0) (effects
+  (font (size 1.35 1.35))
+  (justify left top)
+) (uuid "a5a5d191-682c-5485-bd7f-d5d62632389b"))
+  (text "Existing project test wiring only: TX0 -> GPIO18 RX; RX0 <- GPIO17 TX; GND common; P19/BOOT1 must be grounded. UART 115200-8N1." (at 30 47 0) (effects
+  (font (size 1.3 1.3))
+  (justify left top)
+) (uuid "5934d777-b2c7-5d82-8c46-de0f989c3df6"))
+  (text "R101 is fitted as 0R so P19_BOOT1 has a deterministic ground strap and can be opened for authorized debug. Do not leave BOOT1 floating." (at 30 59 0) (effects
+  (font (size 1.25 1.25))
+  (justify left top)
+) (uuid "91b0d886-8c8d-505c-88d8-eb333de872bd"))
+  (text "RADAR_VCC remains connected to the independent U2 rail, but U2 output voltage and all power parts are TBD until the actual fall module label and datasheet are confirmed." (at 30 156 0) (effects
+  (font (size 1.25 1.25))
+  (justify left top)
+) (uuid "78f014c6-652c-5f06-9581-2e4d66f09975"))
+  (text "The local docs/LD6003上位机/ld6003_manual.pdf describes a vital-signs/sleep radar. It is NOT accepted as evidence for this fall variant pinout or power specification." (at 30 171 0) (effects
+  (font (size 1.25 1.25))
+  (justify left top)
+) (uuid "ab8ae4da-5f19-5661-8abf-28fd05aef5c7"))
+  (text "Direct UART wiring reflects the tested unit. Production UART voltage level must still be checked against the confirmed module specification." (at 30 185 0) (effects
+  (font (size 1.25 1.25))
+  (justify left top)
+) (uuid "034eec7e-4cc8-59df-88c9-90d289d4b2ab"))
+  (text "Assembly boundary: M1 is a separately purchased complete radar module mounted to the carrier board. No 60 GHz radar-internal circuit is designed here." (at 30 198 0) (effects
+  (font (size 1.2 1.2))
+  (justify left top)
+) (uuid "3c76d7e6-e712-5811-ac50-f9e35db36451"))
+  (text "Board-to-module connector/pin header, pin mapping and mechanical fixing are TBD against the purchased module. No SOS audio, battery or LD6002 circuit; review draft only." (at 30 211 0) (effects
+  (font (size 1.15 1.15))
+  (justify left top)
+) (uuid "5c947eed-b401-54fb-bebd-ec77a3d6a11d"))
+  (embedded_fonts no)
+)

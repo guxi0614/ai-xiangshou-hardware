@@ -1,0 +1,5871 @@
+(export
+	(version "E")
+	(design
+		(source "D:\\Dev\\Projects\\elderly-care-monitoring\\hardware\\radar-schematics\\heart-monitor\\ai-xiangshou-heart.kicad_sch")
+		(date "2026-11-11T12:54:03")
+		(tool "Eeschema 10.0.7")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "AI相守卧室心率监测设备 - 共用底板")
+				(company)
+				(rev "B-PROTO-PCB")
+				(date "2026-11-11")
+				(source "ai-xiangshou-heart.kicad_sch")
+				(comment
+					(number "1")
+					(value "AI相守 - 原理图与工程原型 PCB 评审")
+				)
+				(comment
+					(number "2")
+					(value "未获投板或生产放行 / 采购结构测试 TBD 仍须关闭")
+				)
+				(comment
+					(number "3")
+					(value "原生 KiCad 工程；由设计源生成并经 kicad-cli 验证")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "2")
+			(name "/LD6002 HEART VARIANT/")
+			(tstamps "/8ae2a1fb-9ad4-5224-8925-037a176e8ca1/")
+			(title_block
+				(title "AI相守卧室心率监测设备 - 雷达差异")
+				(company)
+				(rev "B-PROTO-PCB")
+				(date "2026-11-11")
+				(source "ld6002.kicad_sch")
+				(comment
+					(number "1")
+					(value "AI相守 - 原理图与工程原型 PCB 评审")
+				)
+				(comment
+					(number "2")
+					(value "未获投板或生产放行 / 采购结构测试 TBD 仍须关闭")
+				)
+				(comment
+					(number "3")
+					(value "原生 KiCad 工程；由设计源生成并经 kicad-cli 验证")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "10uF/25V X7R")
+			(footprint "Capacitor_SMD:C_1210_3225Metric")
+			(datasheet "https://www.murata.com/en-us/products/productdetail?partno=GRM32DR71E106KA12%23")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "GRM32DR71E106KA12L")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1210_3225Metric")
+				(field
+					(name "Datasheet") "https://www.murata.com/en-us/products/productdetail?partno=GRM32DR71E106KA12%23")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "GRM32DR71E106KA12L")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c886d736-11d6-54b5-99c2-3919c02f1035")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "22uF/25V X7R")
+			(footprint "Capacitor_SMD:C_1210_3225Metric")
+			(datasheet "https://www.murata.com/en-us/products/productdetail?partno=GRM32ER71E226KE15%23")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "GRM32ER71E226KE15L")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1210_3225Metric")
+				(field
+					(name "Datasheet") "https://www.murata.com/en-us/products/productdetail?partno=GRM32ER71E226KE15%23")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "GRM32ER71E226KE15L")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "dbb35aef-0fc5-5699-bbde-fce174e2c2a3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C3")
+			(value "100nF/25V X7R")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://www.murata.com/en-us/products/productdetail?partno=GRM188R71E104KA01%23")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "GRM188R71E104KA01D")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.murata.com/en-us/products/productdetail?partno=GRM188R71E104KA01%23")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "GRM188R71E104KA01D")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "48bbd983-8868-51bc-8d36-554d32d4aa15")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C4")
+			(value "3.3nF/50V C0G")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://www.murata.com/en-us/products/productdetail?partno=GRM1885C1H332JA01%23")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "GRM1885C1H332JA01D")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.murata.com/en-us/products/productdetail?partno=GRM1885C1H332JA01%23")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "GRM1885C1H332JA01D")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "bf39aee0-cef1-5bd6-929e-da5fbf32f35f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C5")
+			(value "100nF/25V X7R")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://www.murata.com/en-us/products/productdetail?partno=GRM188R71E104KA01%23")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "GRM188R71E104KA01D")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.murata.com/en-us/products/productdetail?partno=GRM188R71E104KA01%23")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "GRM188R71E104KA01D")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "12d548e8-89f5-5b62-8717-6e76e7297ac1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C6")
+			(value "1uF/16V X7R")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://www.murata.com/en-us/products/productdetail?partno=GRM188R71C105KA12%23")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "GRM188R71C105KA12D")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.murata.com/en-us/products/productdetail?partno=GRM188R71C105KA12%23")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "GRM188R71C105KA12D")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3f5d1c9f-53ba-572c-8ce4-34ad8ebfaafc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C7")
+			(value "10uF/25V X7R")
+			(footprint "Capacitor_SMD:C_1210_3225Metric")
+			(datasheet "https://www.murata.com/en-us/products/productdetail?partno=GRM32DR71E106KA12%23")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "GRM32DR71E106KA12L")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1210_3225Metric")
+				(field
+					(name "Datasheet") "https://www.murata.com/en-us/products/productdetail?partno=GRM32DR71E106KA12%23")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "GRM32DR71E106KA12L")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "63784421-cf8c-5889-92f5-61d845c081cf")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C8")
+			(value "100nF/25V X7R")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://www.murata.com/en-us/products/productdetail?partno=GRM188R71E104KA01%23")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "GRM188R71E104KA01D")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.murata.com/en-us/products/productdetail?partno=GRM188R71E104KA01%23")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "GRM188R71E104KA01D")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9e132511-30a3-5610-9ea2-0bdc859293d2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C9")
+			(value "100nF/25V X7R")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://www.murata.com/en-us/products/productdetail?partno=GRM188R71E104KA01%23")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "GRM188R71E104KA01D")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.murata.com/en-us/products/productdetail?partno=GRM188R71E104KA01%23")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "GRM188R71E104KA01D")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4bad0fab-c806-5fe2-8056-d64b2ace8d5a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "SMBJ5.0A-E3/52")
+			(footprint "Diode_SMD:D_SMB")
+			(datasheet "https://www.vishay.com/docs/88392/smbj.pdf")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "SMBJ5.0A-E3/52")
+				(field
+					(name "Footprint") "Diode_SMD:D_SMB")
+				(field
+					(name "Datasheet") "https://www.vishay.com/docs/88392/smbj.pdf")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Zener")
+				(description "Zener diode")
+			)
+			(property
+				(name "MPN")
+				(value "SMBJ5.0A-E3/52")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9a942dff-a612-5240-92a1-03eb9195405a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D2")
+			(value "USBLC6-2SC6")
+			(footprint "Package_TO_SOT_SMD:SOT-23-6")
+			(datasheet "https://www.st.com/resource/en/datasheet/usblc6-2.pdf")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "USBLC6-2SC6")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-6")
+				(field
+					(name "Datasheet") "https://www.st.com/resource/en/datasheet/usblc6-2.pdf")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "USBLC6-2SC6")
+				(description "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6")
+			)
+			(property
+				(name "MPN")
+				(value "USBLC6-2SC6")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "usb ethernet video")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?23*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "81763ac3-1ee6-55c3-9335-98d7beafd173")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D3")
+			(value "WS2812B-2020-V6")
+			(footprint "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm")
+			(datasheet "https://datasheet.lcsc.com/datasheet/pdf/a29e59ba4bc7e47e236b4d50b6c26345.pdf?productCode=C52917434")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "WS2812B-2020-V6")
+				(field
+					(name "Footprint") "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm")
+				(field
+					(name "Datasheet") "https://datasheet.lcsc.com/datasheet/pdf/a29e59ba4bc7e47e236b4d50b6c26345.pdf?productCode=C52917434")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "LED")
+				(part "WS2812B-2020")
+				(description "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA")
+			)
+			(property
+				(name "MPN")
+				(value "WS2812B-2020-V6")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "RGB LED NeoPixel Nano addressable")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED*WS2812*-2020_PLCC4*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8b87faf1-7f65-5452-9a13-33e00a21dd7d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F1")
+			(value "1206L350SLTHYR")
+			(footprint "Fuse:Fuse_1206_3216Metric")
+			(datasheet "https://www.littelfuse.com/assetdocs/resettable-ptcs-low-rho-smd-ptc-datasheet?assetguid=b786faf0-de16-4763-9d22-6b8080943caf")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "1206L350SLTHYR")
+				(field
+					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
+				(field
+					(name "Datasheet") "https://www.littelfuse.com/assetdocs/resettable-ptcs-low-rho-smd-ptc-datasheet?assetguid=b786faf0-de16-4763-9d22-6b8080943caf")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "Device")
+				(part "Polyfuse")
+				(description "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(property
+				(name "MPN")
+				(value "1206L350SLTHYR")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "resettable fuse PTC PPTC polyfuse polyswitch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*polyfuse* *PTC*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3fc7bbdc-29e1-50be-8f29-4badd0597130")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "USB4105-GF-A")
+			(footprint "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal")
+			(datasheet "https://gct.co/files/drawings/usb4105.pdf")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "USB4105-GF-A")
+				(field
+					(name "Footprint") "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal")
+				(field
+					(name "Datasheet") "https://gct.co/files/drawings/usb4105.pdf")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "Connector")
+				(part "USB_C_Receptacle_USB2.0_16P")
+				(description "USB 2.0-only 16P Type-C Receptacle connector")
+			)
+			(property
+				(name "MPN")
+				(value "USB4105-GF-A")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "usb universal serial bus type-C USB2.0")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "USB*C*Receptacle*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0fc82d0b-aee0-5ff9-a7ee-c47bbd62dea9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "SH")
+						)
+						(pin
+							(num "A1")
+						)
+						(pin
+							(num "A12")
+						)
+						(pin
+							(num "B1")
+						)
+						(pin
+							(num "B12")
+						)
+						(pin
+							(num "A4")
+						)
+						(pin
+							(num "A9")
+						)
+						(pin
+							(num "B4")
+						)
+						(pin
+							(num "B9")
+						)
+						(pin
+							(num "A5")
+						)
+						(pin
+							(num "B5")
+						)
+						(pin
+							(num "A7")
+						)
+						(pin
+							(num "B7")
+						)
+						(pin
+							(num "A6")
+						)
+						(pin
+							(num "B6")
+						)
+						(pin
+							(num "A8")
+						)
+						(pin
+							(num "B8")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "TEST POINTS")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical")
+			(datasheet "https://www.hlktech.com/Goods-337.html")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "N/A")
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical")
+				(field
+					(name "Datasheet") "https://www.hlktech.com/Goods-337.html")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "DEBUG")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "N/A")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d34d0891-3657-52ef-a98a-1588718530b8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L1")
+			(value "2.2uH")
+			(footprint "Inductor_SMD:L_Coilcraft_XAL5030-XXX")
+			(datasheet "https://www.coilcraft.com/getmedia/49bc46c8-4b2c-45b9-9b6c-2eaa235ea698/xal50xx.pdf")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "XAL5030-222MEC")
+				(field
+					(name "Footprint") "Inductor_SMD:L_Coilcraft_XAL5030-XXX")
+				(field
+					(name "Datasheet") "https://www.coilcraft.com/getmedia/49bc46c8-4b2c-45b9-9b6c-2eaa235ea698/xal50xx.pdf")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "L")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "XAL5030-222MEC")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6989b9bf-c94c-5f2a-929f-a5f421403d99")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q1")
+			(value "L8050QLT1G")
+			(footprint "Package_TO_SOT_SMD:SOT-23")
+			(datasheet "https://www.lcsc.com/datasheet/C49581.pdf")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "L8050QLT1G")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/C49581.pdf")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "Transistor_BJT")
+				(part "Q_NPN_BEC")
+				(description "NPN transistor, base/emitter/collector")
+			)
+			(property
+				(name "MPN")
+				(value "L8050QLT1G")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "BJT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b3df8675-405f-5698-909b-ee6dcadd9dc7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q2")
+			(value "L8050QLT1G")
+			(footprint "Package_TO_SOT_SMD:SOT-23")
+			(datasheet "https://www.lcsc.com/datasheet/C49581.pdf")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "L8050QLT1G")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+				(field
+					(name "Datasheet") "https://www.lcsc.com/datasheet/C49581.pdf")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "Transistor_BJT")
+				(part "Q_NPN_BEC")
+				(description "NPN transistor, base/emitter/collector")
+			)
+			(property
+				(name "MPN")
+				(value "L8050QLT1G")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "BJT")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9dd525fd-b7c2-5bda-b1a2-5d739f0b5bbc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "312k 0.1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://yageogroup.com/component-documentation/download/specsheet/RT0603BRB07312KL")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "RT0603BRB07312KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://yageogroup.com/component-documentation/download/specsheet/RT0603BRB07312KL")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "R")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "RT0603BRB07312KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ac859876-cefe-58df-9aa8-540d22f32b3e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "100k 0.1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://yageogroup.com/component-documentation/download/specsheet/RT0603BRB07100KL")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "RT0603BRB07100KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://yageogroup.com/component-documentation/download/specsheet/RT0603BRB07100KL")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "R")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "RT0603BRB07100KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4ef97544-8490-5856-a96a-e2c2d951486e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "100k 1% EN pull-up")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-07100KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "R")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "212e85b9-acc6-54f7-b253-4dbb6a9f9fb2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "5.1k 1% CC1 Rd")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-075K1L")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "R")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-075K1L")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "656d5a57-4bfe-5fc0-881e-3b2bbcc5c912")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "5.1k 1% CC2 Rd")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-075K1L")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "R")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-075K1L")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "db25b602-6bee-50b1-9171-07cdcef803d9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R6")
+			(value "10k 1% EN pull-up")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-0710KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "R")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "981b46b6-8112-5ca5-b1fa-3bec2552c7ed")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R7")
+			(value "10k 1% GPIO0 pull-up")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-0710KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "R")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "92b1669e-0d62-5089-9941-16530d813c45")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R8")
+			(value "0R")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-070RL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "R")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-070RL")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a675e695-1180-5aa2-a93b-d9a611277bae")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R9")
+			(value "0R R232 low")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-070RL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "R")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-070RL")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c1c973af-167b-5525-a70a-5d30ea4c65d6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R10")
+			(value "10k 1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-0710KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "R")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "413fe3c3-5cb5-5476-b594-56489b63016d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R12")
+			(value "10k 1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-0710KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "R")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-0710KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d46a84b7-95ea-541c-8b54-89d4b6b42f6f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R13")
+			(value "0R")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-070RL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "R")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-070RL")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "91dee4b5-7118-5296-8ff4-42143ad4b5a6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW1")
+			(value "TL3301NF160QG")
+			(footprint "Button_Switch_SMD:SW_Push_1P1T_NO_E-Switch_TL3301NxxxxxG")
+			(datasheet "https://www.e-switch.com/wp-content/uploads/2024/03/TL3301.pdf")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "TL3301NF160QG")
+				(field
+					(name "Footprint") "Button_Switch_SMD:SW_Push_1P1T_NO_E-Switch_TL3301NxxxxxG")
+				(field
+					(name "Datasheet") "https://www.e-switch.com/wp-content/uploads/2024/03/TL3301.pdf")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "SW")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "TL3301NF160QG")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "33223be0-6f2d-557f-82d5-2bb68851595e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW2")
+			(value "TL3301NF160QG")
+			(footprint "Button_Switch_SMD:SW_Push_1P1T_NO_E-Switch_TL3301NxxxxxG")
+			(datasheet "https://www.e-switch.com/wp-content/uploads/2024/03/TL3301.pdf")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "TL3301NF160QG")
+				(field
+					(name "Footprint") "Button_Switch_SMD:SW_Push_1P1T_NO_E-Switch_TL3301NxxxxxG")
+				(field
+					(name "Datasheet") "https://www.e-switch.com/wp-content/uploads/2024/03/TL3301.pdf")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "SW")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "TL3301NF160QG")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1fade40f-861a-5224-a07e-14a25d4401c0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "TPS62130ARGTR")
+			(footprint "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias")
+			(datasheet "http://www.ti.com/lit/ds/symlink/tps62130.pdf")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "TPS62130ARGTR")
+				(field
+					(name "Footprint") "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias")
+				(field
+					(name "Datasheet") "http://www.ti.com/lit/ds/symlink/tps62130.pdf")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "Regulator_Switching")
+				(part "TPS62130")
+				(description "3A Step-Down Converter with DCS-Control, Adjustable Output Voltage, 3-17V Input Voltage, QFN-16")
+			)
+			(property
+				(name "MPN")
+				(value "TPS62130ARGTR")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "step-down dcdc")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "VQFN*1EP*3x3mm*P0.5mm*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "de1371e5-7fc8-5571-8755-37a00f002e96")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U3")
+			(value "3.3V")
+			(footprint "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm")
+			(datasheet "https://datasheet.lcsc.com/szlcsc/Jiangsu-Qin-Heng-CH340C_C84681.pdf")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "CH340C")
+				(field
+					(name "Footprint") "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm")
+				(field
+					(name "Datasheet") "https://datasheet.lcsc.com/szlcsc/Jiangsu-Qin-Heng-CH340C_C84681.pdf")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "Interface_USB")
+				(part "CH340C")
+				(description "USB serial converter, crystal-less, UART, SOIC-16")
+			)
+			(property
+				(name "MPN")
+				(value "CH340C")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "USB UART Serial Converter Interface")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOIC*3.9x9.9mm*P1.27mm*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "bd44c3d5-5779-5965-8b6c-5c04e6e1a716")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U5")
+			(value "ESP32-S3-WROOM-1-N8")
+			(footprint "RF_Module:ESP32-S3-WROOM-1")
+			(datasheet "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "ESP32-S3-WROOM-1-N8")
+				(field
+					(name "Footprint") "RF_Module:ESP32-S3-WROOM-1")
+				(field
+					(name "Datasheet") "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "RF_Module")
+				(part "ESP32-S3-WROOM-1")
+				(description "RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD")
+			)
+			(property
+				(name "MPN")
+				(value "ESP32-S3-WROOM-1-N8")
+			)
+			(property
+				(name "Sheetname")
+				(value "ai-xiangshou-heart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ai-xiangshou-heart.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "RF Radio BT ESP ESP32-S3 Espressif onboard PCB antenna")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "ESP32?S3?WROOM?1*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "eca74f56-d3e4-5499-b56a-e3898eda5f4d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "39")
+						)
+						(pin
+							(num "38")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "41")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "40")
+						)
+						(pin
+							(num "37")
+						)
+						(pin
+							(num "36")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "34")
+						)
+						(pin
+							(num "35")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "25")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C101")
+			(value "100nF/25V X7R AT MODULE")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://www.murata.com/en-us/products/productdetail?partno=GRM188R71E104KA01%23")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "GRM188R71E104KA01D")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.murata.com/en-us/products/productdetail?partno=GRM188R71E104KA01%23")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "GRM188R71E104KA01D")
+			)
+			(property
+				(name "Sheetname")
+				(value "LD6002 HEART VARIANT")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ld6002.kicad_sch")
+			)
+			(sheetpath
+				(names "/LD6002 HEART VARIANT/")
+				(tstamps "/8ae2a1fb-9ad4-5224-8925-037a176e8ca1/")
+			)
+			(tstamps "2e557fa9-9444-5d1f-a33b-1f033c46c7a7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C102")
+			(value "22uF/25V X7R")
+			(footprint "Capacitor_SMD:C_1210_3225Metric")
+			(datasheet "https://www.murata.com/en-us/products/productdetail?partno=GRM32ER71E226KE15%23")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "GRM32ER71E226KE15L")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1210_3225Metric")
+				(field
+					(name "Datasheet") "https://www.murata.com/en-us/products/productdetail?partno=GRM32ER71E226KE15%23")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "GRM32ER71E226KE15L")
+			)
+			(property
+				(name "Sheetname")
+				(value "LD6002 HEART VARIANT")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ld6002.kicad_sch")
+			)
+			(sheetpath
+				(names "/LD6002 HEART VARIANT/")
+				(tstamps "/8ae2a1fb-9ad4-5224-8925-037a176e8ca1/")
+			)
+			(tstamps "1ddce552-10e1-5e6d-a130-e339f84bbcf4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C201")
+			(value "10uF/25V X7R")
+			(footprint "Capacitor_SMD:C_1210_3225Metric")
+			(datasheet "https://www.murata.com/en-us/products/productdetail?partno=GRM32DR71E106KA12%23")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "GRM32DR71E106KA12L")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1210_3225Metric")
+				(field
+					(name "Datasheet") "https://www.murata.com/en-us/products/productdetail?partno=GRM32DR71E106KA12%23")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "GRM32DR71E106KA12L")
+			)
+			(property
+				(name "Sheetname")
+				(value "LD6002 HEART VARIANT")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ld6002.kicad_sch")
+			)
+			(sheetpath
+				(names "/LD6002 HEART VARIANT/")
+				(tstamps "/8ae2a1fb-9ad4-5224-8925-037a176e8ca1/")
+			)
+			(tstamps "a1c4c1ec-e318-5302-a737-4b2e5fd047b8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C202")
+			(value "22uF/25V X7R")
+			(footprint "Capacitor_SMD:C_1210_3225Metric")
+			(datasheet "https://www.murata.com/en-us/products/productdetail?partno=GRM32ER71E226KE15%23")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "GRM32ER71E226KE15L")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1210_3225Metric")
+				(field
+					(name "Datasheet") "https://www.murata.com/en-us/products/productdetail?partno=GRM32ER71E226KE15%23")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "GRM32ER71E226KE15L")
+			)
+			(property
+				(name "Sheetname")
+				(value "LD6002 HEART VARIANT")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ld6002.kicad_sch")
+			)
+			(sheetpath
+				(names "/LD6002 HEART VARIANT/")
+				(tstamps "/8ae2a1fb-9ad4-5224-8925-037a176e8ca1/")
+			)
+			(tstamps "3607a53b-17a9-5ea7-81fb-4750c0221719")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C203")
+			(value "100nF/25V X7R")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://www.murata.com/en-us/products/productdetail?partno=GRM188R71E104KA01%23")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "GRM188R71E104KA01D")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.murata.com/en-us/products/productdetail?partno=GRM188R71E104KA01%23")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "GRM188R71E104KA01D")
+			)
+			(property
+				(name "Sheetname")
+				(value "LD6002 HEART VARIANT")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ld6002.kicad_sch")
+			)
+			(sheetpath
+				(names "/LD6002 HEART VARIANT/")
+				(tstamps "/8ae2a1fb-9ad4-5224-8925-037a176e8ca1/")
+			)
+			(tstamps "ce2f5462-2c4a-5664-a6b7-c81d3d939b36")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C204")
+			(value "3.3nF/50V C0G")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(datasheet "https://www.murata.com/en-us/products/productdetail?partno=GRM1885C1H332JA01%23")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "GRM1885C1H332JA01D")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://www.murata.com/en-us/products/productdetail?partno=GRM1885C1H332JA01%23")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "C")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "GRM1885C1H332JA01D")
+			)
+			(property
+				(name "Sheetname")
+				(value "LD6002 HEART VARIANT")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ld6002.kicad_sch")
+			)
+			(sheetpath
+				(names "/LD6002 HEART VARIANT/")
+				(tstamps "/8ae2a1fb-9ad4-5224-8925-037a176e8ca1/")
+			)
+			(tstamps "742ac9f6-0ac6-57ff-b81e-bd71eb099a9f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L2")
+			(value "2.2uH")
+			(footprint "Inductor_SMD:L_Coilcraft_XAL5030-XXX")
+			(datasheet "https://www.coilcraft.com/getmedia/49bc46c8-4b2c-45b9-9b6c-2eaa235ea698/xal50xx.pdf")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "XAL5030-222MEC")
+				(field
+					(name "Footprint") "Inductor_SMD:L_Coilcraft_XAL5030-XXX")
+				(field
+					(name "Datasheet") "https://www.coilcraft.com/getmedia/49bc46c8-4b2c-45b9-9b6c-2eaa235ea698/xal50xx.pdf")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "L")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "XAL5030-222MEC")
+			)
+			(property
+				(name "Sheetname")
+				(value "LD6002 HEART VARIANT")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ld6002.kicad_sch")
+			)
+			(sheetpath
+				(names "/LD6002 HEART VARIANT/")
+				(tstamps "/8ae2a1fb-9ad4-5224-8925-037a176e8ca1/")
+			)
+			(tstamps "77ef7a43-0fdc-5c20-aa21-7b0497421628")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "M1")
+			(value "2.00mm 1x08")
+			(footprint "Connector_PinSocket_2.00mm:PinSocket_1x08_P2.00mm_Vertical")
+			(datasheet "https://www.hlktech.com/Goods-337.html")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "HLK-LD6002")
+				(field
+					(name "Footprint") "Connector_PinSocket_2.00mm:PinSocket_1x08_P2.00mm_Vertical")
+				(field
+					(name "Datasheet") "https://www.hlktech.com/Goods-337.html")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "LD6002")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "HLK-LD6002")
+			)
+			(property
+				(name "Sheetname")
+				(value "LD6002 HEART VARIANT")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ld6002.kicad_sch")
+			)
+			(sheetpath
+				(names "/LD6002 HEART VARIANT/")
+				(tstamps "/8ae2a1fb-9ad4-5224-8925-037a176e8ca1/")
+			)
+			(tstamps "9b4cc098-1ac4-5e53-a19d-312a15d044db")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R201")
+			(value "312k 0.1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://yageogroup.com/component-documentation/download/specsheet/RT0603BRB07312KL")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "RT0603BRB07312KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://yageogroup.com/component-documentation/download/specsheet/RT0603BRB07312KL")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "R")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "RT0603BRB07312KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "LD6002 HEART VARIANT")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ld6002.kicad_sch")
+			)
+			(sheetpath
+				(names "/LD6002 HEART VARIANT/")
+				(tstamps "/8ae2a1fb-9ad4-5224-8925-037a176e8ca1/")
+			)
+			(tstamps "88facc29-f8b5-56e2-a218-5d6570ac5e2b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R202")
+			(value "100k 0.1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://yageogroup.com/component-documentation/download/specsheet/RT0603BRB07100KL")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "RT0603BRB07100KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://yageogroup.com/component-documentation/download/specsheet/RT0603BRB07100KL")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "R")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "RT0603BRB07100KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "LD6002 HEART VARIANT")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ld6002.kicad_sch")
+			)
+			(sheetpath
+				(names "/LD6002 HEART VARIANT/")
+				(tstamps "/8ae2a1fb-9ad4-5224-8925-037a176e8ca1/")
+			)
+			(tstamps "680b7eb9-d6dc-571e-9a6e-f6549443e7a1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R203")
+			(value "100k 1% EN pull-up")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(datasheet "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "RC0603FR-07100KL")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet") "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "R")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "RC0603FR-07100KL")
+			)
+			(property
+				(name "Sheetname")
+				(value "LD6002 HEART VARIANT")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ld6002.kicad_sch")
+			)
+			(sheetpath
+				(names "/LD6002 HEART VARIANT/")
+				(tstamps "/8ae2a1fb-9ad4-5224-8925-037a176e8ca1/")
+			)
+			(tstamps "e1594bd0-c343-5f07-91a8-395a27a40743")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP101")
+			(value "RADAR TX")
+			(footprint "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm")
+			(datasheet "TBD")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "N/A")
+				(field
+					(name "Footprint") "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm")
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "TP")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "N/A")
+			)
+			(property
+				(name "Sheetname")
+				(value "LD6002 HEART VARIANT")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ld6002.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/LD6002 HEART VARIANT/")
+				(tstamps "/8ae2a1fb-9ad4-5224-8925-037a176e8ca1/")
+			)
+			(tstamps "84241b11-6435-5024-8cac-d032cb9e0eb5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP102")
+			(value "RADAR RX")
+			(footprint "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm")
+			(datasheet "TBD")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "N/A")
+				(field
+					(name "Footprint") "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm")
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "TP")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "N/A")
+			)
+			(property
+				(name "Sheetname")
+				(value "LD6002 HEART VARIANT")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ld6002.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/LD6002 HEART VARIANT/")
+				(tstamps "/8ae2a1fb-9ad4-5224-8925-037a176e8ca1/")
+			)
+			(tstamps "5560a5f8-bc07-576b-8473-917cead158a2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP103")
+			(value "RADAR_VCC")
+			(footprint "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm")
+			(datasheet "TBD")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "N/A")
+				(field
+					(name "Footprint") "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm")
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "aixs")
+				(part "TP")
+				(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(property
+				(name "MPN")
+				(value "N/A")
+			)
+			(property
+				(name "Sheetname")
+				(value "LD6002 HEART VARIANT")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ld6002.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/LD6002 HEART VARIANT/")
+				(tstamps "/8ae2a1fb-9ad4-5224-8925-037a176e8ca1/")
+			)
+			(tstamps "487bfbeb-933e-5902-a3d8-9447346a6c6d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "TPS62130ARGTR")
+			(footprint "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias")
+			(datasheet "http://www.ti.com/lit/ds/symlink/tps62130.pdf")
+			(description "AI相守设计评审稿；未获生产放行")
+			(fields
+				(field
+					(name "MPN") "TPS62130ARGTR")
+				(field
+					(name "Footprint") "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias")
+				(field
+					(name "Datasheet") "http://www.ti.com/lit/ds/symlink/tps62130.pdf")
+				(field
+					(name "Description") "AI相守设计评审稿；未获生产放行")
+			)
+			(libsource
+				(lib "Regulator_Switching")
+				(part "TPS62130")
+				(description "3A Step-Down Converter with DCS-Control, Adjustable Output Voltage, 3-17V Input Voltage, QFN-16")
+			)
+			(property
+				(name "MPN")
+				(value "TPS62130ARGTR")
+			)
+			(property
+				(name "Sheetname")
+				(value "LD6002 HEART VARIANT")
+			)
+			(property
+				(name "Sheetfile")
+				(value "ld6002.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "step-down dcdc")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "VQFN*1EP*3x3mm*P0.5mm*")
+			)
+			(sheetpath
+				(names "/LD6002 HEART VARIANT/")
+				(tstamps "/8ae2a1fb-9ad4-5224-8925-037a176e8ca1/")
+			)
+			(tstamps "a7bfff9f-5890-5faf-8426-c7c146ea2b78")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Connector")
+			(part "USB_C_Receptacle_USB2.0_16P")
+			(description "USB 2.0-only 16P Type-C Receptacle connector")
+			(docs "https://www.usb.org/sites/default/files/documents/usb_type-c.zip")
+			(footprints
+				(fp "USB*C*Receptacle*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "USB_C_Receptacle_USB2.0_16P")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "https://www.usb.org/sites/default/files/documents/usb_type-c.zip")
+				(field
+					(name "Description") "USB 2.0-only 16P Type-C Receptacle connector")
+			)
+			(pins
+				(pin
+					(num "A1")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "A4")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "A5")
+					(name "CC1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "A6")
+					(name "D+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "A7")
+					(name "D-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "A8")
+					(name "SBU1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "A9")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "A12")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "B1")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "B4")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "B5")
+					(name "CC2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "B6")
+					(name "D+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "B7")
+					(name "D-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "B8")
+					(name "SBU2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "B9")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "B12")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "SH")
+					(name "SHIELD")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "D_Zener")
+			(description "Zener diode")
+			(footprints
+				(fp "TO-???*")
+				(fp "*_Diode_*")
+				(fp "*SingleDiode*")
+				(fp "D_*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "D_Zener")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Zener diode")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "Polyfuse")
+			(description "Resettable fuse, polymeric positive temperature coefficient")
+			(footprints
+				(fp "*polyfuse*")
+				(fp "*PTC*")
+			)
+			(fields
+				(field
+					(name "Reference") "F")
+				(field
+					(name "Value") "Polyfuse")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resettable fuse, polymeric positive temperature coefficient")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Interface_USB")
+			(part "CH340C")
+			(description "USB serial converter, crystal-less, UART, SOIC-16")
+			(docs "https://datasheet.lcsc.com/szlcsc/Jiangsu-Qin-Heng-CH340C_C84681.pdf")
+			(footprints
+				(fp "SOIC*3.9x9.9mm*P1.27mm*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "CH340C")
+				(field
+					(name "Footprint") "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm")
+				(field
+					(name "Datasheet") "https://datasheet.lcsc.com/szlcsc/Jiangsu-Qin-Heng-CH340C_C84681.pdf")
+				(field
+					(name "Description") "USB serial converter, crystal-less, UART, SOIC-16")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "TXD")
+					(type "output")
+				)
+				(pin
+					(num "3")
+					(name "RXD")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "V3")
+					(type "power_out")
+				)
+				(pin
+					(num "5")
+					(name "UD+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "6")
+					(name "UD-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "7")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "8")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "9")
+					(name "~{CTS}")
+					(type "input")
+				)
+				(pin
+					(num "10")
+					(name "~{DSR}")
+					(type "input")
+				)
+				(pin
+					(num "11")
+					(name "~{RI}")
+					(type "input")
+				)
+				(pin
+					(num "12")
+					(name "~{DCD}")
+					(type "input")
+				)
+				(pin
+					(num "13")
+					(name "~{DTR}")
+					(type "output")
+				)
+				(pin
+					(num "14")
+					(name "~{RTS}")
+					(type "output")
+				)
+				(pin
+					(num "15")
+					(name "R232")
+					(type "input")
+				)
+				(pin
+					(num "16")
+					(name "VCC")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "LED")
+			(part "WS2812B-2020")
+			(description "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA")
+			(docs "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+			(footprints
+				(fp "LED*WS2812*-2020_PLCC4*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "WS2812B-2020")
+				(field
+					(name "Footprint") "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm")
+				(field
+					(name "Datasheet") "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf")
+				(field
+					(name "Description") "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "DOUT")
+					(type "output")
+				)
+				(pin
+					(num "2")
+					(name "VSS")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "DIN")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "VDD")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "RF_Module")
+			(part "ESP32-S3-WROOM-1")
+			(description "RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD")
+			(docs "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf")
+			(footprints
+				(fp "ESP32?S3?WROOM?1*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "ESP32-S3-WROOM-1")
+				(field
+					(name "Footprint") "RF_Module:ESP32-S3-WROOM-1")
+				(field
+					(name "Datasheet") "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf")
+				(field
+					(name "Description") "RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "3V3")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "EN")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "IO4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "5")
+					(name "IO5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "6")
+					(name "IO6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "7")
+					(name "IO7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "8")
+					(name "IO15")
+					(type "bidirectional")
+				)
+				(pin
+					(num "9")
+					(name "IO16")
+					(type "bidirectional")
+				)
+				(pin
+					(num "10")
+					(name "IO17")
+					(type "bidirectional")
+				)
+				(pin
+					(num "11")
+					(name "IO18")
+					(type "bidirectional")
+				)
+				(pin
+					(num "12")
+					(name "IO8")
+					(type "bidirectional")
+				)
+				(pin
+					(num "13")
+					(name "USB_D-")
+					(type "bidirectional")
+				)
+				(pin
+					(num "14")
+					(name "USB_D+")
+					(type "bidirectional")
+				)
+				(pin
+					(num "15")
+					(name "IO3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "16")
+					(name "IO46")
+					(type "bidirectional")
+				)
+				(pin
+					(num "17")
+					(name "IO9")
+					(type "bidirectional")
+				)
+				(pin
+					(num "18")
+					(name "IO10")
+					(type "bidirectional")
+				)
+				(pin
+					(num "19")
+					(name "IO11")
+					(type "bidirectional")
+				)
+				(pin
+					(num "20")
+					(name "IO12")
+					(type "bidirectional")
+				)
+				(pin
+					(num "21")
+					(name "IO13")
+					(type "bidirectional")
+				)
+				(pin
+					(num "22")
+					(name "IO14")
+					(type "bidirectional")
+				)
+				(pin
+					(num "23")
+					(name "IO21")
+					(type "bidirectional")
+				)
+				(pin
+					(num "24")
+					(name "IO47")
+					(type "bidirectional")
+				)
+				(pin
+					(num "25")
+					(name "IO48")
+					(type "bidirectional")
+				)
+				(pin
+					(num "26")
+					(name "IO45")
+					(type "bidirectional")
+				)
+				(pin
+					(num "27")
+					(name "IO0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "28")
+					(name "IO35")
+					(type "bidirectional")
+				)
+				(pin
+					(num "29")
+					(name "IO36")
+					(type "bidirectional")
+				)
+				(pin
+					(num "30")
+					(name "IO37")
+					(type "bidirectional")
+				)
+				(pin
+					(num "31")
+					(name "IO38")
+					(type "bidirectional")
+				)
+				(pin
+					(num "32")
+					(name "IO39")
+					(type "bidirectional")
+				)
+				(pin
+					(num "33")
+					(name "IO40")
+					(type "bidirectional")
+				)
+				(pin
+					(num "34")
+					(name "IO41")
+					(type "bidirectional")
+				)
+				(pin
+					(num "35")
+					(name "IO42")
+					(type "bidirectional")
+				)
+				(pin
+					(num "36")
+					(name "RXD0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "37")
+					(name "TXD0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "38")
+					(name "IO2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "39")
+					(name "IO1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "40")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "41")
+					(name "GND")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Regulator_Switching")
+			(part "TPS62130")
+			(description "3A Step-Down Converter with DCS-Control, Adjustable Output Voltage, 3-17V Input Voltage, QFN-16")
+			(docs "http://www.ti.com/lit/ds/symlink/tps62130.pdf")
+			(footprints
+				(fp "VQFN*1EP*3x3mm*P0.5mm*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "TPS62130")
+				(field
+					(name "Footprint") "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias")
+				(field
+					(name "Datasheet") "http://www.ti.com/lit/ds/symlink/tps62130.pdf")
+				(field
+					(name "Description") "3A Step-Down Converter with DCS-Control, Adjustable Output Voltage, 3-17V Input Voltage, QFN-16")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "SW")
+					(type "output")
+				)
+				(pin
+					(num "2")
+					(name "SW")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "SW")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "PG")
+					(type "open_collector")
+				)
+				(pin
+					(num "5")
+					(name "FB")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "7")
+					(name "FSW")
+					(type "input")
+				)
+				(pin
+					(num "8")
+					(name "DEF")
+					(type "input")
+				)
+				(pin
+					(num "9")
+					(name "SS/TR")
+					(type "input")
+				)
+				(pin
+					(num "10")
+					(name "VIN")
+					(type "power_in")
+				)
+				(pin
+					(num "11")
+					(name "VIN")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "VIN")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "EN")
+					(type "input")
+				)
+				(pin
+					(num "14")
+					(name "VOS")
+					(type "input")
+				)
+				(pin
+					(num "15")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "16")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "17")
+					(name "GND")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Transistor_BJT")
+			(part "Q_NPN_BEC")
+			(description "NPN transistor, base/emitter/collector")
+			(fields
+				(field
+					(name "Reference") "Q")
+				(field
+					(name "Value") "Q_NPN_BEC")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "NPN transistor, base/emitter/collector")
+				(field
+					(name "Sim.Device") "NPN")
+				(field
+					(name "Sim.Pins") "1=B 2=E 3=C")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "B")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "E")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "C")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "aixs")
+			(part "C")
+			(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			(docs "TBD")
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "aixs")
+			(part "DEBUG")
+			(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			(docs "TBD")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "TEST POINTS")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "+5V")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "3V3_MCU")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "RADAR_VCC")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "UART0_TX")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "UART0_RX")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "EN")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "GPIO0")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "aixs")
+			(part "L")
+			(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			(docs "TBD")
+			(fields
+				(field
+					(name "Reference") "L")
+				(field
+					(name "Value") "L")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "aixs")
+			(part "LD6002")
+			(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			(docs "TBD")
+			(fields
+				(field
+					(name "Reference") "M")
+				(field
+					(name "Value") "HLK-LD6002")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "3V3")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "P19/BOOT1")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "TX2")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "AIO1")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "SCL0")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "TX0")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "RX0")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "aixs")
+			(part "R")
+			(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			(docs "TBD")
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "aixs")
+			(part "SW")
+			(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			(docs "TBD")
+			(fields
+				(field
+					(name "Reference") "SW")
+				(field
+					(name "Value") "SW")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "aixs")
+			(part "TP")
+			(description "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			(docs "TBD")
+			(fields
+				(field
+					(name "Reference") "TP")
+				(field
+					(name "Value") "TP")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "TBD")
+				(field
+					(name "Description") "AI Xiangshou review symbol; footprint and production pin mapping TBD")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "aixs")
+			(part "USBLC6-2SC6")
+			(description "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6")
+			(docs "https://www.st.com/resource/en/datasheet/usblc6-2.pdf")
+			(footprints
+				(fp "SOT?23*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "USBLC6-2SC6")
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-6")
+				(field
+					(name "Datasheet") "https://www.st.com/resource/en/datasheet/usblc6-2.pdf")
+				(field
+					(name "Description") "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "I/O1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "I/O2")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "I/O2")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "I/O1")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Connector")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "Interface_USB")
+			(uri "${KICAD10_SYMBOL_DIR}/Interface_USB.kicad_sym")
+		)
+		(library
+			(logical "LED")
+			(uri "${KICAD10_SYMBOL_DIR}/LED.kicad_sym")
+		)
+		(library
+			(logical "RF_Module")
+			(uri "${KICAD10_SYMBOL_DIR}/RF_Module.kicad_sym")
+		)
+		(library
+			(logical "Regulator_Switching")
+			(uri "${KICAD10_SYMBOL_DIR}/Regulator_Switching.kicad_sym")
+		)
+		(library
+			(logical "Transistor_BJT")
+			(uri "${KICAD10_SYMBOL_DIR}/Transistor_BJT.kicad_sym")
+		)
+		(library
+			(logical "aixs")
+			(uri "${KIPRJMOD}/aixs.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "+5V")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C201")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C203")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "F1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "+5V_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R203")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "10")
+				(pinfunction "VIN_10")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "11")
+				(pinfunction "VIN_11")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "12")
+				(pinfunction "VIN_12")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "10")
+				(pinfunction "VIN_10")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "11")
+				(pinfunction "VIN_11")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "12")
+				(pinfunction "VIN_12")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "3V3_MCU")
+			(class "Default")
+			(node
+				(ref "C2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C8")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C9")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D3")
+				(pin "4")
+				(pinfunction "VDD_4")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "3V3_MCU_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "L1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "14")
+				(pinfunction "VOS_14")
+				(pintype "input")
+			)
+			(node
+				(ref "U3")
+				(pin "16")
+				(pinfunction "VCC_16")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "4")
+				(pinfunction "V3_4")
+				(pintype "power_out")
+			)
+			(node
+				(ref "U5")
+				(pin "2")
+				(pinfunction "3V3_2")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "3")
+			(name "CH340_R232")
+			(class "Default")
+			(node
+				(ref "R9")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "15")
+				(pinfunction "R232_15")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "4")
+			(name "CH340_TX_TO_ESP_RX")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "6")
+				(pinfunction "UART0_RX_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "2")
+				(pinfunction "TXD_2")
+				(pintype "output")
+			)
+			(node
+				(ref "U5")
+				(pin "36")
+				(pinfunction "RXD0_36")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "5")
+			(name "DTR_BASE")
+			(class "Default")
+			(node
+				(ref "Q1")
+				(pin "1")
+				(pinfunction "B_1")
+				(pintype "input")
+			)
+			(node
+				(ref "R10")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "DTR_N")
+			(class "Default")
+			(node
+				(ref "Q2")
+				(pin "2")
+				(pinfunction "E_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R10")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "13")
+				(pinfunction "~{DTR}_13")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "7")
+			(name "ESP_EN")
+			(class "Default")
+			(node
+				(ref "C6")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "7")
+				(pinfunction "EN_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "3")
+				(pinfunction "EN_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "8")
+			(name "ESP_EN_OD")
+			(class "Default")
+			(node
+				(ref "Q1")
+				(pin "3")
+				(pinfunction "C_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "ESP_TX_TO_CH340_RX")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "5")
+				(pinfunction "UART0_TX_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "3")
+				(pinfunction "RXD_3")
+				(pintype "input")
+			)
+			(node
+				(ref "U5")
+				(pin "37")
+				(pinfunction "TXD0_37")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "10")
+			(name "ESP_TX_TO_RADAR_RX")
+			(class "Default")
+			(node
+				(ref "M1")
+				(pin "8")
+				(pinfunction "RX0_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP102")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "10")
+				(pinfunction "IO17_10")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "11")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C101")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C102")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C201")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C202")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C203")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C204")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C6")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C8")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C9")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D3")
+				(pin "2")
+				(pinfunction "VSS_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J1")
+				(pin "A1")
+				(pinfunction "GND_A1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A12")
+				(pinfunction "GND_A12")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B1")
+				(pinfunction "GND_B1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B12")
+				(pinfunction "GND_B12")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "SH")
+				(pinfunction "SHIELD_SH")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "4")
+				(pinfunction "GND_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "M1")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "M1")
+				(pin "3")
+				(pinfunction "P19/BOOT1_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R202")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "15")
+				(pinfunction "GND_15")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "16")
+				(pinfunction "GND_16")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "17")
+				(pinfunction "GND_17")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "GND_6")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "FSW_7")
+				(pintype "input")
+			)
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "DEF_8")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "15")
+				(pinfunction "GND_15")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "16")
+				(pinfunction "GND_16")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "17")
+				(pinfunction "GND_17")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "6")
+				(pinfunction "GND_6")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "7")
+				(pinfunction "FSW_7")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "8")
+				(pinfunction "DEF_8")
+				(pintype "input")
+			)
+			(node
+				(ref "U3")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "40")
+				(pinfunction "GND_40")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "41")
+				(pinfunction "GND_41")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
+			(name "GPIO0")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "8")
+				(pinfunction "GPIO0_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "R13")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "27")
+				(pinfunction "IO0_27")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "13")
+			(name "GPIO0_OD")
+			(class "Default")
+			(node
+				(ref "Q2")
+				(pin "3")
+				(pinfunction "C_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R13")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "GPIO48_RGB")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "3")
+				(pinfunction "DIN_3")
+				(pintype "input")
+			)
+			(node
+				(ref "U5")
+				(pin "25")
+				(pinfunction "IO48_25")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "15")
+			(name "RADAR_EN")
+			(class "Default")
+			(node
+				(ref "R203")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "13")
+				(pinfunction "EN_13")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "16")
+			(name "RADAR_FB")
+			(class "Default")
+			(node
+				(ref "R201")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R202")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "5")
+				(pinfunction "FB_5")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "17")
+			(name "RADAR_SS")
+			(class "Default")
+			(node
+				(ref "C204")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "9")
+				(pinfunction "SS/TR_9")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "18")
+			(name "RADAR_SW")
+			(class "Default")
+			(node
+				(ref "L2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "SW_1")
+				(pintype "output")
+			)
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "SW_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "3")
+				(pinfunction "SW_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "RADAR_TX_TO_ESP_RX")
+			(class "Default")
+			(node
+				(ref "M1")
+				(pin "7")
+				(pinfunction "TX0_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP101")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "11")
+				(pinfunction "IO18_11")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "20")
+			(name "RADAR_VCC")
+			(class "Default")
+			(node
+				(ref "C101")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C102")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C202")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "3")
+				(pinfunction "RADAR_VCC_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "L2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "M1")
+				(pin "1")
+				(pinfunction "3V3_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R201")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP103")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "14")
+				(pinfunction "VOS_14")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "21")
+			(name "RTS_BASE")
+			(class "Default")
+			(node
+				(ref "Q2")
+				(pin "1")
+				(pinfunction "B_1")
+				(pintype "input")
+			)
+			(node
+				(ref "R12")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "22")
+			(name "RTS_N")
+			(class "Default")
+			(node
+				(ref "Q1")
+				(pin "2")
+				(pinfunction "E_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R12")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "14")
+				(pinfunction "~{RTS}_14")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "23")
+			(name "U1_EN")
+			(class "Default")
+			(node
+				(ref "R3")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "13")
+				(pinfunction "EN_13")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "24")
+			(name "U1_FB")
+			(class "Default")
+			(node
+				(ref "R1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "FB_5")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "25")
+			(name "U1_SS")
+			(class "Default")
+			(node
+				(ref "C4")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "9")
+				(pinfunction "SS/TR_9")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "26")
+			(name "U1_SW")
+			(class "Default")
+			(node
+				(ref "L1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "SW_1")
+				(pintype "output")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "SW_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "SW_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "27")
+			(name "USB_CC1")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A5")
+				(pinfunction "CC1_A5")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "28")
+			(name "USB_CC2")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B5")
+				(pinfunction "CC2_B5")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "R5")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "29")
+			(name "USB_D+")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "1")
+				(pinfunction "I/O1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "6")
+				(pinfunction "I/O1_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A6")
+				(pinfunction "D+_A6")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "J1")
+				(pin "B6")
+				(pinfunction "D+_B6")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U3")
+				(pin "5")
+				(pinfunction "UD+_5")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "30")
+			(name "USB_D-")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "3")
+				(pinfunction "I/O2_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "4")
+				(pinfunction "I/O2_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A7")
+				(pinfunction "D-_A7")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "J1")
+				(pin "B7")
+				(pinfunction "D-_B7")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U3")
+				(pin "6")
+				(pinfunction "UD-_6")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "31")
+			(name "VBUS_RAW")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "5")
+				(pinfunction "VBUS_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "F1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A4")
+				(pinfunction "VBUS_A4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A9")
+				(pinfunction "VBUS_A9")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B4")
+				(pinfunction "VBUS_B4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B9")
+				(pinfunction "VBUS_B9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "32")
+			(name "unconnected-(D3-DOUT-Pad1)")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "1")
+				(pinfunction "DOUT_1")
+				(pintype "output+no_connect")
+			)
+		)
+		(net
+			(code "33")
+			(name "unconnected-(J1-SBU1-PadA8)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A8")
+				(pinfunction "SBU1_A8")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "34")
+			(name "unconnected-(J1-SBU2-PadB8)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B8")
+				(pinfunction "SBU2_B8")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "35")
+			(name "unconnected-(M1-AIO1-Pad5)")
+			(class "Default")
+			(node
+				(ref "M1")
+				(pin "5")
+				(pinfunction "AIO1_5")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "36")
+			(name "unconnected-(M1-SCL0-Pad6)")
+			(class "Default")
+			(node
+				(ref "M1")
+				(pin "6")
+				(pinfunction "SCL0_6")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "37")
+			(name "unconnected-(M1-TX2-Pad4)")
+			(class "Default")
+			(node
+				(ref "M1")
+				(pin "4")
+				(pinfunction "TX2_4")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "38")
+			(name "unconnected-(U1-PG-Pad4)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "PG_4")
+				(pintype "open_collector+no_connect")
+			)
+		)
+		(net
+			(code "39")
+			(name "unconnected-(U2-PG-Pad4)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "4")
+				(pinfunction "PG_4")
+				(pintype "open_collector+no_connect")
+			)
+		)
+		(net
+			(code "40")
+			(name "unconnected-(U3-NC-Pad7)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "7")
+				(pinfunction "NC_7")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "41")
+			(name "unconnected-(U3-NC-Pad8)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "8")
+				(pinfunction "NC_8")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "42")
+			(name "unconnected-(U3-~{CTS}-Pad9)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "9")
+				(pinfunction "~{CTS}_9")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "43")
+			(name "unconnected-(U3-~{DCD}-Pad12)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "12")
+				(pinfunction "~{DCD}_12")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "44")
+			(name "unconnected-(U3-~{DSR}-Pad10)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "10")
+				(pinfunction "~{DSR}_10")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "45")
+			(name "unconnected-(U3-~{RI}-Pad11)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "11")
+				(pinfunction "~{RI}_11")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "46")
+			(name "unconnected-(U5-IO1-Pad39)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "39")
+				(pinfunction "IO1_39")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "47")
+			(name "unconnected-(U5-IO2-Pad38)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "38")
+				(pinfunction "IO2_38")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "48")
+			(name "unconnected-(U5-IO3-Pad15)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "15")
+				(pinfunction "IO3_15")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "49")
+			(name "unconnected-(U5-IO4-Pad4)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "4")
+				(pinfunction "IO4_4")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "50")
+			(name "unconnected-(U5-IO5-Pad5)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "5")
+				(pinfunction "IO5_5")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "51")
+			(name "unconnected-(U5-IO6-Pad6)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "6")
+				(pinfunction "IO6_6")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "52")
+			(name "unconnected-(U5-IO7-Pad7)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "7")
+				(pinfunction "IO7_7")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "53")
+			(name "unconnected-(U5-IO8-Pad12)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "12")
+				(pinfunction "IO8_12")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "54")
+			(name "unconnected-(U5-IO9-Pad17)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "17")
+				(pinfunction "IO9_17")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "55")
+			(name "unconnected-(U5-IO10-Pad18)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "18")
+				(pinfunction "IO10_18")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "56")
+			(name "unconnected-(U5-IO11-Pad19)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "19")
+				(pinfunction "IO11_19")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "57")
+			(name "unconnected-(U5-IO12-Pad20)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "20")
+				(pinfunction "IO12_20")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "58")
+			(name "unconnected-(U5-IO13-Pad21)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "21")
+				(pinfunction "IO13_21")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "59")
+			(name "unconnected-(U5-IO14-Pad22)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "22")
+				(pinfunction "IO14_22")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "60")
+			(name "unconnected-(U5-IO15-Pad8)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "8")
+				(pinfunction "IO15_8")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "61")
+			(name "unconnected-(U5-IO16-Pad9)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "9")
+				(pinfunction "IO16_9")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "62")
+			(name "unconnected-(U5-IO21-Pad23)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "23")
+				(pinfunction "IO21_23")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "63")
+			(name "unconnected-(U5-IO35-Pad28)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "28")
+				(pinfunction "IO35_28")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "64")
+			(name "unconnected-(U5-IO36-Pad29)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "29")
+				(pinfunction "IO36_29")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "65")
+			(name "unconnected-(U5-IO37-Pad30)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "30")
+				(pinfunction "IO37_30")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "66")
+			(name "unconnected-(U5-IO38-Pad31)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "31")
+				(pinfunction "IO38_31")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "67")
+			(name "unconnected-(U5-IO39-Pad32)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "32")
+				(pinfunction "IO39_32")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "68")
+			(name "unconnected-(U5-IO40-Pad33)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "33")
+				(pinfunction "IO40_33")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "69")
+			(name "unconnected-(U5-IO41-Pad34)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "34")
+				(pinfunction "IO41_34")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "70")
+			(name "unconnected-(U5-IO42-Pad35)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "35")
+				(pinfunction "IO42_35")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "71")
+			(name "unconnected-(U5-IO45-Pad26)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "26")
+				(pinfunction "IO45_26")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "72")
+			(name "unconnected-(U5-IO46-Pad16)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "16")
+				(pinfunction "IO46_16")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "73")
+			(name "unconnected-(U5-IO47-Pad24)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "24")
+				(pinfunction "IO47_24")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "74")
+			(name "unconnected-(U5-USB_D+-Pad14)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "14")
+				(pinfunction "USB_D+_14")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "75")
+			(name "unconnected-(U5-USB_D--Pad13)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "13")
+				(pinfunction "USB_D-_13")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+	)
+)

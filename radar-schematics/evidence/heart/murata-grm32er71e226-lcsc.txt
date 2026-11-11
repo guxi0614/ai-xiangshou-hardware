@@ -1,0 +1,10 @@
+证据类型：LCSC 产品页文本核对（非原始 PDF）
+来源：https://www.lcsc.com/product-detail/C21397.html
+获取日期：2026-11-10
+制造商：muRata
+MPN：GRM32ER71E226KE15L
+LCSC：C21397
+封装：1210
+
+页面列出：CAP CER 22uF 25V X7R 1210；22uF ±10% 25V Ceramic Capacitor X7R 1210。
+限制：型号、封装和介质由产品页支持；DC Bias 有效值另以 TI TPS56637 对两颗同型号电容在 5 V 下合计 31.08 µF 的记录复核，不把标称 22 µF 直接当有效值。

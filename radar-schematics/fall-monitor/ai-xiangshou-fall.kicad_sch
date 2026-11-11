@@ -1,0 +1,3068 @@
+(kicad_sch
+  (version 20250114)
+  (generator "eeschema")
+  (generator_version "9.0")
+  (uuid "215b077c-05cb-5c80-9b31-8c4c89eab7fc")
+  (paper "A3")
+  (title_block (title "AI Xiangshou Fall Monitor - COMMON") (date "2026-11-10") (rev "A-REVIEW")
+    (comment 1 "AI Xiangshou - schematic design review only")
+    (comment 2 "No PCB / no production release / TBD items must be closed")
+    (comment 3 "Native KiCad draft generated for engineering review")
+  )
+  (lib_symbols
+  (symbol "aixs:C"
+    (pin_names (offset 0.5))
+    (exclude_from_sim no) (in_bom yes) (on_board yes)
+    (property "Reference" "C" (at 0 -6.8100000000000005 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Value" "C" (at 0 6.8100000000000005 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Footprint" "" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Description" "AI Xiangshou review symbol; footprint and production pin mapping TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (symbol "C_0_1"
+      (polyline (pts (xy -3 -2.5) (xy 3 -2.5)) (stroke (width 0.254) (type default)) (fill (type none)))
+      (polyline (pts (xy -3 2.5) (xy 3 2.5)) (stroke (width 0.254) (type default)) (fill (type none)))
+    )
+    (symbol "C_1_1"
+      (pin passive line (at -5.08 -1.27 0) (length 2.54)
+        (name "1" (effects
+  (font (size 1.0 1.0))
+))
+        (number "1" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at -5.08 1.27 0) (length 2.54)
+        (name "2" (effects
+  (font (size 1.0 1.0))
+))
+        (number "2" (effects
+  (font (size 1.0 1.0))
+))
+      )
+    )
+    (embedded_fonts no)
+  )
+  (symbol "aixs:CH340C"
+    (pin_names (offset 0.5))
+    (exclude_from_sim no) (in_bom yes) (on_board yes)
+    (property "Reference" "U" (at 0 -27.13 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Value" "CH340C (3.3 V)" (at 0 27.13 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Footprint" "" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Description" "AI Xiangshou review symbol; footprint and production pin mapping TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (symbol "CH340C_0_1"
+      (rectangle (start -19.05 -24.13) (end 19.05 24.13) (stroke (width 0.254) (type default)) (fill (type none)))
+    )
+    (symbol "CH340C_1_1"
+      (pin passive line (at -19.05 -16.51 0) (length 2.54)
+        (name "VCC" (effects
+  (font (size 1.0 1.0))
+))
+        (number "VCC" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at -19.05 -7.62 0) (length 2.54)
+        (name "V3" (effects
+  (font (size 1.0 1.0))
+))
+        (number "V3" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at -19.05 0.0 0) (length 2.54)
+        (name "GND" (effects
+  (font (size 1.0 1.0))
+))
+        (number "GND" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at -19.05 7.62 0) (length 2.54)
+        (name "UD+" (effects
+  (font (size 1.0 1.0))
+))
+        (number "UDP" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at -19.05 16.51 0) (length 2.54)
+        (name "UD-" (effects
+  (font (size 1.0 1.0))
+))
+        (number "UDM" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 19.05 -13.97 180) (length 2.54)
+        (name "TXD" (effects
+  (font (size 1.0 1.0))
+))
+        (number "TXD" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 19.05 -5.08 180) (length 2.54)
+        (name "RXD" (effects
+  (font (size 1.0 1.0))
+))
+        (number "RXD" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 19.05 5.08 180) (length 2.54)
+        (name "DTR#" (effects
+  (font (size 1.0 1.0))
+))
+        (number "DTR" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 19.05 13.97 180) (length 2.54)
+        (name "RTS#" (effects
+  (font (size 1.0 1.0))
+))
+        (number "RTS" (effects
+  (font (size 1.0 1.0))
+))
+      )
+    )
+    (embedded_fonts no)
+  )
+  (symbol "aixs:DCDC"
+    (pin_names (offset 0.5))
+    (exclude_from_sim no) (in_bom yes) (on_board yes)
+    (property "Reference" "U" (at 0 -18.240000000000002 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Value" "DCDC TBD" (at 0 18.240000000000002 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Footprint" "" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Description" "AI Xiangshou review symbol; footprint and production pin mapping TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (symbol "DCDC_0_1"
+      (rectangle (start -20.32 -15.24) (end 20.32 15.24) (stroke (width 0.254) (type default)) (fill (type none)))
+    )
+    (symbol "DCDC_1_1"
+      (pin passive line (at -20.32 -5.08 0) (length 2.54)
+        (name "IN" (effects
+  (font (size 1.0 1.0))
+))
+        (number "IN" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at -20.32 5.08 0) (length 2.54)
+        (name "GND" (effects
+  (font (size 1.0 1.0))
+))
+        (number "GND" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 20.32 -5.08 180) (length 2.54)
+        (name "OUT" (effects
+  (font (size 1.0 1.0))
+))
+        (number "OUT" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 20.32 5.08 180) (length 2.54)
+        (name "PGND" (effects
+  (font (size 1.0 1.0))
+))
+        (number "PGND" (effects
+  (font (size 1.0 1.0))
+))
+      )
+    )
+    (embedded_fonts no)
+  )
+  (symbol "aixs:DEBUG"
+    (pin_names (offset 0.5))
+    (exclude_from_sim no) (in_bom yes) (on_board yes)
+    (property "Reference" "J" (at 0 -29.67 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Value" "TEST POINTS" (at 0 29.67 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Footprint" "" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Description" "AI Xiangshou review symbol; footprint and production pin mapping TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (symbol "DEBUG_0_1"
+      (rectangle (start -15.24 -26.67) (end 15.24 26.67) (stroke (width 0.254) (type default)) (fill (type none)))
+    )
+    (symbol "DEBUG_1_1"
+      (pin passive line (at 15.24 -20.32 180) (length 2.54)
+        (name "+5V" (effects
+  (font (size 1.0 1.0))
+))
+        (number "5V" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 15.24 -15.24 180) (length 2.54)
+        (name "3V3_MCU" (effects
+  (font (size 1.0 1.0))
+))
+        (number "3V3" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 15.24 -8.89 180) (length 2.54)
+        (name "RADAR_VCC" (effects
+  (font (size 1.0 1.0))
+))
+        (number "RVCC" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 15.24 -2.54 180) (length 2.54)
+        (name "GND" (effects
+  (font (size 1.0 1.0))
+))
+        (number "GND" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 15.24 2.54 180) (length 2.54)
+        (name "UART0_TX" (effects
+  (font (size 1.0 1.0))
+))
+        (number "TX" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 15.24 8.89 180) (length 2.54)
+        (name "UART0_RX" (effects
+  (font (size 1.0 1.0))
+))
+        (number "RX" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 15.24 15.24 180) (length 2.54)
+        (name "EN" (effects
+  (font (size 1.0 1.0))
+))
+        (number "EN" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 15.24 20.32 180) (length 2.54)
+        (name "GPIO0" (effects
+  (font (size 1.0 1.0))
+))
+        (number "BOOT" (effects
+  (font (size 1.0 1.0))
+))
+      )
+    )
+    (embedded_fonts no)
+  )
+  (symbol "aixs:ESP32_S3"
+    (pin_names (offset 0.5))
+    (exclude_from_sim no) (in_bom yes) (on_board yes)
+    (property "Reference" "U" (at 0 -32.21 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Value" "ESP32-S3-WROOM (VARIANT TBD)" (at 0 32.21 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Footprint" "" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Description" "AI Xiangshou review symbol; footprint and production pin mapping TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (symbol "ESP32_S3_0_1"
+      (rectangle (start -24.13 -29.21) (end 24.13 29.21) (stroke (width 0.254) (type default)) (fill (type none)))
+    )
+    (symbol "ESP32_S3_1_1"
+      (pin passive line (at -24.13 -20.32 0) (length 2.54)
+        (name "3V3" (effects
+  (font (size 1.0 1.0))
+))
+        (number "3V3" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at -24.13 -12.7 0) (length 2.54)
+        (name "GND" (effects
+  (font (size 1.0 1.0))
+))
+        (number "GND" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at -24.13 -3.81 0) (length 2.54)
+        (name "EN" (effects
+  (font (size 1.0 1.0))
+))
+        (number "EN" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at -24.13 3.81 0) (length 2.54)
+        (name "GPIO0" (effects
+  (font (size 1.0 1.0))
+))
+        (number "IO0" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at -24.13 12.7 0) (length 2.54)
+        (name "GPIO44/U0RXD" (effects
+  (font (size 1.0 1.0))
+))
+        (number "IO44" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at -24.13 20.32 0) (length 2.54)
+        (name "GPIO43/U0TXD" (effects
+  (font (size 1.0 1.0))
+))
+        (number "IO43" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 24.13 -15.24 180) (length 2.54)
+        (name "GPIO17/RADAR_RX" (effects
+  (font (size 1.0 1.0))
+))
+        (number "IO17" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 24.13 0.0 180) (length 2.54)
+        (name "GPIO18/RADAR_TX" (effects
+  (font (size 1.0 1.0))
+))
+        (number "IO18" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 24.13 13.97 180) (length 2.54)
+        (name "GPIO48/RGB" (effects
+  (font (size 1.0 1.0))
+))
+        (number "IO48" (effects
+  (font (size 1.0 1.0))
+))
+      )
+    )
+    (embedded_fonts no)
+  )
+  (symbol "aixs:ESP_AUTO"
+    (pin_names (offset 0.5))
+    (exclude_from_sim no) (in_bom yes) (on_board yes)
+    (property "Reference" "U" (at 0 -19.51 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Value" "ESP AUTO DOWNLOAD" (at 0 19.51 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Footprint" "" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Description" "AI Xiangshou review symbol; footprint and production pin mapping TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (symbol "ESP_AUTO_0_1"
+      (rectangle (start -20.32 -16.51) (end 20.32 16.51) (stroke (width 0.254) (type default)) (fill (type none)))
+    )
+    (symbol "ESP_AUTO_1_1"
+      (pin passive line (at -20.32 -8.89 0) (length 2.54)
+        (name "DTR#" (effects
+  (font (size 1.0 1.0))
+))
+        (number "DTR" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at -20.32 0.0 0) (length 2.54)
+        (name "RTS#" (effects
+  (font (size 1.0 1.0))
+))
+        (number "RTS" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at -20.32 7.62 0) (length 2.54)
+        (name "GND" (effects
+  (font (size 1.0 1.0))
+))
+        (number "GND" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 20.32 -5.08 180) (length 2.54)
+        (name "EN_OD" (effects
+  (font (size 1.0 1.0))
+))
+        (number "EN" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 20.32 5.08 180) (length 2.54)
+        (name "IO0_OD" (effects
+  (font (size 1.0 1.0))
+))
+        (number "BOOT" (effects
+  (font (size 1.0 1.0))
+))
+      )
+    )
+    (embedded_fonts no)
+  )
+  (symbol "aixs:INPUT_PROTECT"
+    (pin_names (offset 0.5))
+    (exclude_from_sim no) (in_bom yes) (on_board yes)
+    (property "Reference" "F" (at 0 -10.620000000000001 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Value" "INPUT PROTECTION TBD" (at 0 10.620000000000001 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Footprint" "" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Description" "AI Xiangshou review symbol; footprint and production pin mapping TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (symbol "INPUT_PROTECT_0_1"
+      (rectangle (start -16.51 -7.62) (end 16.51 7.62) (stroke (width 0.254) (type default)) (fill (type none)))
+    )
+    (symbol "INPUT_PROTECT_1_1"
+      (pin passive line (at -16.51 0.0 0) (length 2.54)
+        (name "IN" (effects
+  (font (size 1.0 1.0))
+))
+        (number "IN" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 16.51 0.0 180) (length 2.54)
+        (name "OUT" (effects
+  (font (size 1.0 1.0))
+))
+        (number "OUT" (effects
+  (font (size 1.0 1.0))
+))
+      )
+    )
+    (embedded_fonts no)
+  )
+  (symbol "aixs:R"
+    (pin_names (offset 0.5))
+    (exclude_from_sim no) (in_bom yes) (on_board yes)
+    (property "Reference" "R" (at 0 -5.54 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Value" "R" (at 0 5.54 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Footprint" "" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Description" "AI Xiangshou review symbol; footprint and production pin mapping TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (symbol "R_0_1"
+      (rectangle (start -6.35 -2.54) (end 6.35 2.54) (stroke (width 0.254) (type default)) (fill (type none)))
+    )
+    (symbol "R_1_1"
+      (pin passive line (at -6.35 -1.27 0) (length 2.54)
+        (name "1" (effects
+  (font (size 1.0 1.0))
+))
+        (number "1" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at -6.35 1.27 0) (length 2.54)
+        (name "2" (effects
+  (font (size 1.0 1.0))
+))
+        (number "2" (effects
+  (font (size 1.0 1.0))
+))
+      )
+    )
+    (embedded_fonts no)
+  )
+  (symbol "aixs:SW"
+    (pin_names (offset 0.5))
+    (exclude_from_sim no) (in_bom yes) (on_board yes)
+    (property "Reference" "SW" (at 0 -6.8100000000000005 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Value" "SW" (at 0 6.8100000000000005 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Footprint" "" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Description" "AI Xiangshou review symbol; footprint and production pin mapping TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (symbol "SW_0_1"
+      (circle (center -4 0) (radius 0.8) (stroke (width 0.2) (type default)) (fill (type none)))
+      (circle (center 4 0) (radius 0.8) (stroke (width 0.2) (type default)) (fill (type none)))
+      (polyline (pts (xy -3.2 -0.8) (xy 2.5 -4)) (stroke (width 0.254) (type default)) (fill (type none)))
+    )
+    (symbol "SW_1_1"
+      (pin passive line (at -7.62 -1.27 0) (length 2.54)
+        (name "1" (effects
+  (font (size 1.0 1.0))
+))
+        (number "1" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at -7.62 1.27 0) (length 2.54)
+        (name "2" (effects
+  (font (size 1.0 1.0))
+))
+        (number "2" (effects
+  (font (size 1.0 1.0))
+))
+      )
+    )
+    (embedded_fonts no)
+  )
+  (symbol "aixs:TVS"
+    (pin_names (offset 0.5))
+    (exclude_from_sim no) (in_bom yes) (on_board yes)
+    (property "Reference" "D" (at 0 -9.35 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Value" "TVS TBD" (at 0 9.35 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Footprint" "" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Description" "AI Xiangshou review symbol; footprint and production pin mapping TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (symbol "TVS_0_1"
+      (rectangle (start -7.62 -6.35) (end 7.62 6.35) (stroke (width 0.254) (type default)) (fill (type none)))
+    )
+    (symbol "TVS_1_1"
+      (pin passive line (at -7.62 0.0 0) (length 2.54)
+        (name "A" (effects
+  (font (size 1.0 1.0))
+))
+        (number "A" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 7.62 0.0 180) (length 2.54)
+        (name "K" (effects
+  (font (size 1.0 1.0))
+))
+        (number "K" (effects
+  (font (size 1.0 1.0))
+))
+      )
+    )
+    (embedded_fonts no)
+  )
+  (symbol "aixs:USB_C"
+    (pin_names (offset 0.5))
+    (exclude_from_sim no) (in_bom yes) (on_board yes)
+    (property "Reference" "J" (at 0 -28.4 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Value" "USB-C" (at 0 28.4 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Footprint" "" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Description" "AI Xiangshou review symbol; footprint and production pin mapping TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (symbol "USB_C_0_1"
+      (rectangle (start -15.24 -25.4) (end 15.24 25.4) (stroke (width 0.254) (type default)) (fill (type none)))
+    )
+    (symbol "USB_C_1_1"
+      (pin passive line (at 15.24 -19.05 180) (length 2.54)
+        (name "VBUS" (effects
+  (font (size 1.0 1.0))
+))
+        (number "VBUS" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 15.24 -12.7 180) (length 2.54)
+        (name "CC1" (effects
+  (font (size 1.0 1.0))
+))
+        (number "CC1" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 15.24 -6.35 180) (length 2.54)
+        (name "CC2" (effects
+  (font (size 1.0 1.0))
+))
+        (number "CC2" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 15.24 0.0 180) (length 2.54)
+        (name "D+" (effects
+  (font (size 1.0 1.0))
+))
+        (number "DP" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 15.24 6.35 180) (length 2.54)
+        (name "D-" (effects
+  (font (size 1.0 1.0))
+))
+        (number "DM" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 15.24 12.7 180) (length 2.54)
+        (name "GND" (effects
+  (font (size 1.0 1.0))
+))
+        (number "GND" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 15.24 19.05 180) (length 2.54)
+        (name "SHIELD" (effects
+  (font (size 1.0 1.0))
+))
+        (number "SHLD" (effects
+  (font (size 1.0 1.0))
+))
+      )
+    )
+    (embedded_fonts no)
+  )
+  (symbol "aixs:USB_ESD"
+    (pin_names (offset 0.5))
+    (exclude_from_sim no) (in_bom yes) (on_board yes)
+    (property "Reference" "D" (at 0 -14.43 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Value" "USB ESD TBD" (at 0 14.43 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Footprint" "" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Description" "AI Xiangshou review symbol; footprint and production pin mapping TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (symbol "USB_ESD_0_1"
+      (rectangle (start -11.43 -11.43) (end 11.43 11.43) (stroke (width 0.254) (type default)) (fill (type none)))
+    )
+    (symbol "USB_ESD_1_1"
+      (pin passive line (at -11.43 -3.81 0) (length 2.54)
+        (name "D+" (effects
+  (font (size 1.0 1.0))
+))
+        (number "DP" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at -11.43 3.81 0) (length 2.54)
+        (name "D-" (effects
+  (font (size 1.0 1.0))
+))
+        (number "DM" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 11.43 0.0 180) (length 2.54)
+        (name "GND" (effects
+  (font (size 1.0 1.0))
+))
+        (number "GND" (effects
+  (font (size 1.0 1.0))
+))
+      )
+    )
+    (embedded_fonts no)
+  )
+  (symbol "aixs:WS2812"
+    (pin_names (offset 0.5))
+    (exclude_from_sim no) (in_bom yes) (on_board yes)
+    (property "Reference" "D" (at 0 -14.43 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Value" "WS2812-COMPATIBLE TBD" (at 0 14.43 0)
+(effects
+  (font (size 1.27 1.27))
+)
+    )
+    (property "Footprint" "" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (property "Description" "AI Xiangshou review symbol; footprint and production pin mapping TBD" (at 0 0 0)
+(effects
+  (font (size 1.27 1.27))
+  (hide yes)
+)
+    )
+    (symbol "WS2812_0_1"
+      (rectangle (start -15.24 -11.43) (end 15.24 11.43) (stroke (width 0.254) (type default)) (fill (type none)))
+    )
+    (symbol "WS2812_1_1"
+      (pin passive line (at -15.24 -3.81 0) (length 2.54)
+        (name "DIN" (effects
+  (font (size 1.0 1.0))
+))
+        (number "DIN" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at -15.24 3.81 0) (length 2.54)
+        (name "VDD" (effects
+  (font (size 1.0 1.0))
+))
+        (number "VDD" (effects
+  (font (size 1.0 1.0))
+))
+      )
+      (pin passive line (at 15.24 0.0 180) (length 2.54)
+        (name "GND" (effects
+  (font (size 1.0 1.0))
+))
+        (number "GND" (effects
+  (font (size 1.0 1.0))
+))
+      )
+    )
+    (embedded_fonts no)
+  )
+  )
+  (symbol
+    (lib_id "aixs:USB_C")
+    (at 35.56 48.26 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "76788209-db0e-5f1e-b435-7e403c9aeb8b")
+    (property "Reference" "J1" (at 35.56 18.86 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "USB-C 5V + UART" (at 35.56 77.66 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 35.56 48.26 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 35.56 48.26 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 35.56 48.26 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "VBUS" (uuid "23a12b63-615e-586d-adb7-8e1dcdec02a1"))
+    (pin "CC1" (uuid "07290673-e92a-5d23-a85d-543cb8f3472d"))
+    (pin "CC2" (uuid "63ea6506-cf9c-5268-936f-1a42d9a01df0"))
+    (pin "DP" (uuid "443e306e-01f9-50c8-8ebc-0c439aeadcb3"))
+    (pin "DM" (uuid "fa8facbd-3009-5fa6-a5a4-7aa0b62dee2d"))
+    (pin "GND" (uuid "41b38b80-c999-5532-a75e-4319464f836e"))
+    (pin "SHLD" (uuid "1545f34b-72f6-52bb-be23-17910a978c6b"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc"
+          (reference "J1") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "VBUS_RAW" (shape passive) (at 50.8 67.31 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "3977ff14-ff05-5791-a508-84388c2a6d36")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 50.8 67.31 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "USB_CC1" (shape passive) (at 50.8 60.96 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "f3a7ffb3-3927-59d9-b3b5-b5b162177ed4")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 50.8 60.96 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "USB_CC2" (shape passive) (at 50.8 54.61 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "6453060d-1745-569e-acad-c4c4c5b503cf")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 50.8 54.61 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "USB_D+" (shape passive) (at 50.8 48.26 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "7c13001f-9aeb-5568-880e-db58fb01b25c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 50.8 48.26 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "USB_D-" (shape passive) (at 50.8 41.91 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "d42d116a-cc18-5f3a-bd42-27c46b179cbf")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 50.8 41.91 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 50.8 35.56 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "1769441b-c36d-539f-8a62-8228234a5974")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 50.8 35.56 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 50.8 29.21 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "a1e66147-5b18-5fbb-9578-333b9af2dbd7")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 50.8 29.21 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:INPUT_PROTECT")
+    (at 87.63 30.48 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "cf8904d0-b1d2-536f-9906-455332eff5a7")
+    (property "Reference" "F1" (at 87.63 18.86 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "OVERCURRENT LIMIT TBD" (at 87.63 42.1 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 87.63 30.48 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 87.63 30.48 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 87.63 30.48 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "IN" (uuid "9ae48f5b-c80d-5163-86f5-d025b95265d1"))
+    (pin "OUT" (uuid "7126efb6-881e-5c26-bc9e-0f3b8053fde6"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc"
+          (reference "F1") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "VBUS_RAW" (shape passive) (at 71.12 30.48 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "7f7eebae-07d2-55c0-8669-e8f6b905e094")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 71.12 30.48 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "+5V" (shape passive) (at 104.14 30.48 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "5d5f3315-0c22-570c-887c-82783cbe83fa")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 104.14 30.48 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:TVS")
+    (at 82.55 58.42 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "d907aac6-ff12-5b72-8d84-46e46406f8c2")
+    (property "Reference" "D1" (at 82.55 48.07 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "VBUS TVS TBD" (at 82.55 68.77 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 82.55 58.42 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 82.55 58.42 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 82.55 58.42 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "A" (uuid "bcb8e5d8-f0c6-53ae-a46f-82fe63042976"))
+    (pin "K" (uuid "7c483c53-4eef-5727-8c04-295c2bea63fc"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc"
+          (reference "D1") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "+5V" (shape passive) (at 74.93 58.42 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "95bddf36-d6c7-5142-b068-9ab2ee451a03")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 74.93 58.42 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 90.17 58.42 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "c36921b6-de19-5d90-93cb-c5546c7a003e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 90.17 58.42 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:R")
+    (at 59.69 87.63 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "0f570c01-a8c4-5476-bb3b-56a3342b4e25")
+    (property "Reference" "R1" (at 59.69 81.08999999999999 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "5.1k CC Rd" (at 59.69 94.17 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 59.69 87.63 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 59.69 87.63 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 59.69 87.63 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "1" (uuid "03d31647-5fa3-542c-ae7d-0b4c7a450839"))
+    (pin "2" (uuid "65e94ee3-0ebf-5fa0-a0e1-5e0adef9f0e1"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc"
+          (reference "R1") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "USB_CC1" (shape passive) (at 53.34 88.9 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "58949200-7a9d-5804-b251-c1515b5d096f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 53.34 88.9 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 53.34 86.36 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "80999ea7-6f4c-58a7-9951-340a11d46cf9")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 53.34 86.36 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:R")
+    (at 87.63 87.63 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "59c357ba-bdad-5e4b-b154-18d21466a3f4")
+    (property "Reference" "R2" (at 87.63 81.08999999999999 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "5.1k CC Rd" (at 87.63 94.17 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 87.63 87.63 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 87.63 87.63 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 87.63 87.63 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "1" (uuid "265ae5fb-6070-57e8-ad12-bd42b2f74d92"))
+    (pin "2" (uuid "3eb7b350-828e-56a1-add3-4aac9ba44433"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc"
+          (reference "R2") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "USB_CC2" (shape passive) (at 81.28 88.9 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "cfd7de2c-3665-5fb1-b3df-9a5d9cfeed65")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 81.28 88.9 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 81.28 86.36 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "35909ec1-391b-5c86-97ab-89b00179e625")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 81.28 86.36 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:USB_ESD")
+    (at 86.36 119.38 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "a96790e7-232d-5be3-bbb1-a3646063dde6")
+    (property "Reference" "D2" (at 86.36 103.94999999999999 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "USB2.0 ESD TBD" (at 86.36 134.81 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 86.36 119.38 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 86.36 119.38 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 86.36 119.38 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "DP" (uuid "69bb63ff-988f-5f95-91f6-df890533f475"))
+    (pin "DM" (uuid "bacc1f75-721b-5ecf-96d0-7e443917deb3"))
+    (pin "GND" (uuid "cf116c44-2a65-5bb9-b636-62d075661bc0"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc"
+          (reference "D2") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "USB_D+" (shape passive) (at 74.93 123.19 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "b711349c-f71a-5121-af9b-bf215ff684cb")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 74.93 123.19 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "USB_D-" (shape passive) (at 74.93 115.57 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "df83a8d0-a1cc-5c24-a8b5-73be633400a3")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 74.93 115.57 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 97.79 119.38 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "79daa087-3d88-5a9e-a843-5b459dc4f191")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 97.79 119.38 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:DCDC")
+    (at 154.94 36.83 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "9bd0dfef-03c4-55ff-8da8-819a234b0ed7")
+    (property "Reference" "U1" (at 154.94 17.589999999999996 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "5V to 3V3_MCU; 2A TRANSIENT; TBD" (at 154.94 56.07 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 154.94 36.83 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 154.94 36.83 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 154.94 36.83 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "IN" (uuid "584cc5f0-48c4-5ed3-a03c-c447d7c78036"))
+    (pin "GND" (uuid "98ec4e01-9b66-5e60-8e59-cf27ea2cd107"))
+    (pin "OUT" (uuid "b3da9b35-fb89-584c-89ef-7176d626ca51"))
+    (pin "PGND" (uuid "e06cbbe4-a9d7-56c0-b51e-3a2afb871ba9"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc"
+          (reference "U1") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "+5V" (shape passive) (at 134.62 41.91 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "ae7d36db-f6c0-5edc-9890-e4cc861b8eee")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 134.62 41.91 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 134.62 31.75 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "33e701ac-d011-5a00-8a40-a53f10b120f6")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 134.62 31.75 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "3V3_MCU" (shape passive) (at 175.26 41.91 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "ce552c08-eefc-5371-a107-55ad095ef186")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 175.26 41.91 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 175.26 31.75 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "a82b02b6-5979-55ea-8989-ab7fd6f1ccef")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 175.26 31.75 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:DCDC")
+    (at 154.94 85.09 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "905ac359-a163-5492-8650-844ccbf14ad8")
+    (property "Reference" "U2" (at 154.94 65.85 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "5V to RADAR_VCC; >=1A; TBD" (at 154.94 104.33000000000001 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 154.94 85.09 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 154.94 85.09 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 154.94 85.09 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "IN" (uuid "53184bc3-d6cf-510a-860d-cbac6de44429"))
+    (pin "GND" (uuid "4fb195ff-1608-57f3-9c3d-dfae0eba2599"))
+    (pin "OUT" (uuid "9182f32c-d512-51bb-8a3f-d153b58e201d"))
+    (pin "PGND" (uuid "e8b1b8c9-ba2e-5e14-97f0-d4f8dbb256dc"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc"
+          (reference "U2") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "+5V" (shape passive) (at 134.62 90.17 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "dc254cad-7574-58c9-8035-dedf8ce65573")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 134.62 90.17 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 134.62 80.01 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "d14edd22-1f9e-548b-a208-88ead91a3af9")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 134.62 80.01 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "RADAR_VCC" (shape passive) (at 175.26 90.17 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "9585c3cb-f872-5ec8-9d55-ba8bda430755")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 175.26 90.17 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 175.26 80.01 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "ace027fb-a7e9-5805-bd7d-daf88f4455a7")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 175.26 80.01 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:C")
+    (at 118.11 41.91 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "dd4a9dd1-c14f-5e80-aeaf-4b58e7970cdc")
+    (property "Reference" "C1" (at 118.11 34.099999999999994 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "+5V BULK TBD" (at 118.11 49.72 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 118.11 41.91 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 118.11 41.91 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 118.11 41.91 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "1" (uuid "78a5c184-cd48-5293-bca6-54be71e163c0"))
+    (pin "2" (uuid "98b87c46-7013-5082-b7a0-8d5cae923623"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc"
+          (reference "C1") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "+5V" (shape passive) (at 113.03 43.18 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "435d9b2c-ade2-5bfd-a008-73df85e92d4f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 113.03 43.18 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 113.03 40.64 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "b82c8159-9dba-579f-a0b3-25775fb7bad2")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 113.03 40.64 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:C")
+    (at 204.47 27.94 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "18d230b4-d34a-5197-926f-19fca714c0c1")
+    (property "Reference" "C2" (at 204.47 20.130000000000003 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "3V3_MCU BULK TBD" (at 204.47 35.75 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 204.47 27.94 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 204.47 27.94 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 204.47 27.94 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "1" (uuid "fa283070-afac-5b3c-964d-bac5dd738da5"))
+    (pin "2" (uuid "24036a1a-845b-52de-a395-5fa0df9f01ca"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc"
+          (reference "C2") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "3V3_MCU" (shape passive) (at 199.39 29.21 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "242c6176-2cd0-5264-ae18-e545f157c87a")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 199.39 29.21 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 199.39 26.67 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "c3781ac7-2c69-5d7b-9c07-69d922a49750")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 199.39 26.67 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:C")
+    (at 204.47 48.26 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "22e3e418-2247-53b0-8345-60b7fd8add7d")
+    (property "Reference" "C3" (at 204.47 40.449999999999996 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "100nF" (at 204.47 56.07 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 204.47 48.26 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 204.47 48.26 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 204.47 48.26 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "1" (uuid "b0954d7f-94a8-558e-aec9-f3c89ebb48c1"))
+    (pin "2" (uuid "b1e04220-badc-5673-90df-829c4d112e6c"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc"
+          (reference "C3") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "3V3_MCU" (shape passive) (at 199.39 49.53 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "8aa2e180-9b31-5e8d-a0b4-1c0519b0e0ab")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 199.39 49.53 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 199.39 46.99 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "766df988-3de3-515b-a168-5ae3294ab27c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 199.39 46.99 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:C")
+    (at 204.47 77.47 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "8ac21e24-9ba9-568f-98a5-35406281964d")
+    (property "Reference" "C4" (at 204.47 69.66 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "RADAR BULK TBD" (at 204.47 85.28 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 204.47 77.47 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 204.47 77.47 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 204.47 77.47 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "1" (uuid "bf5be5bf-5e5e-5c3e-a799-33f9fa223bdd"))
+    (pin "2" (uuid "17460693-7ace-5e1f-a8d1-f3b217a76a98"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc"
+          (reference "C4") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "RADAR_VCC" (shape passive) (at 199.39 78.74 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "c1e317cc-adb9-5def-b3fc-ea5ac1db9747")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 199.39 78.74 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 199.39 76.2 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "82feb3e0-6f85-5b8d-9c8c-965c75a89fc7")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 199.39 76.2 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:C")
+    (at 204.47 97.79 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "d981420f-e019-50d9-9da7-fb7b8f70400a")
+    (property "Reference" "C5" (at 204.47 89.98 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "100nF" (at 204.47 105.60000000000001 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 204.47 97.79 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 204.47 97.79 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 204.47 97.79 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "1" (uuid "dbbd759b-d4b4-58f5-8e22-aecb5279527d"))
+    (pin "2" (uuid "42727793-daf5-534b-ac0f-c4c5d59b8211"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc"
+          (reference "C5") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "RADAR_VCC" (shape passive) (at 199.39 99.06 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "2d37cc93-3e24-57c1-93f7-e04eb2a3de7e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 199.39 99.06 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 199.39 96.52 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "a1df75a3-70e2-5256-9daa-cbca1794ce88")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 199.39 96.52 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:CH340C")
+    (at 74.93 176.53 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "8d3452de-44b1-5b21-95d1-e8b711ad3926")
+    (property "Reference" "U3" (at 74.93 148.4 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "CH340C; VCC=V3=3V3_MCU" (at 74.93 204.66 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 74.93 176.53 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 74.93 176.53 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 74.93 176.53 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "VCC" (uuid "ef8573ec-b28d-5476-9ca8-d4ad13134393"))
+    (pin "V3" (uuid "9b3be41a-5fc5-55a6-a859-68721923e643"))
+    (pin "GND" (uuid "6a28cfd3-e60b-5d43-ac2f-dceca2568c5f"))
+    (pin "UDP" (uuid "bc3061d0-9e49-5213-9dd2-f1f9a3a5b172"))
+    (pin "UDM" (uuid "1a257e0f-9f3b-56af-8c06-83081cae803c"))
+    (pin "TXD" (uuid "ffc67bf5-36be-59bf-a4d0-b8f04728ce09"))
+    (pin "RXD" (uuid "4cd91dc7-744c-5dbc-a04a-93b901484987"))
+    (pin "DTR" (uuid "4965682a-0137-5764-a3ad-989a4ee2c648"))
+    (pin "RTS" (uuid "3c9d5e83-4361-54f9-9e73-3bd2763b974e"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc"
+          (reference "U3") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "3V3_MCU" (shape passive) (at 55.88 193.04 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "e3259c8a-8101-5586-aac9-7f293b72fb87")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 55.88 193.04 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "3V3_MCU" (shape passive) (at 55.88 184.15 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "64afaff0-5796-5a55-942c-3a4d4d011f95")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 55.88 184.15 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 55.88 176.53 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "5d52659e-ed24-5c14-a513-e51d9716b6e9")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 55.88 176.53 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "USB_D+" (shape passive) (at 55.88 168.91 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "aa549833-d5a5-530d-9ba2-8ee98e794ced")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 55.88 168.91 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "USB_D-" (shape passive) (at 55.88 160.02 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "096071c5-e64e-52fa-9886-530cb2835158")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 55.88 160.02 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "CH340_TX_TO_ESP_RX" (shape passive) (at 93.98 190.5 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "ef9968c3-b99d-5977-92ff-4ca36fdc8532")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 93.98 190.5 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "ESP_TX_TO_CH340_RX" (shape passive) (at 93.98 181.61 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "1c30065a-23dd-506b-ad77-69a21a6c11ff")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 93.98 181.61 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "DTR_N" (shape passive) (at 93.98 171.45 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "0cf547d9-9ffb-5268-8271-6a2bb9967080")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 93.98 171.45 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "RTS_N" (shape passive) (at 93.98 162.56 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "fe6b9b51-177c-5bed-a56c-260d585640ac")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 93.98 162.56 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:C")
+    (at 41.91 217.17 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "5c1c4bc7-2bcc-5626-94bf-4efbaabeeee5")
+    (property "Reference" "C6" (at 41.91 209.35999999999999 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "100nF" (at 41.91 224.98 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 41.91 217.17 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 41.91 217.17 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 41.91 217.17 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "1" (uuid "8735a78b-eded-571d-aeac-58c3a23dbbcf"))
+    (pin "2" (uuid "737df614-ee30-5417-8e54-f8d6ac0f3787"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc"
+          (reference "C6") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "3V3_MCU" (shape passive) (at 36.83 218.44 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "d6c3115d-3327-58cd-8ea7-8295febe2964")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 36.83 218.44 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 36.83 215.9 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "b9e215bb-83a3-5efb-8cb4-e72d43413a48")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 36.83 215.9 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:ESP_AUTO")
+    (at 152.4 170.18 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "6125467a-db71-58ef-a511-dc4a7e6068a9")
+    (property "Reference" "U4" (at 152.4 149.67000000000002 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "ESPRESSIF 2-TRANSISTOR REF; TBD" (at 152.4 190.69 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 152.4 170.18 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 152.4 170.18 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 152.4 170.18 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "DTR" (uuid "639c5e58-3a07-55a4-8146-f2a41495eb2c"))
+    (pin "RTS" (uuid "22f58c21-099f-5c82-b674-ada9eae3fa1a"))
+    (pin "GND" (uuid "a87bbd41-0fa5-566a-8860-17e2ff5bdd2a"))
+    (pin "EN" (uuid "170da7b2-ec52-5759-ae13-e13c70d2b9b6"))
+    (pin "BOOT" (uuid "12275ecc-f97f-5033-9343-e80c025c27a6"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc"
+          (reference "U4") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "DTR_N" (shape passive) (at 132.08 179.07 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "fc19563d-bfc1-5f15-9f3c-d75e6843f7f7")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 132.08 179.07 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "RTS_N" (shape passive) (at 132.08 170.18 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "63648847-4d0c-5c96-897d-59c91b72119b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 132.08 170.18 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 132.08 162.56 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "e739b45c-d33b-5041-a0fb-e70885ef687e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 132.08 162.56 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "ESP_EN" (shape passive) (at 172.72 175.26 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "8341a484-9e84-59ca-8896-becf64ac8b43")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 172.72 175.26 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GPIO0" (shape passive) (at 172.72 165.1 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "eed6c2d6-335d-580b-8d12-c7f37c91cf80")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 172.72 165.1 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:R")
+    (at 124.46 210.82 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "ef47e938-0055-502c-81b0-dbc07a461fe2")
+    (property "Reference" "R3" (at 124.46 204.28 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "10k EN pull-up" (at 124.46 217.35999999999999 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 124.46 210.82 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 124.46 210.82 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 124.46 210.82 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "1" (uuid "99e7f70d-4dc6-513d-9f75-07fd577762a6"))
+    (pin "2" (uuid "94198be8-a02f-5453-a099-d18bf9862d01"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc"
+          (reference "R3") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "3V3_MCU" (shape passive) (at 118.11 212.09 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "e5dbfed4-f282-5556-bd1f-4df9b98b6773")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 118.11 212.09 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "ESP_EN" (shape passive) (at 118.11 209.55 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "b2ea5be4-7a01-59cc-bb09-54b320b08656")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 118.11 209.55 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:C")
+    (at 152.4 210.82 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "365664e8-0586-53b1-b82b-a617162ff9c1")
+    (property "Reference" "C7" (at 152.4 203.01 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "1uF EN" (at 152.4 218.63 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 152.4 210.82 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 152.4 210.82 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 152.4 210.82 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "1" (uuid "b87c3c29-267f-5616-bcd5-3d88f984ef3a"))
+    (pin "2" (uuid "4184fddd-16a8-5c13-be24-6042528279be"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc"
+          (reference "C7") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "ESP_EN" (shape passive) (at 147.32 212.09 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "d4433cba-a1a4-57e0-9d64-65ad9c6abc51")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 147.32 212.09 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 147.32 209.55 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "8abc09c6-a5ab-55a9-9c41-9df2c4918912")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 147.32 209.55 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:SW")
+    (at 181.61 210.82 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "5138b81e-5aa4-5b3f-9f36-77ed23490ae2")
+    (property "Reference" "SW2" (at 181.61 203.01 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "RESET" (at 181.61 218.63 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 181.61 210.82 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 181.61 210.82 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 181.61 210.82 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "1" (uuid "01146166-59be-55b5-969e-19f9dcc6f22b"))
+    (pin "2" (uuid "3f5bf913-f62b-5921-8cb3-36a072d44ae8"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc"
+          (reference "SW2") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "ESP_EN" (shape passive) (at 173.99 212.09 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "0e6f5ca3-b50f-55ff-8979-47f7f19bf391")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 173.99 212.09 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 173.99 209.55 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "66c9baf5-9855-5b07-af00-9dda135fa2ad")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 173.99 209.55 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:R")
+    (at 124.46 234.95 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "d55e9cde-9299-509d-b281-086b38975eb6")
+    (property "Reference" "R4" (at 124.46 228.41 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "10k GPIO0 pull-up" (at 124.46 241.48999999999998 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 124.46 234.95 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 124.46 234.95 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 124.46 234.95 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "1" (uuid "36eef637-8fe0-5b9b-b84f-64e3ac8df41a"))
+    (pin "2" (uuid "5f6f32ae-bfdf-53e4-a87e-ad52b9deaea9"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc"
+          (reference "R4") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "3V3_MCU" (shape passive) (at 118.11 236.22 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "898cbab4-baf9-53d5-b18a-560690543db1")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 118.11 236.22 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GPIO0" (shape passive) (at 118.11 233.68 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "92b95323-33fd-5fa9-bcc6-c0d6483006a0")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 118.11 233.68 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:SW")
+    (at 168.91 234.95 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "63f744a0-628e-5849-972c-8f0ece69d8f9")
+    (property "Reference" "SW1" (at 168.91 227.14 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "BOOT" (at 168.91 242.76 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 168.91 234.95 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 168.91 234.95 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 168.91 234.95 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "1" (uuid "eec805da-e0f0-570d-87f2-1f03b7c51a1f"))
+    (pin "2" (uuid "25a6fe03-dc9b-519f-9984-8586e20c27e1"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc"
+          (reference "SW1") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "GPIO0" (shape passive) (at 161.29 236.22 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "06e26271-6277-5b67-bb84-1c7333787624")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 161.29 236.22 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 161.29 233.68 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "d59478cb-8d79-5e5d-a6f8-57edcb03ee1b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 161.29 233.68 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:ESP32_S3")
+    (at 281.94 129.54 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "3fb3aa92-5590-5194-9f94-2b460827ec39")
+    (property "Reference" "U5" (at 281.94 96.32999999999998 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "ESP32-S3-WROOM; EXACT VARIANT TBD" (at 281.94 162.75 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 281.94 129.54 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 281.94 129.54 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 281.94 129.54 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "3V3" (uuid "3e5c0c0e-e9c5-56e3-8fc0-0af4e007efc0"))
+    (pin "GND" (uuid "4ac23ac9-6bc2-54bc-93d2-8f900a699cd6"))
+    (pin "EN" (uuid "706f918d-78ec-53ab-8de3-71f820c7d7b6"))
+    (pin "IO0" (uuid "25c778f2-4c11-5ff3-96e7-6477cbafe949"))
+    (pin "IO44" (uuid "31294e4a-a4cc-5bfa-8153-7d2bc9742a95"))
+    (pin "IO43" (uuid "4c48a1fe-aebf-5fe3-9026-a0bf29b7fb27"))
+    (pin "IO17" (uuid "5b6f1573-935d-53ce-b967-ac9597e817a0"))
+    (pin "IO18" (uuid "146d3d66-c818-5ad9-9631-af2b72d46849"))
+    (pin "IO48" (uuid "c9c73774-f86a-5df4-aa9e-03dc90e66de3"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc"
+          (reference "U5") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "3V3_MCU" (shape passive) (at 257.81 149.86 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "c0e18c0d-df3a-55b5-905f-78e52ac39b61")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 257.81 149.86 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 257.81 142.24 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "7ed79750-b50b-50f2-8d4f-262a6d4f1957")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 257.81 142.24 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "ESP_EN" (shape passive) (at 257.81 133.35 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "edeb3694-5d88-5646-a37e-0acf57c89a2b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 257.81 133.35 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GPIO0" (shape passive) (at 257.81 125.73 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "95b608d7-a41e-5a5e-b79e-143dd2cea4a1")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 257.81 125.73 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "CH340_TX_TO_ESP_RX" (shape passive) (at 257.81 116.84 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "90547ccb-bcc7-5720-87b5-42d3a965f10b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 257.81 116.84 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "ESP_TX_TO_CH340_RX" (shape passive) (at 257.81 109.22 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "88cc06a5-696b-5af4-beb3-13cbfd8de327")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 257.81 109.22 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "ESP_TX_TO_RADAR_RX" (shape passive) (at 306.07 144.78 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "d3e3a6bb-9982-5c43-9945-93142bf30be7")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 306.07 144.78 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "RADAR_TX_TO_ESP_RX" (shape passive) (at 306.07 129.54 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "58b19263-1623-5cf7-a088-2dafbae52e70")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 306.07 129.54 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GPIO48_RGB" (shape passive) (at 306.07 115.57 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "7bcc8634-d40f-5a95-be3a-57fb49fd501b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 306.07 115.57 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:WS2812")
+    (at 350.52 177.8 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "1be1bdb0-a921-509b-8964-98489acb629b")
+    (property "Reference" "D3" (at 350.52 162.37 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "GPIO48 RGB; 3V3 VIH CHECK TBD" (at 350.52 193.23000000000002 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 350.52 177.8 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 350.52 177.8 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 350.52 177.8 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "DIN" (uuid "ec5f860e-c3aa-5b84-aef5-cc9fd7d355e9"))
+    (pin "VDD" (uuid "3c62032f-8a83-52e2-aaba-6df498435c8e"))
+    (pin "GND" (uuid "bd622ff7-9c4a-56b7-a039-275c1a248af8"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc"
+          (reference "D3") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "GPIO48_RGB" (shape passive) (at 335.28 181.61 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "38f75ea8-68b7-5177-bf9e-6e71e3e5e027")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 335.28 181.61 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "3V3_MCU" (shape passive) (at 335.28 173.99 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "1f286543-c9c7-5396-b39a-6036e6daa68c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 335.28 173.99 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 365.76 177.8 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "1e8a23dd-24f1-5e30-b905-7d458bc01323")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 365.76 177.8 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:C")
+    (at 350.52 210.82 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "82a07b94-693d-58a2-a1fe-366c0b9a9d97")
+    (property "Reference" "C8" (at 350.52 203.01 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "100nF" (at 350.52 218.63 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 350.52 210.82 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 350.52 210.82 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 350.52 210.82 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "1" (uuid "deab76f5-d9f5-5050-beb6-23c15dd463bb"))
+    (pin "2" (uuid "6eb8c6dd-1ec1-5e87-b105-d2a10139215c"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc"
+          (reference "C8") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "3V3_MCU" (shape passive) (at 345.44 212.09 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "e45a0eef-a1ca-5c40-a0dd-f9e26e025168")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 345.44 212.09 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 345.44 209.55 180)
+    (effects
+  (font (size 1.0 1.0))
+  (justify right)
+)
+    (uuid "0645ddff-8ebb-500f-a8c6-85ca754df6f1")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 345.44 209.55 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (symbol
+    (lib_id "aixs:DEBUG")
+    (at 355.6 64.77 0)
+    (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "986c22d5-1c40-5dbe-b2bb-b41cda872482")
+    (property "Reference" "J2" (at 355.6 34.099999999999994 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Value" "TEST POINTS" (at 355.6 95.44 0)
+(effects
+  (font (size 1.1 1.1))
+)
+    )
+    (property "Footprint" "" (at 355.6 64.77 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Datasheet" "TBD" (at 355.6 64.77 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "Description" "Design review draft; not production released" (at 355.6 64.77 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (pin "5V" (uuid "b0ed8be3-b3f8-53ad-bc5a-62f2f35954da"))
+    (pin "3V3" (uuid "dbd0357e-d0e6-5f53-8229-fd71b10ac73b"))
+    (pin "RVCC" (uuid "50a23dbf-17dd-5e5d-bdb4-591ae3e689f4"))
+    (pin "GND" (uuid "40541212-790c-54c1-a13c-f9bd04f29a72"))
+    (pin "TX" (uuid "38e102c7-ee7a-5e57-bf5f-c0ca01f27696"))
+    (pin "RX" (uuid "49b6f981-7f55-56b0-96e2-4d92dfcbad27"))
+    (pin "EN" (uuid "efb7ab2b-c7ed-51a5-bfc0-a6505fd415e3"))
+    (pin "BOOT" (uuid "d67503f9-ad99-5af7-917b-7c03eae2a3dd"))
+    (instances
+      (project "ai-xiangshou-fall"
+        (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc"
+          (reference "J2") (unit 1)
+        )
+      )
+    )
+  )
+  (global_label "+5V" (shape passive) (at 370.84 85.09 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "a75e8736-19e7-52eb-a030-ae4ceeab1a09")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 370.84 85.09 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "3V3_MCU" (shape passive) (at 370.84 80.01 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "ec3a772a-0b32-5a9b-ba60-36c6c033dc7c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 370.84 80.01 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "RADAR_VCC" (shape passive) (at 370.84 73.66 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "eb867e01-cdac-5d79-8e14-834a3ce94079")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 370.84 73.66 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GND" (shape passive) (at 370.84 67.31 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "1374e635-9f9b-5498-9fb9-bbaf4695bee7")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 370.84 67.31 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "ESP_TX_TO_CH340_RX" (shape passive) (at 370.84 62.23 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "bfe026b8-8d9c-52e6-a3ac-d0cf697022e5")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 370.84 62.23 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "CH340_TX_TO_ESP_RX" (shape passive) (at 370.84 55.88 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "7d3f98d6-ece7-5d50-8030-b3bb174bca30")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 370.84 55.88 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "ESP_EN" (shape passive) (at 370.84 49.53 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "d4abd624-e3e2-5fab-841b-aab11137a7f9")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 370.84 49.53 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (global_label "GPIO0" (shape passive) (at 370.84 44.45 0)
+    (effects
+  (font (size 1.0 1.0))
+  (justify left)
+)
+    (uuid "ae5b8b7b-c287-58e2-a82e-1b9b4ab4219b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 370.84 44.45 0) (effects
+  (font (size 1.0 1.0))
+  (hide yes)
+))
+  )
+  (text "COMMON PAGE - USB-C POWER / ESP32-S3 / CH340C UART0 / BOOT & RESET" (at 25 15 0) (effects
+  (font (size 2.0 2.0))
+  (justify left top)
+) (uuid "2bd131f5-fa28-5005-bcde-4a4a82fb9d3d"))
+  (text "DESIGN REVIEW ONLY - NOT A PRODUCTION-READY SCHEMATIC" (at 25 21 0) (effects
+  (font (size 1.6 1.6))
+  (justify left top)
+) (uuid "a5a5d191-682c-5485-bd7f-d5d62632389b"))
+  (text "USB-C source design target: 5 V / 3 A. Verify concurrent MCU and radar peaks, peak duration, thermal and adapter budget." (at 25 250 0) (effects
+  (font (size 1.25 1.25))
+  (justify left top)
+) (uuid "5934d777-b2c7-5d82-8c46-de0f989c3df6"))
+  (text "U1: 3V3_MCU transient capability >=2 A. Controller, inductor, compensation and all power passives TBD after load/thermal calculation." (at 115 61 0) (effects
+  (font (size 1.15 1.15))
+  (justify left top)
+) (uuid "91b0d886-8c8d-505c-88d8-eb333de872bd"))
+  (text "U2: independent radar rail. LD6002 = 3.1-3.5 V, >=1 A, module-end ripple <=50 mV, DCDC >=2 MHz; fall radar VCC TBD." (at 115 111 0) (effects
+  (font (size 1.15 1.15))
+  (justify left top)
+) (uuid "78f014c6-652c-5f06-9581-2e4d66f09975"))
+  (text "CH340C uses 3.3 V supply: VCC and V3 tied to 3V3_MCU. UART logic remains 3.3 V; no 5 V UART assumption." (at 25 143 0) (effects
+  (font (size 1.2 1.2))
+  (justify left top)
+) (uuid "ab8ae4da-5f19-5661-8abf-28fd05aef5c7"))
+  (text "U4 represents the Espressif two-transistor auto-download reference circuit. DTR#/RTS# active low; both asserted together must not hold ESP in reset. Transistor and resistor implementation TBD." (at 115 147 0) (effects
+  (font (size 1.1 1.1))
+  (justify left top)
+) (uuid "034eec7e-4cc8-59df-88c9-90d289d4b2ab"))
+  (text "UART0: GPIO44 RX <- CH340C TXD; GPIO43 TX -> CH340C RXD. Radar UART: GPIO18 RX <- radar TX0; GPIO17 TX -> radar RX0." (at 25 258 0) (effects
+  (font (size 1.15 1.15))
+  (justify left top)
+) (uuid "3c76d7e6-e712-5811-ac50-f9e35db36451"))
+  (text "GPIO48 drives one WS2812-compatible RGB LED. Exact LED, 3.3 V VIH and supply suitability TBD; do not substitute a 5 V-only part without level review." (at 25 266 0) (effects
+  (font (size 1.1 1.1))
+  (justify left top)
+) (uuid "5c947eed-b401-54fb-bebd-ec77a3d6a11d"))
+  (text "Layout notes only: ESP32 antenna keep-out; 60 GHz radar antenna direction and enclosure; short radar decoupling loop. No PCB layout in this deliverable." (at 25 274 0) (effects
+  (font (size 1.2 1.2))
+  (justify left top)
+) (uuid "b6d24821-3b17-5880-9e07-7db4aa76992f"))
+  (text "This USB-C / CH340C port is firmware download + UART0 log. It is not the radar CP2102 debug data port." (at 25 280 0) (effects
+  (font (size 1.2 1.2))
+  (justify left top)
+) (uuid "bd38e68d-f4f5-57d1-938f-f3faf621f3f0"))
+  (sheet
+    (at 315 135) (size 70 22) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (stroke (width 0.254) (type solid)) (fill (color 0 0 0 0.0))
+    (uuid "164ea1a6-035d-5e68-a549-e5c582b93d17")
+    (property "Sheetname" "FALL RADAR VARIANT" (at 315 133 0) (effects
+  (font (size 1.5 1.5))
+  (justify left bottom)
+))
+    (property "Sheetfile" "fall-radar.kicad_sch" (at 315 158 0) (effects
+  (font (size 1.2 1.2))
+  (justify left top)
+))
+    (instances (project "ai-xiangshou-fall" (path "/215b077c-05cb-5c80-9b31-8c4c89eab7fc" (page "2"))))
+  )
+  (sheet_instances (path "/" (page "1")))
+  (embedded_fonts no)
+)

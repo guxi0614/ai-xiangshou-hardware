@@ -1,0 +1,10 @@
+证据类型：LCSC 产品页与检索结果核对（非原始 PDF）
+来源：https://www.lcsc.com/product-detail/C77100.html
+获取日期：2026-11-10
+制造商：muRata
+MPN：GRM32DR71E106KA12L
+LCSC：C77100
+
+可追溯产品资料列出：10 µF、25 V、X7R、1210 陶瓷电容。
+交叉核对：Murata PIM 型号页 https://pim.murata.com/en-us/pim/details/?partNum=GRM32DR71E106KA12L 的公开检索信息列出宽度 2.5 mm、X7R；Digi-Key/Mouser 公开产品信息同样列出 10 µF ±10%、25 V、X7R、1210。
+限制：本文件只支持型号、封装和介质，不支持声称已完成 DC Bias 有效值测量；输入电容有效值须继续按制造商特性或可追溯设计记录复核。
