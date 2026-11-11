@@ -203,6 +203,17 @@ class SchematicDeliverableTests(unittest.TestCase):
         for token in ("J2-8↔J2-4=BOOT", "J2-7↔J2-4=RESET", "J2-4=公共GND", "拆壳"):
             self.assertIn(token, schematic)
 
+    def test_schematic_suite_has_no_task_ledger_dependency(self):
+        source = Path(__file__).read_text(encoding="utf-8")
+        forbidden = (
+            "." + "superpowers",
+            "drax-" + "storm-impulse",
+            "task-2-" + "report.md",
+        )
+        for token in forbidden:
+            with self.subTest(forbidden_reference=token):
+                self.assertNotIn(token, source)
+
     def test_heart_sw3_footprint_pad_counts_match_documents(self):
         footprint_path = Path(
             "D:/Dev/Tools/KiCad/10.0/share/kicad/footprints/Button_Switch_SMD.pretty/"
@@ -217,10 +228,8 @@ class SchematicDeliverableTests(unittest.TestCase):
         actual["NPTH"] = sum(not number and kind == "np_thru_hole" for number, kind in pads)
         self.assertEqual({"1": 2, "2": 1, "MP": 2, "NPTH": 2}, actual)
 
-        report = ROOT.parent / ".superpowers" / "sdd" / "drax-storm-impulse" / "task-2-report.md"
         documents = {
             "hardware-design.md": (ROOT / "hardware-design.md").read_text(encoding="utf-8"),
-            "task-2-report.md": report.read_text(encoding="utf-8"),
         }
         for name, text in documents.items():
             with self.subTest(document=name):
