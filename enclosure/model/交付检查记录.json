@@ -1,0 +1,13 @@
+{
+  "reference_fidelity": {"status":"pass","evidence":"重新查看用户参考图与STEP装配复核.png、最终装配预览.png；78×78圆角方形、微鼓暖白前盖、细接缝、灰色后盖、底部USB-C与椭圆键、背部支架均已核对。品牌浅浮雕0.05mm，量产建议移印。"},
+  "connections": {"status":"pass","evidence":"四角前后盖固定柱与孔位、PCBA四柱支撑、背部燕尾滑槽、支架铰链和两档锁止孔均来自同一参数化CAD并检查装配位置。"},
+  "geometry": {"status":"pass","evidence":"9个导出STL均为有限坐标、封闭网格；最终静态零件对干涉体积均为0。"},
+  "assembly_paths": {"status":"pass","evidence":"前盖Z向40至0mm、PCBA Z向30至0mm、后盖Y向30至0mm、两销X向70至0mm的离散采样路径均无碰撞；并非连续运动证明。"},
+  "motion": {"status":"pass","evidence":"锁止销拔出后，0°至10°每1°采样，运动组件与墙板、铰链销无碰撞；10°锁止位置无干涉。"},
+  "STEP": {"status":"pass","evidence":"重新导入有效，18个实体，完整装配包围尺寸78×78×32.05mm。"},
+  "GLB": {"status":"pass","evidence":"GLTFLoader实际加载成功；9个命名网格节点、9个网格、9个材质、每网格1个primitive；米制，Y轴向上，完整装配尺寸0.078×0.078×0.03205m。"},
+  "3MF": {"status":"pass","evidence":"ZIP/XML、9个对象与构建引用、millimeter单位、非空网格均通过；Trimesh重新读取9个几何对象，尺寸78×78×32.05mm。"},
+  "preview": {"status":"pass","evidence":"浏览器无错误；各方向视角、爆炸视图、七步装配、拔销—转动—锁止的0°/10°交互已操作验证。"},
+  "slicer_and_print": {"status":"unverified","evidence":"未运行目标切片器、未生成G-code、未试打；目标切片器兼容性和实际装配间隙仍需实物验证。"},
+  "radar_and_material": {"status":"unverified","evidence":"60GHz透波、材料、阻燃、强度、耐老化、按键手感、USB插头包络和螺钉规格未做物理测试。"}
+}

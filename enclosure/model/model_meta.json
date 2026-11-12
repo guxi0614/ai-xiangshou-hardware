@@ -1,0 +1,69 @@
+{
+  "parameters": {
+    "width": 78.0,
+    "height": 78.0,
+    "depth": 22.0,
+    "front_wall": 1.5,
+    "rear_wall": 2.0,
+    "seam": 0.25,
+    "slide_clearance_per_side": 0.2,
+    "pin_clearance_diametral": 0.3,
+    "pcba": [
+      54.0,
+      54.0,
+      1.6
+    ],
+    "pcba_bottom_z": 5.6,
+    "usb_opening": [
+      10.0,
+      4.0
+    ],
+    "button_opening": [
+      11.0,
+      4.8
+    ]
+  },
+  "parts": [
+    "前盖",
+    "PCBA",
+    "后盖",
+    "功能键",
+    "壁挂墙板",
+    "转动托架",
+    "铰链销",
+    "锁止销",
+    "状态灯标识"
+  ],
+  "hinge_pivot_mm": [
+    0,
+    -25.0,
+    -5.0
+  ],
+  "lock0_mm": [
+    0,
+    -5.0,
+    -6.0
+  ],
+  "lock10_mm": [
+    0,
+    -5.130196762088911,
+    -2.5118441996736016
+  ],
+  "tilt_axis": "X",
+  "tilt_angle_deg": 10,
+  "print_parts": [
+    "前盖",
+    "PCBA",
+    "后盖",
+    "功能键",
+    "壁挂墙板",
+    "转动托架",
+    "铰链销",
+    "锁止销"
+  ],
+  "notes": [
+    "GLB长度单位由导出检查确认",
+    "3MF为单色完整装配，未做打印摆盘",
+    "PCBA和接口尺寸为外观结构占位，须按实物更新"
+  ]
+}

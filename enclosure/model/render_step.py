@@ -1,0 +1,25 @@
+from pathlib import Path
+import cadquery as cq
+import vtk
+OUT=Path('/mnt/agents/output/model')
+shape=cq.importers.importStep(str(OUT/'AI相守.step')).val()
+vs,ts=shape.tessellate(0.08,0.12)
+pts=vtk.vtkPoints()
+for v in vs: pts.InsertNextPoint(v.x,v.y,v.z)
+polys=vtk.vtkCellArray()
+for a,b,c in ts:
+    tri=vtk.vtkTriangle();tri.GetPointIds().SetId(0,a);tri.GetPointIds().SetId(1,b);tri.GetPointIds().SetId(2,c);polys.InsertNextCell(tri)
+poly=vtk.vtkPolyData();poly.SetPoints(pts);poly.SetPolys(polys)
+norm=vtk.vtkPolyDataNormals();norm.SetInputData(poly);norm.SetFeatureAngle(45);norm.SplittingOn();norm.Update()
+mapper=vtk.vtkPolyDataMapper();mapper.SetInputConnection(norm.GetOutputPort())
+actor=vtk.vtkActor();actor.SetMapper(mapper);actor.GetProperty().SetColor(0.88,0.86,0.81);actor.GetProperty().SetRoughness(0.55)
+ren=vtk.vtkRenderer();ren.AddActor(actor);ren.SetBackground(0.93,0.92,0.89);ren.SetBackground2(0.72,0.75,0.78);ren.GradientBackgroundOn()
+win=vtk.vtkRenderWindow();win.SetOffScreenRendering(1);win.AddRenderer(ren);win.SetSize(1200,1000);win.SetMultiSamples(8)
+cam=ren.GetActiveCamera();cam.SetPosition(125,95,165);cam.SetFocalPoint(0,0,4);cam.SetViewUp(0,1,0);cam.SetViewAngle(32)
+ren.ResetCameraClippingRange()
+light=vtk.vtkLight();light.SetPosition(80,150,180);light.SetFocalPoint(0,0,0);light.SetIntensity(1.1);ren.AddLight(light)
+light2=vtk.vtkLight();light2.SetPosition(-120,20,60);light2.SetFocalPoint(0,0,0);light2.SetIntensity(0.65);ren.AddLight(light2)
+win.Render()
+w=vtk.vtkWindowToImageFilter();w.SetInput(win);w.SetScale(1);w.SetInputBufferTypeToRGB();w.ReadFrontBufferOff();w.Update()
+png=vtk.vtkPNGWriter();png.SetFileName(str(OUT/'STEP装配复核.png'));png.SetInputConnection(w.GetOutputPort());png.Write()
+print(OUT/'STEP装配复核.png')
