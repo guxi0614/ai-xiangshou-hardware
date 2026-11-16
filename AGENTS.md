@@ -51,7 +51,11 @@ python "$ROOT/tools/generate_schematics.py" heart
 python "$ROOT/tools/package_review.py" heart
 python "$ROOT/tools/test_schematics.py"
 python "$ROOT/tools/test_pcb.py"
+python "$ROOT/tools/generate_3d_models.py"
+python "$ROOT/tools/render_board_images.py"
 ```
+
+`generate_3d_models.py` 生成 U1/U2/D3 缺失库 STEP 的项目简化表征模型（仅渲染用，非原厂 CAD）；`render_board_images.py` 依赖 `D:/Dev/Cache/venvs/cadk`（Pillow）与 headless Chrome，2D SVG 为临时中间产物不入库。
 
 `heart`、`fall`、`all` 是生成器/打包脚本的 SKU 参数。未明确要求另一 SKU 时使用 `heart`，禁止用 `all` 顺手重建无关工程。
 

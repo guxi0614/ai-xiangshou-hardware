@@ -146,10 +146,10 @@ LD6002 模组端另放 C101 = 100 nF 与 C102 = 22 µF。U2 输出端和模组�
 
 ### 4.4 独立用户键 GPIO4
 
-- SW3 采用 Alps Alpine **SKRTLAE010** 侧按开关，封装固定为 `Button_Switch_SMD:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010`。标准封装实际为 Pin1×2、Pin2×1、MP×2、NPTH×2；原理图只连接 Pin1/Pin2，MP/NPTH 不凭空接地。
+- SW3 采用 Omron **B3U-3000P** 侧按开关（2026-11-16 用户批准由 Alps SKRTLAE010 换料，关闭 TBD-018 孔铜冲突），封装固定为 `Button_Switch_SMD:SW_SPST_B3U-3000P`，板内 `(47.0,65.6)`、180°，按压面朝板底。封装仅 Pin1/Pin2 两个 SMD 焊盘，无 NPTH、无 MP；Pin1=`USER_BTN_SW`、Pin2=GND。
 - `3V3_MCU → R14=10 kΩ（RC0603FR-0710KL）→ USER_BTN_GPIO4`；该节点连接 U5 Pad4/GPIO4、C10=100 nF（GRM188R71E104KA01D）到 GND，并经 R15=1 kΩ（RC0603FR-071KL）到 `USER_BTN_SW`/SW3-1；SW3-2 接 GND。
-- 释放时 GPIO4 约为 3.3 V；按下稳态约 `3.3×1/(10+1)=0.30 V`，低于 `0.25×VDD≈0.825 V`。释放充电时间常数约 `R14×C10=1 ms`；Alps 资料给出 ON/OFF bounce 均最大 10 ms，固件侧 30 ms 稳定电平消抖由独立固件任务实现与验证，本轮不修改固件。
-- 官方资料只证明器件标称规格与封装选择，不证明按压柱、预压、有效行程、装配公差或外壳机械匹配；这些继续归 TBD-016，未关闭。
+- 释放时 GPIO4 约为 3.3 V；按下稳态约 `3.3×1/(10+1)=0.30 V`，低于 `0.25×VDD≈0.825 V`。释放充电时间常数约 `R14×C10=1 ms`；Omron 资料给出 bounce 最大 5 ms。独立固件任务已实现 30 ms 稳定电平消抖、短按日志与 5 秒长按互斥，8 个 env 编译通过；真实按键时序与清配网操作仍待样机验证。
+- B3U 高度约 1.2 mm（SKRTLAE010 为 3.3 mm），外壳按压柱/预压/有效行程必须重新结构 CAD；官方资料只证明器件标称规格与封装选择，不证明按压柱、预压、有效行程、装配公差或外壳机械匹配；这些继续归 TBD-016，未关闭。采购冻结归 TBD-019。
 
 ## 5. USB-C、保护与状态灯
 
@@ -164,7 +164,7 @@ LD6002 模组端另放 C101 = 100 nF 与 C102 = 22 µF。U2 输出端和模组�
 
 ## 6. 固件联调约束
 
-当前项目固件在 `nianan-s3-tcp.ino` 固定 `UART_BAUD=115200`、`SERIAL_8N1`、GPIO17 TX/GPIO18 RX。海凌科 V1.1（2024-12）写默认 115200，V1.0（2023-09）与在线产品页写默认 1382400，属于官方资料版本差异；不能用监控串口的 115200 代替实际雷达通信证据。本设计只固定 UART 电气连接，实际采购件的固件版本、波特率或配置方式必须由查询、配置或通信记录关闭 TBD-014，不在本轮修改固件。
+当前项目固件在 `nianan-s3-tcp.ino` 固定 `UART_BAUD=115200`、`SERIAL_8N1`、GPIO17 TX/GPIO18 RX。海凌科 V1.1（2024-12）写默认 115200，V1.0（2023-09）与在线产品页写默认 1382400，属于官方资料版本差异；不能用监控串口的 115200 代替实际雷达通信证据。本设计只固定 UART 电气连接，实际采购件的固件版本、波特率或配置方式必须由查询、配置或通信记录关闭 TBD-014；本轮独立用户键固件整改不擅自调整雷达波特率。
 
 ## 7. 工程原型 PCB 与投板门槛
 
@@ -172,14 +172,14 @@ LD6002 模组端另放 C101 = 100 nF 与 C102 = 22 µF。U2 输出端和模组�
 2. 工程原型按四层、1.6 mm、1 oz 铜厚设计。USB 位于底部，LD6002 位于上半部并朝向正面透射面板，ESP32 天线朝右侧板边；模组投影区设置全层铜/走线禁区，是否需 FR4 镂空待实物与结构复核。
 3. U1/U2 同时峰值、热、启动、短路、有效电容和纹波的设计预算已完成并记录于第 3.3 节及 `sources.json/power_budget`；这些只关闭设计计算，不替代模组脚纹波、热、短路和自动下载的 PCB/样机验证。
 4. F1/D1/RGB、自动下载器件、全部无源件以及 M1/J2/TP 原型接口均有真实封装；ESP32 与 LD6002 的实际采购版本、插座高度、固定和结构仍不得以候选值替代。
-5. 既有原型 PCB 的填铜、DRC、布局和网表复核记录见 `verification-report.md`，但那是本次独立按键整改前的旧基线。本任务只更新原理图与原理图评审包，旧 `.kicad_pcb` 尚未加入 SW3/R14/R15/C10，PCB 同步、DRC 与 parity 留待 Task4；不得把旧 PCB 误称为已与当前原理图同步。TBD-001/012/016/017 未关闭以及 TBD-014 联调未完成时，不得将工程原型作为投板、采购冻结或生产放行依据。
+5. 本次独立按键整改已同步原理图、局部 PCB、BOM/CPL、3D 和评审包；2026-11-16 经用户批准 SW3 换料 B3U-3000P 后，原 SKRTLAE010 的两条孔铜 DRC error 消失，正式 DRC 0 error/0 未连接/0 原理图一致性项，剩 U5/SW3 两条 `lib_footprint_mismatch` 警告（SW3 几何与库副本同一性已独立核验，见验证报告 §4）。U1/U2/D3 的 KiCad 库缺失 STEP 以项目简化表征模型补齐（`tools/generate_3d_models.py`、`heart-monitor/3dmodels/`，仅渲染用）。TBD-001/012/016/017/019 未关闭以及 TBD-014 联调未完成时，不得将工程原型作为投板、采购冻结或生产放行依据。
 
 ## 8. 资料依据
 
 - 项目固件：`firmware/nianan-s3-tcp/README.md`、`platformio.ini`。
 - 海凌科 HLK-LD6002 产品页：https://www.hlktech.com/Goods-337.html 。
 - 海凌科 HLK-LD6002 V1.1（2024-12）与 V1.0（2023-09）规格书原文、产品页快照、SHA-256 和适用边界：`evidence/heart/sources.json` 及同目录文件；原始 URL 逐项记录在清单中。
-- Alps Alpine SKRTLAE010 产品页与 KRT-701（201707）规格书、Yageo RC0603FR-071KL 精确料号规格页/搜索页：同见 `evidence/heart/sources.json`，含原始文件、SHA-256 与机械/供货限制。
+- Alps Alpine SKRTLAE010 产品页与 KRT-701（201707）规格书（换料前历史依据）、Omron B3U 官方 datasheet（en-b3u.pdf，2026-11-16 归档）、Yageo RC0603FR-071KL 精确料号规格页/搜索页：同见 `evidence/heart/sources.json`，含原始文件、SHA-256 与机械/供货限制。
 - Espressif ESP32-S3 原理图检查：https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/schematic-checklist.html 。
 - Espressif 自动下载：https://docs.espressif.com/projects/esptool/en/latest/esp32s3/advanced-topics/boot-mode-selection.html 。
 - ESP32-S3-DevKitC-1 官方原理图：https://dl.espressif.com/dl/schematics/SCH_ESP32-S3-DevKitC-1_V1.1_20221130.pdf 。

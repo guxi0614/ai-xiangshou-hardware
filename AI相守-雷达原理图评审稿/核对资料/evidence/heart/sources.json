@@ -254,6 +254,18 @@
       "limitations": "文档标记For reference；外形/触点细节仍引用装配图，不替代正式供货规格、采购实物、封装审查、样机或外壳机械验证"
     },
     {
+      "id": "omron-b3u-datasheet",
+      "publisher": "Omron Corporation",
+      "model": "B3U-3000P",
+      "version": "en-b3u.pdf 官方在线版",
+      "url": "https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3u.pdf",
+      "retrieved": "2026-11-16",
+      "sha256": "271b3d35eb58fac7449cb36bbe6a78b36439baa29281e74da83bede2b7ba8b01",
+      "file": "en-b3u.pdf",
+      "supports": "B3U-3000P 侧按 SPST-NO、无地端/无定位柱；3–12VDC 额定、1.59±0.49N、预行程0.2+0.2/-0.1mm、bounce≤5ms、焊盘1.7/0.9；2026-11-16 用户批准换料替代 SKRTLAE010 关闭 TBD-018",
+      "limitations": "不证明采购库存/生命周期/包装冻结；高度约1.2mm 不同于 SKRTLAE010 的 3.3mm，外壳按压柱/预压/行程须结构复审（TBD-016）；真实按键时序仍待样机验证"
+    },
+    {
       "id": "yageo-user-button-1k-spec",
       "publisher": "YAGEO",
       "model": "RC0603FR-071KL",

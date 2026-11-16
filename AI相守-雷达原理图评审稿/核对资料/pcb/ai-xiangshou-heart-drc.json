@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/drc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-11-11T12:54:09",
+    "date": "2026-11-16T15:32:20",
     "ignored_checks": [
         {
             "description": "Footprint has no courtyard defined",
@@ -44,6 +44,21 @@
                         "y": 34.0
                     },
                     "uuid": "a717499f-0557-497b-b618-793471fb8587"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'SW_SPST_B3U-3000P' 与库 'Button_Switch_SMD' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 SW3",
+                    "pos": {
+                        "x": 47.0,
+                        "y": 65.6
+                    },
+                    "uuid": "61a7894f-af75-4b3f-abdc-879fcd665f27"
                 }
             ],
             "severity": "warning",

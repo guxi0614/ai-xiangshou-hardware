@@ -186,7 +186,7 @@ class SchematicDeliverableTests(unittest.TestCase):
             "R14": ("10k 1%", "RC0603FR-0710KL", "Resistor_SMD:R_0603_1608Metric"),
             "C10": ("100nF/25V X7R", "GRM188R71E104KA01D", "Capacitor_SMD:C_0603_1608Metric"),
             "R15": ("1k 1%", "RC0603FR-071KL", "Resistor_SMD:R_0603_1608Metric"),
-            "SW3": ("SKRTLAE010", "SKRTLAE010", "Button_Switch_SMD:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010"),
+            "SW3": ("B3U-3000P", "B3U-3000P", "Button_Switch_SMD:SW_SPST_B3U-3000P"),
         }
         for reference, (value, mpn, footprint) in expected_parts.items():
             with self.subTest(reference=reference):
@@ -217,7 +217,7 @@ class SchematicDeliverableTests(unittest.TestCase):
     def test_heart_sw3_footprint_pad_counts_match_documents(self):
         footprint_path = Path(
             "D:/Dev/Tools/KiCad/10.0/share/kicad/footprints/Button_Switch_SMD.pretty/"
-            "SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010.kicad_mod"
+            "SW_SPST_B3U-3000P.kicad_mod"
         )
         footprint = footprint_path.read_text(encoding="utf-8")
         pads = re.findall(r'^\s*\(pad\s+"([^"]*)"\s+(\S+)', footprint, re.MULTILINE)
@@ -226,14 +226,14 @@ class SchematicDeliverableTests(unittest.TestCase):
             for name in ("1", "2", "MP")
         }
         actual["NPTH"] = sum(not number and kind == "np_thru_hole" for number, kind in pads)
-        self.assertEqual({"1": 2, "2": 1, "MP": 2, "NPTH": 2}, actual)
+        self.assertEqual({"1": 1, "2": 1, "MP": 0, "NPTH": 0}, actual)
 
         documents = {
             "hardware-design.md": (ROOT / "hardware-design.md").read_text(encoding="utf-8"),
         }
         for name, text in documents.items():
             with self.subTest(document=name):
-                self.assertIn("Pin1×2、Pin2×1、MP×2、NPTH×2", text)
+                self.assertIn("Pin1/Pin2 两个 SMD 焊盘，无 NPTH、无 MP", text)
                 self.assertNotIn("Pin1/Pin2 各有重复焊盘", text)
                 self.assertNotIn("重复 Pin1/Pin2", text)
 
@@ -299,8 +299,14 @@ class SchematicDeliverableTests(unittest.TestCase):
         for name in ("ai-xiangshou-heart.svg", "ai-xiangshou-heart-LD6002 HEART VARIANT.svg"):
             pairs.append((ROOT / "review" / "svg" / "heart" / name, package / "SVG矢量图" / "heart" / name))
         pairs.append((HEART / "ai-xiangshou-heart.kicad_pcb", package / "heart-monitor" / "ai-xiangshou-heart.kicad_pcb"))
-        for name in ("ai-xiangshou-heart-drc.json", "ai-xiangshou-heart-drc.rpt", "ai-xiangshou-heart-layout.png", "ai-xiangshou-heart-routed.png"):
+        for name in ("ai-xiangshou-heart-drc.json", "ai-xiangshou-heart-drc.rpt", "ai-xiangshou-heart-layout.png", "ai-xiangshou-heart-routed.png", "ai-xiangshou-heart-bom.csv", "ai-xiangshou-heart-cpl.csv", "ai-xiangshou-heart-3d-top.png", "ai-xiangshou-heart-3d-front.png", "ai-xiangshou-heart-3d-interface.png", "ai-xiangshou-heart-3d-before-top.png", "ai-xiangshou-heart-3d-before-front.png"):
             pairs.append((ROOT / "review" / "pcb" / name, package / "核对资料" / "pcb" / name))
+        for src_name, pkg_name in (
+            ("hardware-design.md", "硬件设计稿.md"),
+            ("tbd-register.md", "待确认项.md"),
+            ("verification-report.md", "验证报告.md"),
+        ):
+            pairs.append((ROOT / src_name, package / pkg_name))
         evidence_dir = ROOT / "evidence" / "heart"
         for source in evidence_dir.rglob("*"):
             if source.is_file():
@@ -376,7 +382,7 @@ class SchematicDeliverableTests(unittest.TestCase):
         pending = (ROOT / "tbd-register.md").read_text(encoding="utf-8")
         self.assertIn("PCB布局：允许（仅工程原型）", pending)
         open_blockers = set(re.findall(r'^\| (TBD-\d+) \| 阻塞 \| 未关闭 \|', pending, re.MULTILINE))
-        self.assertEqual({"TBD-001", "TBD-012", "TBD-016", "TBD-017"}, open_blockers)
+        self.assertEqual({"TBD-001", "TBD-012", "TBD-016", "TBD-017", "TBD-019"}, open_blockers)
         self.assertRegex(pending, r'\| TBD-014 \| 联调 \| 未关闭 \|')
         self.assertIn("不等于投板或量产放行", pending)
 
@@ -467,9 +473,9 @@ class SchematicDeliverableTests(unittest.TestCase):
                 self.assertEqual("L8050QLT1G", self.property_value(block, "MPN"))
                 self.assertEqual("Package_TO_SOT_SMD:SOT-23", self.property_value(block, "Footprint"))
         _, sw3 = self.component(text, "SW3")
-        self.assertEqual("SKRTLAE010", self.property_value(sw3, "MPN"))
+        self.assertEqual("B3U-3000P", self.property_value(sw3, "MPN"))
         self.assertEqual(
-            "Button_Switch_SMD:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010",
+            "Button_Switch_SMD:SW_SPST_B3U-3000P",
             self.property_value(sw3, "Footprint"),
         )
         for reference in ("SW1", "SW2"):
@@ -565,7 +571,7 @@ class SchematicDeliverableTests(unittest.TestCase):
         pending = (ROOT / "tbd-register.md").read_text(encoding="utf-8")
         self.assertIn("剩余 PCB 前阻塞输入（一次性汇总）", pending)
         actual = set(re.findall(r'^\| (TBD-\d+) \| 阻塞 \| 未关闭 \|', pending, re.MULTILINE))
-        self.assertEqual({"TBD-001", "TBD-012", "TBD-016", "TBD-017"}, actual)
+        self.assertEqual({"TBD-001", "TBD-012", "TBD-016", "TBD-017", "TBD-019"}, actual)
         self.assertIn("TBD-014", pending)
         self.assertIn("联调", pending)
 

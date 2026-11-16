@@ -50,7 +50,7 @@ def sync_variant(name):
         )
     if name == "heart":
         copy_file(ROOT / folder / f"{stem}.kicad_pcb", PACKAGE / folder / f"{stem}.kicad_pcb")
-        for filename in ("drc.json", "drc.rpt", "layout.png", "routed.png"):
+        for filename in ("drc.json", "drc.rpt", "layout.png", "routed.png", "bom.csv", "cpl.csv", "3d-top.png", "3d-front.png", "3d-interface.png", "3d-before-top.png", "3d-before-front.png"):
             copy_file(
                 ROOT / "review" / "pcb" / f"{stem}-{filename}",
                 PACKAGE / "核对资料" / "pcb" / f"{stem}-{filename}",

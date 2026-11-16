@@ -1,8 +1,11 @@
 ** Drc report for ai-xiangshou-heart.kicad_pcb **
-** Created on 2026-11-11T12:54:10 **
+** Created on 2026-11-16T15:32:22 **
 ** Report includes: Errors, Warnings, Exclusions **
 
-** Found 1 DRC violations **
+** Found 2 DRC violations **
+[lib_footprint_mismatch]: 封装 'SW_SPST_B3U-3000P' 与库 'Button_Switch_SMD' 中的副本不匹配
+    Local override; warning
+    @(47.0000 mm, 65.6000 mm): Footprint SW3
 [lib_footprint_mismatch]: 封装 'ESP32-S3-WROOM-1' 与库 'RF_Module' 中的副本不匹配
     Local override; warning
     @(52.0000 mm, 34.0000 mm): Footprint U5

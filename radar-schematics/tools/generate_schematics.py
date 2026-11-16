@@ -259,7 +259,7 @@ PART_NUMBER_TOKENS = (
     "RT0603BRB07100KL", "RC0603FR-07100KL", "RC0603FR-075K1L",
     "RC0603FR-0710KL", "RC0603FR-071KL", "RC0603FR-070RL", "XAL5030-222MEC",
     "USB4105-GF-A", "1206L350SLTHYR", "SMBJ5.0A-E3/52", "USBLC6-2SC6",
-    "WS2812B-2020-V6", "L8050QLT1G", "SKRTLAE010",
+    "WS2812B-2020-V6", "L8050QLT1G", "B3U-3000P",
     "TPS62130ARGTR", "CH340C", "ESP32-S3-WROOM-1-N8",
 )
 
@@ -465,10 +465,10 @@ def heart_common_components():
              {"1": "USER_BTN_GPIO4", "2": "USER_BTN_SW"}, "heart-r15",
              footprint="Resistor_SMD:R_0603_1608Metric",
              datasheet="https://yageogroup.com/component-documentation/download/specsheet/RC0603FR-071KL"),
-        comp(SW, "SW3", "SKRTLAE010", 270, 210,
+        comp(SW, "SW3", "B3U-3000P", 270, 210,
              {"1": "USER_BTN_SW", "2": "GND"}, "heart-sw3",
-             footprint="Button_Switch_SMD:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010",
-             datasheet="https://tech.alpsalpine.com/cms.media/product_spec_skrtlae010_en_1db35b7ed3.pdf"),
+             footprint="Button_Switch_SMD:SW_SPST_B3U-3000P",
+             datasheet="https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3u.pdf"),
         comp(ESP_STD, "U5", "ESP32-S3-WROOM-1-N8", 310, 145, {
             "1": "GND", "40": "GND", "41": "GND", "2": "3V3_MCU", "3": "ESP_EN", "4": "USER_BTN_GPIO4", "27": "GPIO0",
             "36": "CH340_TX_TO_ESP_RX", "37": "ESP_TX_TO_CH340_RX",
@@ -729,7 +729,7 @@ def build_heart():
     heart_common_notes = [
         ("心率设备共用底板：USB-C / ESP32-S3 / CH340C / 自动下载", 25, 12, 2.0),
         ("仅授权工程原型 PCB；未关闭的采购、结构和测试 TBD 仍禁止投板或生产放行", 25, 19, 1.5),
-        ("SW3 独立用户键（侧按）：USER_BTN_GPIO4 接 U5-4；释放约3.3V，按下经R15=1k拉低约0.30V；R14=10k上拉，C10=100nF，固件另做30ms消抖", 25, 248, 1.15),
+        ("SW3 独立用户键（Omron B3U-3000P 侧按，bounce≤5ms）：USER_BTN_GPIO4 接 U5-4；释放约3.3V，按下经R15=1k拉低约0.30V；R14=10k上拉，C10=100nF，固件另做30ms消抖", 25, 248, 1.15),
         ("维护需拆壳：J2-4=公共GND；J2-8↔J2-4=BOOT；J2-7↔J2-4=RESET", 330, 105, 1.15),
         ("仅用绝缘跳线/治具短接；外壳可达性与共同坐标系CAD仍未关闭，不代表机械匹配通过", 330, 112, 1.1),
         ("U1：TPS62130ARGTR；L1=XAL5030-222MEC；输入/输出电容按 MPN 与 DC Bias 复核；R1/R2=312k/100k、0.1%，标称 3.296 V", 25, 255, 1.2),

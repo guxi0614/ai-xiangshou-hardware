@@ -6839,24 +6839,24 @@
   (font (size 1.1 1.1))
 )
     )
-    (property "Value" "SKRTLAE010" (at 270.51 217.36 0)
+    (property "Value" "B3U-3000P" (at 270.51 217.36 0)
 (effects
   (font (size 1.1 1.1))
 )
     )
-    (property "Footprint" "Button_Switch_SMD:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010" (at 270.51 209.55 0)
-(effects
-  (font (size 1.1 1.1))
-  (hide yes)
-)
-    )
-    (property "Datasheet" "https://tech.alpsalpine.com/cms.media/product_spec_skrtlae010_en_1db35b7ed3.pdf" (at 270.51 209.55 0)
+    (property "Footprint" "Button_Switch_SMD:SW_SPST_B3U-3000P" (at 270.51 209.55 0)
 (effects
   (font (size 1.1 1.1))
   (hide yes)
 )
     )
-    (property "MPN" "SKRTLAE010" (at 270.51 209.55 0)
+    (property "Datasheet" "https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3u.pdf" (at 270.51 209.55 0)
+(effects
+  (font (size 1.1 1.1))
+  (hide yes)
+)
+    )
+    (property "MPN" "B3U-3000P" (at 270.51 209.55 0)
 (effects
   (font (size 1.1 1.1))
   (hide yes)
@@ -7605,7 +7605,7 @@
   (font (size 1.5 1.5))
   (justify left top)
 ) (uuid "4eb6296b-dadf-5fe8-87af-1254e82568c2"))
-  (text "SW3 独立用户键（侧按）：USER_BTN_GPIO4 接 U5-4；释放约3.3V，按下经R15=1k拉低约0.30V；R14=10k上拉，C10=100nF，固件另做30ms消抖" (at 25 248 0) (effects
+  (text "SW3 独立用户键（Omron B3U-3000P 侧按，bounce≤5ms）：USER_BTN_GPIO4 接 U5-4；释放约3.3V，按下经R15=1k拉低约0.30V；R14=10k上拉，C10=100nF，固件另做30ms消抖" (at 25 248 0) (effects
   (font (size 1.15 1.15))
   (justify left top)
 ) (uuid "c9641a74-42c1-5106-ae15-26db869ab942"))

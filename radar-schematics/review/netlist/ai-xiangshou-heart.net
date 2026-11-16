@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "D:\\Dev\\Projects\\elderly-care-monitoring\\hardware\\radar-schematics\\heart-monitor\\ai-xiangshou-heart.kicad_sch")
-		(date "2026-11-11T22:04:43")
+		(date "2026-11-16T14:49:09")
 		(tool "Eeschema 10.0.7")
 		(sheet
 			(number "1")
@@ -1955,17 +1955,17 @@
 		)
 		(comp
 			(ref "SW3")
-			(value "SKRTLAE010")
-			(footprint "Button_Switch_SMD:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010")
-			(datasheet "https://tech.alpsalpine.com/cms.media/product_spec_skrtlae010_en_1db35b7ed3.pdf")
+			(value "B3U-3000P")
+			(footprint "Button_Switch_SMD:SW_SPST_B3U-3000P")
+			(datasheet "https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3u.pdf")
 			(description "AI相守设计评审稿；未获生产放行")
 			(fields
 				(field
-					(name "MPN") "SKRTLAE010")
+					(name "MPN") "B3U-3000P")
 				(field
-					(name "Footprint") "Button_Switch_SMD:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010")
+					(name "Footprint") "Button_Switch_SMD:SW_SPST_B3U-3000P")
 				(field
-					(name "Datasheet") "https://tech.alpsalpine.com/cms.media/product_spec_skrtlae010_en_1db35b7ed3.pdf")
+					(name "Datasheet") "https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3u.pdf")
 				(field
 					(name "Description") "AI相守设计评审稿；未获生产放行")
 			)
@@ -1976,7 +1976,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "SKRTLAE010")
+				(value "B3U-3000P")
 			)
 			(property
 				(name "Sheetname")
